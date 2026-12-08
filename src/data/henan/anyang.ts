@@ -7,19 +7,19 @@ export const anyangCityData: CityInsuranceData = {
   provinceName: '河南省',
   hotline: '0372-12393',
   officialPortalUrl: 'http://ybj.anyang.gov.cn/',
-  lastUpdated: '2026-03-01',
+  lastUpdated: '2026-12-08',
 
   sourceDocs: [
     {
       docId: 'ay-employee-outpatient-2022-33',
-      title: '安阳市人民政府办公室关于印发安阳市建立健全职工基本医疗保险门诊共济保障机制实施细则的通知',
-      docNumber: '安政办〔2022〕33号',
+      title: '安阳市人民政府办公室关于印发安阳市建立健全职工基本医疗保险门诊共济保障机制实施细则（试行）的通知',
+      docNumber: '安政办〔2022〕25号',
       issuingDept: ['安阳市人民政府办公室', '安阳市医疗保障局'],
       publishDate: '2022-06-25',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.anyang.gov.cn/zwgk/zcfg/202206/t20220628_210984.shtml',
-      summaryQuote: '职工普通门诊按次设起付标准：基层机构免设起付线，二级及以上医院每次30元；报销比例基层65%（退休75%），二级60%（退休70%），三级55%（退休65%）；年度支付限额在职1800元，退休2300元。'
+      officialUrl: 'https://ylbz.henan.gov.cn/',
+      summaryQuote: '职工普通门诊按次设起付标准：基层医疗卫生机构免设起付线（0元），二级每次40元，三级每次50元（当日24小时内同院只记一次）；报销比例基层60%（退休70%），二级55%（退休65%），三级50%（退休60%）；年度最高支付限额在职1500元，退休2000元。'
     },
     {
       docId: 'ay-medical-insurance-inpatient-2023',
@@ -29,7 +29,7 @@ export const anyangCityData: CityInsuranceData = {
       publishDate: '2023-10-25',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.anyang.gov.cn/zwgk/zcfg/202310/t20231030_219084.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级500元、三级1000元，支付比例一级85%、二级75%、三级65%。大病保险起付线15000元，支付比例60%-80%。'
     },
     {
@@ -40,7 +40,7 @@ export const anyangCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.anyang.gov.cn/zcfg/202409/t20240928_183749.html',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '依据豫医保办〔2024〕64号，筑牢城乡居民基本医保、大病保险和医疗救助三重保障网，强化慢特病服务保障与异地就医直接结算。'
     }
   ],
@@ -48,18 +48,18 @@ export const anyangCityData: CityInsuranceData = {
   employee: {
     outpatient: {
       sourceDocId: 'ay-employee-outpatient-2022-33',
-      annualDeductible: 30,
+      annualDeductible: 50,
       deductibleType: 'per_visit',
-      annualCap: 1800,
-      annualCapRetiree: 2300,
+      annualCap: 1500,
+      annualCapRetiree: 2000,
       tierBenefits: {
-        community: { tierName: '基层社区及乡镇卫生院', deductible: 0, reimbursementRatio: 0.65, retireeRatioBonus: 0.10 },
-        tier1: { tierName: '一级定点医疗机构', deductible: 30, reimbursementRatio: 0.65, retireeRatioBonus: 0.10 },
-        tier2: { tierName: '二级定点医疗机构', deductible: 30, reimbursementRatio: 0.60, retireeRatioBonus: 0.10 },
-        tier3: { tierName: '三级定点医疗机构', deductible: 30, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 },
-        tier3_top: { tierName: '安阳市地区医院等重点三甲', deductible: 30, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 }
+        community: { tierName: '基层社区及乡镇卫生院', deductible: 0, reimbursementRatio: 0.60, retireeRatioBonus: 0.10 },
+        tier1: { tierName: '一级定点医疗机构', deductible: 0, reimbursementRatio: 0.60, retireeRatioBonus: 0.10 },
+        tier2: { tierName: '二级定点医疗机构', deductible: 40, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 },
+        tier3: { tierName: '三级定点医疗机构', deductible: 50, reimbursementRatio: 0.50, retireeRatioBonus: 0.10 },
+        tier3_top: { tierName: '安阳市地区医院等重点三甲', deductible: 50, reimbursementRatio: 0.50, retireeRatioBonus: 0.10 }
       },
-      note: '门诊基层机构免起付线，二级及以上每次30元。基层报销65%（退休75%），二级60%（退休70%），三级55%（退休65%）。限额在职1800元，退休2300元。'
+      note: '依据安政办〔2022〕25号：基层机构免起付线，三级每次50元。基层报销60%（退休70%），二级55%（退休65%），三级50%（退休60%）。年度限额在职1500元，退休2000元。'
     },
     inpatient: {
       sourceDocId: 'ay-medical-insurance-inpatient-2023',

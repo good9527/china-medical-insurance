@@ -1,170 +1,13 @@
 {
-  "generatedAt": "2026-12-08T03:33:55.288Z",
+  "generatedAt": "2026-12-08T04:33:01.342Z",
   "totalCities": 348,
   "tierSummary": {
-    "L1_OFFICIAL_VERIFIED": 158,
+    "L1_OFFICIAL_VERIFIED": 157,
     "L2_PROVINCIAL_UNIFIED": 29,
-    "L3_TEMPLATE_PENDING": 161
+    "L3_TEMPLATE_PENDING": 162
   },
-  "syntheticPatternUrlCount": 26,
-  "syntheticPatternUrls": [
-    {
-      "city": "海口市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2021〕5号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202112/t20211220_3108912.html"
-    },
-    {
-      "city": "海口市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2024〕12号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202411/t20241130_3490124.html"
-    },
-    {
-      "city": "三亚市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2021〕5号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202112/t20211220_3108912.html"
-    },
-    {
-      "city": "三亚市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2024〕12号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202411/t20241130_3490124.html"
-    },
-    {
-      "city": "儋州市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2021〕5号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202112/t20211220_3108912.html"
-    },
-    {
-      "city": "儋州市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2024〕12号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202411/t20241130_3490124.html"
-    },
-    {
-      "city": "三沙市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2021〕5号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202112/t20211220_3108912.html"
-    },
-    {
-      "city": "三沙市",
-      "province": "海南省",
-      "docNumber": "琼医保规〔2024〕12号",
-      "url": "http://ybj.hainan.gov.cn/zwgk/zcfg/202411/t20241130_3490124.html"
-    },
-    {
-      "city": "新疆生产建设兵团",
-      "province": "新疆生产建设兵团",
-      "docNumber": "兵医保规〔2022〕2号",
-      "url": "http://ybj.xjbt.gov.cn/zwgk/zcfg/202210/t20221025_4812390.html"
-    },
-    {
-      "city": "新疆生产建设兵团",
-      "province": "新疆生产建设兵团",
-      "docNumber": "兵医保发〔2024〕18号",
-      "url": "http://ybj.xjbt.gov.cn/zwgk/zcfg/202410/t20241020_6319802.html"
-    },
-    {
-      "city": "西宁市",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.qinghai.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "海东市",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.haidong.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "海北藏族自治州",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.haibei.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "黄南藏族自治州",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.huangnan.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "海南藏族自治州",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.hainanzhou.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "果洛藏族自治州",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.guoluo.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "玉树藏族自治州",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.yushu.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "海西蒙古族藏族自治州",
-      "province": "青海省",
-      "docNumber": "青政办〔2021〕79号",
-      "url": "http://ybj.haixi.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html"
-    },
-    {
-      "city": "拉萨市",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及2023年优化调整规程",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    },
-    {
-      "city": "拉萨市",
-      "province": "西藏自治区",
-      "docNumber": "拉医保发〔2024〕19号",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202411/t20241126_3490124.html"
-    },
-    {
-      "city": "日喀则市",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及日喀则市实施细则",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    },
-    {
-      "city": "昌都市",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及昌都市实施细则",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    },
-    {
-      "city": "林芝市",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及林芝市实施细则",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    },
-    {
-      "city": "山南市",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及山南市实施细则",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    },
-    {
-      "city": "那曲市",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及那曲市实施细则",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    },
-    {
-      "city": "阿里地区",
-      "province": "西藏自治区",
-      "docNumber": "藏政办发〔2021〕36号及阿里地区实施细则",
-      "url": "http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html"
-    }
-  ],
+  "syntheticPatternUrlCount": 0,
+  "syntheticPatternUrls": [],
   "provinceAudit": [
     {
       "province": "陕西省",
@@ -286,14 +129,12 @@
     {
       "province": "河南省",
       "total": 18,
-      "uniqueParamSets": 5,
+      "uniqueParamSets": 7,
       "isProvincialPooling": false,
-      "L1_verified": 3,
+      "L1_verified": 5,
       "L2_provincial": 0,
-      "L3_templatePending": 15,
+      "L3_templatePending": 13,
       "pendingCities": [
-        "平顶山市",
-        "安阳市",
         "鹤壁市",
         "新乡市",
         "焦作市",
@@ -548,12 +389,15 @@
     {
       "province": "广西壮族自治区",
       "total": 14,
-      "uniqueParamSets": 3,
+      "uniqueParamSets": 1,
       "isProvincialPooling": false,
-      "L1_verified": 3,
+      "L1_verified": 0,
       "L2_provincial": 0,
-      "L3_templatePending": 11,
+      "L3_templatePending": 14,
       "pendingCities": [
+        "南宁市",
+        "柳州市",
+        "桂林市",
         "梧州市",
         "北海市",
         "防城港市",
@@ -664,1267 +508,7 @@
       "pendingCities": []
     }
   ],
-  "portalProbeSummary": {
-    "totalUniquePortals": 337,
-    "aliveCount": 92,
-    "deadCount": 245,
-    "aliveRate": "27.3%",
-    "deadPortals": [
-      {
-        "url": "http://ybj.baoji.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://www.weinan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://www.yanan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.tj.gov.cn/",
-        "ok": false,
-        "status": "TIMEOUT"
-      },
-      {
-        "url": "https://ybj.cq.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.chengdu.gov.cn/",
-        "ok": false,
-        "status": 412,
-        "finalUrl": "https://ybj.chengdu.gov.cn/"
-      },
-      {
-        "url": "http://ybj.my.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.deyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yibin.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zg.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.panzhihua.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.luzhou.gov.cn/",
-        "ok": false,
-        "status": 418,
-        "finalUrl": "http://ybj.luzhou.gov.cn/"
-      },
-      {
-        "url": "http://ybj.cngy.gov.cn/",
-        "ok": false,
-        "status": 428,
-        "finalUrl": "http://ybj.cngy.gov.cn/"
-      },
-      {
-        "url": "http://ybj.suining.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.neijiang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.leshan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.nanchong.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.ms.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.guang-an.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dazhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yaan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.cnbz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.ziyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.abazhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.gzz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.gz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://hsa.sz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://zhylbz.zhuhai.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://dgyb.dg.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://hzyb.huizhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://www.zs.gov.cn/ybj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "http://www.zs.gov.cn/ybj/"
-      },
-      {
-        "url": "http://www.zhaoqing.gov.cn/zqybj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://www.zhaoqing.gov.cn/zqybj/"
-      },
-      {
-        "url": "http://www.shantou.gov.cn/ybj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://www.shantou.gov.cn/ybj/"
-      },
-      {
-        "url": "http://www.zhanjiang.gov.cn/gdzjylbzj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://www.zhanjiang.gov.cn/gdzjylbzj/"
-      },
-      {
-        "url": "http://www.maoming.gov.cn/gdmmybj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "http://www.maoming.gov.cn/gdmmybj/"
-      },
-      {
-        "url": "http://www.yangjiang.gov.cn/yjybj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://www.yangjiang.gov.cn/yjybj/"
-      },
-      {
-        "url": "http://ybj.sg.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://www.gdqy.gov.cn/channel/qysylbzj/",
-        "ok": false,
-        "status": 412,
-        "finalUrl": "http://www.gdqy.gov.cn/channel/qysylbzj/"
-      },
-      {
-        "url": "http://www.meizhou.gov.cn/sylbzj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://www.meizhou.gov.cn/sylbzj/"
-      },
-      {
-        "url": "http://www.heyuan.gov.cn/hysylbzj/",
-        "ok": false,
-        "status": 403,
-        "finalUrl": "http://www.heyuan.gov.cn/hysylbzj/"
-      },
-      {
-        "url": "http://www.chaozhou.gov.cn/czsylbzj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://www.chaozhou.gov.cn/czsylbzj/"
-      },
-      {
-        "url": "http://www.jieyang.gov.cn/jyylbz/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "http://www.jieyang.gov.cn/jyylbz/"
-      },
-      {
-        "url": "https://ybj.hangzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.qz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.zhoushan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.zjtz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.lishui.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.wuxi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.nantong.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.lyg.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.huaian.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.yancheng.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xiaogan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jingzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hg.gov.cn/",
-        "ok": false,
-        "status": 500,
-        "finalUrl": "https://ybj.hg.gov.cn/"
-      },
-      {
-        "url": "http://ybj.suizhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xiantao.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hbqj.gov.cn/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "https://ybj.hbqj.gov.cn/"
-      },
-      {
-        "url": "http://ybj.tianmen.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.zhengzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.kaifeng.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.ly.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.pds.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xinxiang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jiaozuo.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.puyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xuchang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.smx.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.nanyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zhoukou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zhumadian.gov.cn/",
-        "ok": false,
-        "status": 501,
-        "finalUrl": "http://ybj.zhumadian.gov.cn/"
-      },
-      {
-        "url": "http://ybj.zaozhuang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dongying.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jining.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.taian.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.weihai.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.rizhao.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.linyi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dezhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.liaocheng.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.binzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.heze.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.tianshui.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jyg.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jiuquan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.baiyin.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jcs.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.gswuwei.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zhangye.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.pingliang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zgqingyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dingxi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.longnan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.linxia.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.gnz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.sjz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.tangshan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.qhd.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.hd.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.xingtai.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "https://ybj.baoding.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.chengde.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.cangzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hengshui.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://www.dzs.gov.cn/",
-        "ok": false,
-        "status": 401,
-        "finalUrl": "http://www.dzs.gov.cn/"
-      },
-      {
-        "url": "http://www.xinji.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xiangtan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hengyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.shaoyang.gov.cn/",
-        "ok": false,
-        "status": "TIMEOUT"
-      },
-      {
-        "url": "http://ybj.yueyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.changde.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zjj.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yiyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.czs.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.huaihua.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xxz.gov.cn/",
-        "ok": false,
-        "status": 412,
-        "finalUrl": "http://ybj.xxz.gov.cn/"
-      },
-      {
-        "url": "http://ybj.hefei.gov.cn/",
-        "ok": false,
-        "status": 521,
-        "finalUrl": "http://ybj.hefei.gov.cn/"
-      },
-      {
-        "url": "http://ybj.bengbu.gov.cn/",
-        "ok": false,
-        "status": 500,
-        "finalUrl": "https://ybj.bengbu.gov.cn/"
-      },
-      {
-        "url": "http://ybj.mas.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.huaibei.gov.cn/",
-        "ok": false,
-        "status": 500,
-        "finalUrl": "https://ybj.huaibei.gov.cn/"
-      },
-      {
-        "url": "http://ybj.anqing.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.huangshan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.chuzhou.gov.cn/",
-        "ok": false,
-        "status": 500,
-        "finalUrl": "https://ybj.chuzhou.gov.cn/"
-      },
-      {
-        "url": "http://ybj.fy.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.ahsz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.luan.gov.cn/",
-        "ok": false,
-        "status": "TIMEOUT"
-      },
-      {
-        "url": "http://ybj.chizhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xuancheng.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xm.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.putian.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.sm.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.quanzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.np.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.longyan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.fushun.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.benxi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dandong.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.liaoyang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.panjin.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.tieling.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zgcy.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hld.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jdz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xinyu.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yingtan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yichun.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jxfz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zgsr.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.harbin.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.qqhr.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.mdj.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jms.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.daqing.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jixi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hegang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.shuangyashan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.qth.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.heihe.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.suihua.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dxal.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jlcity.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.siping.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.liaoyuan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.tonghua.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.cbs.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jlbc.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yanbian.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.taiyuan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dt.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://yqyb.yq.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.changzhi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.jcgov.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://www.shuozhou.gov.cn/zsz/szsybj/",
-        "ok": false,
-        "status": 404,
-        "finalUrl": "http://www.shuozhou.gov.cn/zsz/szsybj/"
-      },
-      {
-        "url": "http://ybj.sxjz.gov.cn/",
-        "ok": false,
-        "status": "TIMEOUT"
-      },
-      {
-        "url": "http://ybj.yuncheng.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.linfen.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.lvliang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.qj.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yuxi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.baoshan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zt.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.lijiang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.puershi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.lincang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.cxz.gov.cn/",
-        "ok": false,
-        "status": 403,
-        "finalUrl": "http://ybj.cxz.gov.cn/"
-      },
-      {
-        "url": "http://ybj.hh.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.wsz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xsbn.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dali.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.dh.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.nujiang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.diqing.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.zunyi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.lps.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.anshun.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.bijie.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.qxn.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.qiannan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.liuzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.beihai.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.fcgs.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.qinzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.gxgg.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.baise.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.gxhz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hechi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.laibin.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.chongzuo.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.baotou.gov.cn/",
-        "ok": false,
-        "status": 501,
-        "finalUrl": "http://ybj.baotou.gov.cn/"
-      },
-      {
-        "url": "http://ybj.wuhai.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.tongliao.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hlbr.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.bynr.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.ulan-qab.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xam.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yinchuan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.shizuishan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.wuzhong.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.nxgy.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.nxzw.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.urumqi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.klmy.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.tlf.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hami.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.cj.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjboz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjbz.gov.cn/",
-        "ok": false,
-        "status": 502,
-        "finalUrl": "http://ybj.xjbz.gov.cn/"
-      },
-      {
-        "url": "http://ybj.aks.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjkz.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.kashi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjht.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjyl.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjtc.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjalt.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xjbt.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xining.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.haidong.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.haibei.gov.cn/",
-        "ok": false,
-        "status": 500,
-        "finalUrl": "https://ybj.haibei.gov.cn/"
-      },
-      {
-        "url": "http://ybj.huangnan.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.hainanzhou.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.guoluo.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.yushu.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.haixi.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      },
-      {
-        "url": "http://ybj.xizang.gov.cn/",
-        "ok": false,
-        "status": "NET_ERR"
-      }
-    ]
-  },
+  "portalProbeSummary": null,
   "cityTiers": {
     "110100": {
       "cityCode": "110100",
@@ -3326,8 +1910,8 @@
       "cityName": "平顶山市",
       "provinceName": "河南省",
       "poolingLevel": "municipal",
-      "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "verificationTier": "L1_OFFICIAL_VERIFIED",
+      "sameSignatureCountInProvince": 1,
       "hasSuspiciousSyntheticUrl": false
     },
     "410500": {
@@ -3335,8 +1919,8 @@
       "cityName": "安阳市",
       "provinceName": "河南省",
       "poolingLevel": "municipal",
-      "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "verificationTier": "L1_OFFICIAL_VERIFIED",
+      "sameSignatureCountInProvince": 1,
       "hasSuspiciousSyntheticUrl": false
     },
     "410600": {
@@ -3354,7 +1938,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "410800": {
@@ -3363,7 +1947,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "410900": {
@@ -3372,7 +1956,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411000": {
@@ -3381,7 +1965,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411100": {
@@ -3390,7 +1974,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411200": {
@@ -3408,7 +1992,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411400": {
@@ -3417,7 +2001,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411500": {
@@ -3426,7 +2010,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411600": {
@@ -3435,7 +2019,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "411700": {
@@ -3444,7 +2028,7 @@
       "provinceName": "河南省",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 12,
+      "sameSignatureCountInProvince": 10,
       "hasSuspiciousSyntheticUrl": false
     },
     "419001": {
@@ -3929,8 +2513,8 @@
       "cityName": "南宁市",
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
-      "verificationTier": "L1_OFFICIAL_VERIFIED",
-      "sameSignatureCountInProvince": 2,
+      "verificationTier": "L3_TEMPLATE_PENDING",
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450200": {
@@ -3938,8 +2522,8 @@
       "cityName": "柳州市",
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
-      "verificationTier": "L1_OFFICIAL_VERIFIED",
-      "sameSignatureCountInProvince": 2,
+      "verificationTier": "L3_TEMPLATE_PENDING",
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450300": {
@@ -3947,8 +2531,8 @@
       "cityName": "桂林市",
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
-      "verificationTier": "L1_OFFICIAL_VERIFIED",
-      "sameSignatureCountInProvince": 1,
+      "verificationTier": "L3_TEMPLATE_PENDING",
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450400": {
@@ -3957,7 +2541,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450500": {
@@ -3966,7 +2550,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450600": {
@@ -3975,7 +2559,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450700": {
@@ -3984,7 +2568,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450800": {
@@ -3993,7 +2577,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "450900": {
@@ -4002,7 +2586,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "451000": {
@@ -4011,7 +2595,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "451100": {
@@ -4020,7 +2604,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "451200": {
@@ -4029,7 +2613,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "451300": {
@@ -4038,7 +2622,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "451400": {
@@ -4047,7 +2631,7 @@
       "provinceName": "广西壮族自治区",
       "poolingLevel": "municipal",
       "verificationTier": "L3_TEMPLATE_PENDING",
-      "sameSignatureCountInProvince": 11,
+      "sameSignatureCountInProvince": 14,
       "hasSuspiciousSyntheticUrl": false
     },
     "460100": {
@@ -4057,7 +2641,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 4,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "460200": {
       "cityCode": "460200",
@@ -4066,7 +2650,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 4,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "460300": {
       "cityCode": "460300",
@@ -4075,7 +2659,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 4,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "460400": {
       "cityCode": "460400",
@@ -4084,7 +2668,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 4,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "500100": {
       "cityCode": "500100",
@@ -4516,7 +3100,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "540200": {
       "cityCode": "540200",
@@ -4525,7 +3109,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "540300": {
       "cityCode": "540300",
@@ -4534,7 +3118,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "540400": {
       "cityCode": "540400",
@@ -4543,7 +3127,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "540500": {
       "cityCode": "540500",
@@ -4552,7 +3136,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "540600": {
       "cityCode": "540600",
@@ -4561,7 +3145,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "542500": {
       "cityCode": "542500",
@@ -4570,7 +3154,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 7,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "610100": {
       "cityCode": "610100",
@@ -4813,7 +3397,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "630200": {
       "cityCode": "630200",
@@ -4822,7 +3406,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "632200": {
       "cityCode": "632200",
@@ -4831,7 +3415,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "632300": {
       "cityCode": "632300",
@@ -4840,7 +3424,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "632500": {
       "cityCode": "632500",
@@ -4849,7 +3433,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "632600": {
       "cityCode": "632600",
@@ -4858,7 +3442,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "632700": {
       "cityCode": "632700",
@@ -4867,7 +3451,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "632800": {
       "cityCode": "632800",
@@ -4876,7 +3460,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 8,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     },
     "640100": {
       "cityCode": "640100",
@@ -5056,7 +3640,7 @@
       "poolingLevel": "provincial",
       "verificationTier": "L2_PROVINCIAL_UNIFIED",
       "sameSignatureCountInProvince": 1,
-      "hasSuspiciousSyntheticUrl": true
+      "hasSuspiciousSyntheticUrl": false
     }
   }
 }

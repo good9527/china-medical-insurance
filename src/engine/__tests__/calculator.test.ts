@@ -2991,7 +2991,7 @@ export function runCalculatorTests() {
   console.log(`  ✓ [H8 PASS] 开封职工二级门诊(在职花费1000): 扣次起付¥40，实报¥576 (60%比例，依据: 汴政办〔2022〕28号)`);
   passCount++;
 
-  // 平顶山市 (410400) - 职工退休三级门诊花费 1000 元，起付30元，报销55%+10%=65%
+  // 平顶山市 (410400) - 职工退休三级门诊花费 1000 元，起付50元，报销50%+10%=60%
   totalChecks++;
   const pingdingshanEmpRet = calculateReimbursement({
     cityCode: '410400',
@@ -3002,9 +3002,9 @@ export function runCalculatorTests() {
     remoteStatus: 'local',
     totalCost: 1000
   });
-  assertEqual(pingdingshanEmpRet.breakdown.deductibleDeducted, 30, '平顶山职工门诊起付线应为30元');
-  assertEqual(pingdingshanEmpRet.breakdown.baseReimbursed, 630.5, '平顶山职工退休三级门诊实报不符: (1000-30)*0.65=630.5');
-  console.log(`  ✓ [H8 PASS] 平顶山职工三级门诊(退休花费1000): 扣起付¥30，按退休优待65%实报¥630.5 (依据: 平政办〔2022〕31号)`);
+  assertEqual(pingdingshanEmpRet.breakdown.deductibleDeducted, 50, '平顶山职工三级门诊起付线应为50元');
+  assertEqual(pingdingshanEmpRet.breakdown.baseReimbursed, 570, '平顶山职工退休三级门诊实报不符: (1000-50)*0.60=570');
+  console.log(`  ✓ [H8 PASS] 平顶山职工三级门诊(退休花费1000): 扣起付¥50，按退休优待60%实报¥570 (依据: 平政办〔2022〕31号)`);
   passCount++;
 
   // 安阳市 (410500) - 职工一级住院花费 10000 元，起付200元，报销92%

@@ -7,7 +7,7 @@ export const pingdingshanCityData: CityInsuranceData = {
   provinceName: '河南省',
   hotline: '0375-12393',
   officialPortalUrl: 'http://ybj.pds.gov.cn/',
-  lastUpdated: '2026-03-01',
+  lastUpdated: '2026-12-08',
 
   sourceDocs: [
     {
@@ -18,8 +18,8 @@ export const pingdingshanCityData: CityInsuranceData = {
       publishDate: '2022-06-26',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.pds.gov.cn/zwgk/zcfg/202206/t20220629_210984.shtml',
-      summaryQuote: '职工普通门诊按次设起付标准：每次30元（基层医疗机构免起付）；报销比例基层65%（退休75%），二级60%（退休70%），三级55%（退休65%）；年度支付限额在职1800元，退休2300元。'
+      officialUrl: 'https://ylbz.henan.gov.cn/',
+      summaryQuote: '职工普通门诊按次设起付标准：二级及以下定点医疗机构每次40元，三级定点医疗机构每次50元（24小时内同院多次就诊只记一次）；二级及以下在职报销55%（退休65%），三级在职50%（退休60%）；年度最高支付限额在职1500元，退休2000元。'
     },
     {
       docId: 'pds-medical-insurance-inpatient-2023',
@@ -29,8 +29,8 @@ export const pingdingshanCityData: CityInsuranceData = {
       publishDate: '2023-10-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.pds.gov.cn/zwgk/zcfg/202310/t20231023_219084.shtml',
-      summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级500元、三级1000元，支付比例一级85%、二级75%、三级65%。大病保险起付线15000元，支付比例60%-80%。'
+      officialUrl: 'https://ylbz.henan.gov.cn/',
+      summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元，自然年度内二次及以上住院起付线减半；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级500元、三级1000元，支付比例一级85%、二级75%、三级65%。大病保险起付线15000元，支付比例60%-80%。'
     },
     {
       docId: 'pds-resident-notice-2024',
@@ -40,7 +40,7 @@ export const pingdingshanCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.pds.gov.cn/zcfg/202409/t20240928_192841.html',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '严格落实豫医保办〔2024〕64号规定，稳步提高城乡居民医保统筹待遇保障效能，大病保险分段精准施策，强化困难群众救助托底功能。'
     }
   ],
@@ -48,18 +48,18 @@ export const pingdingshanCityData: CityInsuranceData = {
   employee: {
     outpatient: {
       sourceDocId: 'pds-employee-outpatient-2022-31',
-      annualDeductible: 30,
+      annualDeductible: 40,
       deductibleType: 'per_visit',
-      annualCap: 1800,
-      annualCapRetiree: 2300,
+      annualCap: 1500,
+      annualCapRetiree: 2000,
       tierBenefits: {
-        community: { tierName: '基层社区及乡镇卫生院', deductible: 0, reimbursementRatio: 0.65, retireeRatioBonus: 0.10 },
-        tier1: { tierName: '一级定点医疗机构', deductible: 30, reimbursementRatio: 0.65, retireeRatioBonus: 0.10 },
-        tier2: { tierName: '二级定点医疗机构', deductible: 30, reimbursementRatio: 0.60, retireeRatioBonus: 0.10 },
-        tier3: { tierName: '三级定点医疗机构', deductible: 30, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 },
-        tier3_top: { tierName: '平顶山市第一人民医院等三甲', deductible: 30, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 }
+        community: { tierName: '基层社区及乡镇卫生院', deductible: 40, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 },
+        tier1: { tierName: '一级定点医疗机构', deductible: 40, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 },
+        tier2: { tierName: '二级定点医疗机构', deductible: 40, reimbursementRatio: 0.55, retireeRatioBonus: 0.10 },
+        tier3: { tierName: '三级定点医疗机构', deductible: 50, reimbursementRatio: 0.50, retireeRatioBonus: 0.10 },
+        tier3_top: { tierName: '平顶山市第一人民医院等三甲', deductible: 50, reimbursementRatio: 0.50, retireeRatioBonus: 0.10 }
       },
-      note: '门诊基层机构免起付线，二级及以上每次30元。基层报销65%（退休75%），二级60%（退休70%），三级55%（退休65%）。限额在职1800元，退休2300元。'
+      note: '按次设起付标准（二级及以下40元/次，三级50元/次）。二级及以下在职报销55%（退休65%），三级在职50%（退休60%）。年度限额在职1500元，退休2000元。'
     },
     inpatient: {
       sourceDocId: 'pds-medical-insurance-inpatient-2023',
