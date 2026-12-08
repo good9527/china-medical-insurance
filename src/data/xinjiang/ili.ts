@@ -19,7 +19,7 @@ export const iliData: CityInsuranceData = {
       publishDate: '2024-03-15',
       effectiveDate: '2024-04-01',
       status: 'active',
-      officialUrl: 'http://ybj.xjyl.gov.cn/zwgk/zcfg/202403/t20240325_789012.html',
+      officialUrl: 'https://ylbzj.xinjiang.gov.cn/',
       summaryQuote: '门诊统筹次均起付标准一级20元、二级40元、三级90元。统筹支付比例一级80%（退休85%）、二级70%（退休75%）、三级60%（退休65%）。门诊统筹年度最高支付限额统一为4000元。'
     },
     {
@@ -30,7 +30,7 @@ export const iliData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xjyl.gov.cn/zwgk/zcfg/202411/t20241126_890134.html',
+      officialUrl: 'https://ylbzj.xinjiang.gov.cn/',
       summaryQuote: '职工住院起付线：三级900元、二级400元、一级200元；在职支付比例三级85%、二级88%、一级92%（退休人员加3%-4%）。居民住院起付线三级800元/60%、二级300元/75%、一级100元/85%。基本统筹限额15万元。'
     }
   ],

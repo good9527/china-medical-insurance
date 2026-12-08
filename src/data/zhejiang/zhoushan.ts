@@ -35,7 +35,7 @@ export const zhoushanCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.zhoushan.gov.cn/art/2022/11/25/art_1229248234_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '基层医疗卫生机构全面取消门诊起付线（0元免起付）。二级及以上医疗机构门诊起付标准为在职400元、退休200元。统筹基金年度最高支付限额为8000元。基层就医报销比例在职68%（退休73%）、二级医疗机构在职60%（退休65%）、三级医疗机构在职50%（退休55%）。'
     },
     {

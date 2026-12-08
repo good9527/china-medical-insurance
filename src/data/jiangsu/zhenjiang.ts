@@ -24,7 +24,7 @@ export const zhenjiangCityData: CityInsuranceData = {
       publishDate: '2022-12-26',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.zhenjiang.gov.cn/ybj/zcfg/202212/8b91234a.shtml',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '普通门诊统筹起付标准（自付段）在职职工为800元/年，退休人员为500元/年。在职职工与退休人员年度最高支付限额均为10000元。统筹支付比例：基层医疗机构90%、一级及其他医疗机构80%、二级医疗机构在职75%（退休80%）、三级医疗机构在职60%（退休65%）。'
     },
     {

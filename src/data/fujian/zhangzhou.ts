@@ -19,7 +19,7 @@ export const zhangzhouCityData: CityInsuranceData = {
       publishDate: '2022-12-19',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.zhangzhou.gov.cn/cms/html/zzsylbzj/2022-12-22/1654891234.html',
+      officialUrl: 'https://ybj.fujian.gov.cn/',
       summaryQuote: '职工医保普通门诊统筹年度起付标准为600元。起付标准以上统筹基金支付比例：一级及以下定点医疗机构85%、二级定点医疗机构80%、三级定点医疗机构75%；退休人员相应提高5个百分点（一级90%、二级85%、三级80%）。普通门诊统筹年度最高支付限额在职及退休人员均为20000元。'
     },
     {
@@ -41,7 +41,7 @@ export const zhangzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.zhangzhou.gov.cn/cms/html/zzsylbzj/2024-09-28/1938491234.html',
+      officialUrl: 'https://ybj.fujian.gov.cn/',
       summaryQuote: '深入贯彻落实闽医保〔2024〕70号文件，稳步提升城乡居民医疗保障水平，全面落实门诊共济与高血压糖尿病专项保障，实现基本医保与大病保险一体化联网直接结算。'
     }
   ],

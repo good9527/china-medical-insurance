@@ -30,7 +30,7 @@ export const dalianCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.dl.gov.cn/art/2024/11/25/art_1421_2345109.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '职工住院起付线：三级甲等1000元、三级600元、二级300元、一级200元；在职支付比例分别为85%、88%、92%、94%（退休人员各提高3%）。居民住院起付线三级甲等1200元/60%、三级800元/65%、二级400元/75%、一级200元/85%。基本统筹年度限额15万元。'
     }
   ],

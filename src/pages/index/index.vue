@@ -26,6 +26,16 @@
                 <view class="city-indicator-chip">
                   <text class="city-indicator-txt">{{ currentCityOption.cityName }}</text>
                 </view>
+                <view
+                  v-if="currentCityData?.provenance"
+                  class="provenance-trust-chip"
+                  :class="'tier-' + currentCityData.provenance.verificationTier.toLowerCase()"
+                  @click.stop="handleProvenanceClick"
+                  :title="currentCityData.provenance.verificationTier === 'L3_TEMPLATE_PENDING' ? '点击前往纠错台账协助校准当地最新政策' : '该统筹区已核对公开官方红头政策'"
+                >
+                  <view class="provenance-dot"></view>
+                  <text class="provenance-txt">{{ currentCityData.provenance.tierLabel }}</text>
+                </view>
               </view>
               <text class="page-sub-title">根据地方公开政策文件规则，估算统筹报销金额与自付明细（结果仅供参考）</text>
             </view>
@@ -1273,6 +1283,15 @@ function openPortalUrl() {
   }
 }
 
+function handleProvenanceClick() {
+  const tier = currentCityData.value?.provenance?.verificationTier;
+  if (tier === 'L3_TEMPLATE_PENDING') {
+    uni.navigateTo({ url: '/pages/correction/index' });
+  } else if (currentCityData.value?.provenance?.fallbackPortalUrl) {
+    openDocUrl();
+  }
+}
+
 function handleCallHotline() {
   const hotline = currentCityData.value?.hotline || '12393';
   // #ifdef MP || APP-PLUS
@@ -1518,6 +1537,56 @@ onShow(() => {
   height: 24px;
   border-radius: 9999px;
   box-sizing: border-box;
+}
+
+.provenance-trust-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 10px;
+  height: 24px;
+  border-radius: 9999px;
+  box-sizing: border-box;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.provenance-trust-chip:hover {
+  opacity: 0.85;
+}
+
+.provenance-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.provenance-txt {
+  font-size: 11.5px;
+  line-height: 1;
+}
+
+.provenance-trust-chip.tier-l1_official_verified {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+  color: #047857;
+}
+
+.provenance-trust-chip.tier-l2_provincial_unified {
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  color: #1d4ed8;
+}
+
+.provenance-trust-chip.tier-l3_template_pending {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #b45309;
 }
 
 .city-indicator-txt {

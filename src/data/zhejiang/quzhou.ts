@@ -35,7 +35,7 @@ export const quzhouCityData: CityInsuranceData = {
       publishDate: '2020-11-20',
       effectiveDate: '2021-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.qz.gov.cn/art/2020/11/25/art_1229091632_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '衢政发〔2020〕26号明确：职工门诊起付标准在职300元、退休150元，限额3000元，支付比例一级70%、二级60%、三级50%（退休提高5%）。居民门诊起付线100元，最高限额1800元。住院起付线：二级及以上800元，二级以下400元（年度内累计不超过1400元）。统筹基金最高支付限额职工35万元，居民15万元。城乡居民大病保险起付线为1.8万元。'
     },
     {

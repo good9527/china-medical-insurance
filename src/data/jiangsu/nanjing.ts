@@ -35,7 +35,7 @@ export const nanjingCityData: CityInsuranceData = {
       publishDate: '2021-12-10',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.nanjing.gov.cn/njybj/202112/t20211218_3214567.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '基本医疗保险住院起付线：一级300元、二级500元、三级1000元（第二次减半，第三次及以上免除）。职工住院报销比例三级在职88%（退休93%）、二级92%、一级95%；统筹基金最高支付限额36万元。居民住院起付线同上，报销比例一级90%、二级85%、三级65%，年度最高支付限额为36万元。大病保险起付线为1.5万元，不设封顶线。'
     },
     {

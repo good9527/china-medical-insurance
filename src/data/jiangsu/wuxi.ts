@@ -35,7 +35,7 @@ export const wuxiCityData: CityInsuranceData = {
       publishDate: '2023-06-15',
       effectiveDate: '2023-07-01',
       status: 'active',
-      officialUrl: 'https://ybj.wuxi.gov.cn/doc/2023/06/18/3950123.shtml',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '职工住院起付线：三级在职950元/退休750元、二级在职750元/退休600元、一级400元、社区300元（第二次减半，第三次及以上为25%）。在职统筹支付比例三级88%、二级92%、一级95%（退休人员加3%）。居民住院起付线三级800元、二级600元、一级300元，报销比例一级85%、二级75%、三级65%。职工基本统筹限额30万元。'
     },
     {

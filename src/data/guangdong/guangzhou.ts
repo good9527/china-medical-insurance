@@ -57,7 +57,7 @@ export const guangzhouCityData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.gz.gov.cn/zwgk/zcfg/content/post_8712345.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工医保住院起付标准：一级250元、二级500元、三级1000元；在职职工报销比例一级90%、二级85%、三级80%（退休人员分别为93%、89.5%、86%）。居民医保住院起付标准：一级150元、二级300元、三级500元；报销比例一级90%、二级80%、三级70%（未成年学生一级90%、二级85%、三级80%）。基本医疗保险年度累计最高限额为在岗职工年平均工资的6倍（超额约100万元）。'
     },
     {

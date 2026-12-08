@@ -24,7 +24,7 @@ export const huaianCityData: CityInsuranceData = {
       publishDate: '2022-12-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.huaian.gov.cn/col/4666_845209/art/16723456/16723456.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '普通门诊统筹起付标准为600元（退休人员按50%执行即300元）。统筹基金年度最高支付限额在职6000元，退休7000元。统筹支付比例：一级及基层医疗机构在职75%（退休85%）、二级医疗机构在职65%（退休75%）、三级医疗机构在职55%（退休65%）。'
     },
     {
@@ -35,7 +35,7 @@ export const huaianCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.huaian.gov.cn/col/4666_845209/art/16712345/16712345.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级及基层200元（二次减半，三次免除）。统筹支付比例三级87%、二级91%、一级95%（退休提高3%-5%）。居民住院起付线三级800元、二级500元、一级200元，比例一级85%、二级75%、三级65%。大病保险起付线1.5万元。'
     },
     {

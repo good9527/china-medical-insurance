@@ -19,7 +19,7 @@ export const xpccCityData: CityInsuranceData = {
       publishDate: '2022-10-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xjbt.gov.cn/zwgk/zcfg/202210/t20221025_4812390.html',
+      officialUrl: 'https://ybj.xjbt.gov.cn/',
       summaryQuote: '普通门诊统筹起付标准一级及以下机构20元、二级机构50元、三级机构100元。统筹支付比例一级75%、二级65%、三级55%，退休人员相应提高5个百分点（80%、70%、60%）。门诊统筹年度最高支付限额在职2500元，退休人员3000元。'
     },
     {
@@ -30,7 +30,7 @@ export const xpccCityData: CityInsuranceData = {
       publishDate: '2024-10-15',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xjbt.gov.cn/zwgk/zcfg/202410/t20241020_6319802.html',
+      officialUrl: 'https://ybj.xjbt.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级400元、一级200元；在职支付比例三级85%、二级88%、一级90%（退休人员相应提高至88%、91%、93%）。基本统筹限额12万元，叠加职工大额救助最高支付限额55万元。居民住院起付线三级800元/60%、二级400元/75%、一级200元/85%。居民大病保险起付线1.2万元，分段报销60%-75%。'
     }
   ],

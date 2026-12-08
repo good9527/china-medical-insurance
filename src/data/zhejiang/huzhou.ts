@@ -24,7 +24,7 @@ export const huzhouCityData: CityInsuranceData = {
       publishDate: '2023-12-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.huzhou.gov.cn/art/2023/12/20/art_1229207903_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '在同一个医保结算年度内，职工医保普通门诊统筹起付标准为在职600元、退休300元。年度最高报销额度在职1700元、退休2200元。统筹报销比例：一级及以下医疗机构60%（退休65%）、二级医疗机构55%（退休60%）、三级医疗机构50%（退休55%）。'
     },
     {

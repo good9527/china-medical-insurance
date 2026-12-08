@@ -7,19 +7,19 @@ export const nanningCityData: CityInsuranceData = {
   provinceName: '广西壮族自治区',
   hotline: '0771-12393',
   officialPortalUrl: 'http://ybj.nanning.gov.cn/',
-  lastUpdated: '2026-11-04',
+  lastUpdated: '2026-12-08',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
     {
       docId: 'nn-employee-outpatient-2022-31',
-      title: '南宁市职工基本医疗保险门诊共济保障机制实施细则',
-      docNumber: '南府规〔2022〕31号',
-      issuingDept: ['南宁市人民政府', '南宁市医疗保障局'],
-      publishDate: '2022-12-08',
-      effectiveDate: '2023-01-01',
+      title: '关于调整优化广西职工基本医疗保险普通门诊统筹政策的通知（含南宁市实施细则）',
+      docNumber: '桂医保规〔2024〕2号',
+      issuingDept: ['广西壮族自治区医疗保障局', '南宁市医疗保障局'],
+      publishDate: '2024-03-28',
+      effectiveDate: '2024-04-01',
       status: 'active',
-      officialUrl: 'http://ybj.nanning.gov.cn/zwgk/zcfg/202212/t20221215_4289012.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '参保职工门诊起付标准一级100元、二级200元、三级300元。统筹支付比例一级60%（退休65%）、二级55%（退休60%）、三级50%（退休55%）。年度门诊统筹最高支付限额在职2000元，退休2600元。'
     },
     {
@@ -30,7 +30,7 @@ export const nanningCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.nanning.gov.cn/zwgk/zcfg/202411/t20241125_4678129.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级400元、一级200元；在职支付比例三级85%、二级90%、一级92%（退休人员分别为88%、93%、95%）。居民住院起付线三级600元/60%、二级300元/75%、一级100元/90%，基本统筹限额15万元。'
     }
   ],

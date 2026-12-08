@@ -35,7 +35,7 @@ export const yichangCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.yichang.gov.cn/content-21-50123-1.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '宜府办发〔2023〕51号明确自2024年1月1日起施行：住院起付线一级200元、二级500元、三级1000元，年度内住院2次及以上的起付标准减半。统筹基金政策范围内支付比例一级92%、二级90%、三级88%（退休人员增加2%）。职工基本统筹年度最高支付限额为15万元，超过部分进入大额医疗保险补助。城乡居民医保住院起付标准一级200元、二级500元、三级1000元，报销比例一级85%、二级75%、三级60%。'
     },
     {

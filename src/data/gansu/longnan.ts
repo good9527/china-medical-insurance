@@ -30,7 +30,7 @@ export const longnanData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.longnan.gov.cn/art/2024/11/25/art_11221_1345672.html',
+      officialUrl: 'https://ylbz.gansu.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级200元；在职支付比例三级85%、二级88%、一级92%（退休人员各提高3%）。居民住院起付线：三级950元、二级500元、一级200元，报销比例分别为65%、75%、85%。居民基层门诊免起付线，报销60%，年限额150元。'
     }
   ],

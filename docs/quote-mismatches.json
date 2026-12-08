@@ -400,26 +400,6 @@
     "codeValue": "200元"
   },
   {
-    "cityCode": "370200",
-    "cityName": "青岛市",
-    "provinceName": "山东省",
-    "category": "职工住院-三级起付线",
-    "docTitle": "青岛市人民政府办公厅关于建立健全职工基本医疗保险门诊共济保障机制的实施意见",
-    "quoteSnippet": "一级及社区100元，二级及三级200元",
-    "quoteValue": "200元",
-    "codeValue": "800元"
-  },
-  {
-    "cityCode": "370200",
-    "cityName": "青岛市",
-    "provinceName": "山东省",
-    "category": "职工门诊-起付线",
-    "docTitle": "青岛市人民政府办公厅关于建立健全职工基本医疗保险门诊共济保障机制的实施意见",
-    "quoteSnippet": "职工普通门诊统筹起付线：一级及社区100元",
-    "quoteValue": "100元",
-    "codeValue": "0元"
-  },
-  {
     "cityCode": "370700",
     "cityName": "潍坊市",
     "provinceName": "山东省",

@@ -31,7 +31,7 @@ export const changshaData: CityInsuranceData = {
       publishDate: '2024-11-25',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.changsha.gov.cn/zwgk/zcfg/202411/t20241128_11678943.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '职工住院起付线：省部属1500元、三级1100元、二级800元、一级500元、基层200元；在职支付比例分别为80%、85%、90%、92%、93%（退休人员各加2%）。居民住院起付线：省部属2000元、三级1200元、二级800元、一级500元、基层200元；报销比例分别为60%、65%、80%、82%、85%。同一年度内同级别多次住院，起付线减半。大病保险起付线1.6万元，分段报销60%-85%，封顶40万元。'
     }
   ],

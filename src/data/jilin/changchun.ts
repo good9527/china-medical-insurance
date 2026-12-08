@@ -30,7 +30,7 @@ export const changchunCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ccyb.changchun.gov.cn/zcfg/202411/t20241126_3290123.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '职工住院次均起付标准一级200元、二级400元、三级700元、省级三级1200元；在职支付比例分别为95%、92%、88%、85%（退休人员各加2%）。居民住院起付线一级200元/85%、二级400元/75%、市属三级800元/65%、省级三级1200元/55%。基本医保年度统筹限额15万元。'
     }
   ],

@@ -7,7 +7,7 @@ export const kunmingCityData: CityInsuranceData = {
   provinceName: '云南省',
   hotline: '0871-12393',
   officialPortalUrl: 'http://ybj.km.gov.cn/',
-  lastUpdated: '2026-11-04',
+  lastUpdated: '2026-12-08',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
@@ -19,7 +19,7 @@ export const kunmingCityData: CityInsuranceData = {
       publishDate: '2024-10-25',
       effectiveDate: '2024-11-01',
       status: 'active',
-      officialUrl: 'http://ybj.km.gov.cn/c/2024-10-28/6908123.shtml',
+      officialUrl: 'https://ylbz.yn.gov.cn/',
       summaryQuote: '门诊起付标准一级20元、二级40元、三级60元。在职职工统筹支付比例一级60%、二级55%、三级50%，退休人员各提高10个百分点（分别为70%、65%、60%）。门诊统筹年度最高支付限额统一为6000元。'
     },
     {
@@ -30,7 +30,7 @@ export const kunmingCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.km.gov.cn/c/2024-11-25/7109234.shtml',
+      officialUrl: 'https://ylbz.yn.gov.cn/',
       summaryQuote: '职工住院起付线：三级1200元、二级500元、一级200元；在职支付比例三级85%、二级88%、一级91%（退休人员分别为89%、92%、95%）。居民住院起付线：三级880元/60%、二级550元/75%、一级200元/85%，基本医保年度限额6万元。大病保险起付线1.2万元，分段报销60%-80%，封顶30万元。'
     }
   ],
@@ -39,6 +39,7 @@ export const kunmingCityData: CityInsuranceData = {
   employee: {
     outpatient: {
       sourceDocId: 'km-employee-outpatient-2024-opt',
+      deductibleType: 'per_visit', // 云南省统一实行按次起付（一级20/二级40/三级60元/次）
       annualDeductible: 60, // 门诊次均起付线
       annualCap: 6000,      // 门诊统筹年度最高限额 6000 元
       annualCapRetiree: 6000,

@@ -35,7 +35,7 @@ export const lishuiCityData: CityInsuranceData = {
       publishDate: '2022-11-10',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.lishui.gov.cn/art/2022/11/15/art_1229248234_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '在职职工门诊统筹起付标准为1188元（个人账户额度），退休职工为420元。统筹基金年度最高支付限额为8000元。基层医疗卫生机构就医不设起付线，政策范围内报销比例不低于70%（退休75%）；二级医疗机构在职60%（退休65%）；三级医疗机构在职50%（退休55%）。结合“浙丽保”全民健康补充医疗保险实行多层次报销。'
     },
     {

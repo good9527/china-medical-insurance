@@ -35,7 +35,7 @@ export const nantongCityData: CityInsuranceData = {
       publishDate: '2024-05-10',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'https://ybj.nantong.gov.cn/ntsylbzj/zcfg/content/7e883fb0-2345-4203-b097-f0b982123.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级及以下200元；二次减半，三次免除。统筹支付比例三级87%、二级92%、一级95%（退休提高3%-5%）。居民住院起付线三级800元、二级500元、一级200元，比例一级85%、二级75%、三级65%。大病保险起付线1.5万元。'
     }
   ],

@@ -30,7 +30,7 @@ export const shizuishanData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.shizuishan.gov.cn/zwgk/zcfg/202411/t20241126_5190123.html',
+      officialUrl: 'https://ybj.nx.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级400元、一级200元；在职支付比例三级85%、二级88%、一级92%（退休人员提高至89%、92%、95%）。居民住院起付线三级700元/60%、二级300元/75%、一级100元/85%。基本统筹限额15万元。'
     }
   ],

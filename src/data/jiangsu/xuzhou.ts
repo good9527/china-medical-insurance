@@ -46,7 +46,7 @@ export const xuzhouCityData: CityInsuranceData = {
       publishDate: '2024-10-15',
       effectiveDate: '2024-10-15',
       status: 'active',
-      officialUrl: 'https://ybj.xz.gov.cn/zwgk/002002/202410/t20241018_912345.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '巩固城乡居民医疗保障水平，全面落实门诊统筹与两病慢特病保障，支持使用职工个人账户家庭共济缴纳居民医保费，确保基本医保与大病保险一体化联网直接结算。'
     }
   ],

@@ -30,7 +30,7 @@ export const jiuquanData: CityInsuranceData = {
       publishDate: '2024-11-22',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jiuquan.gov.cn/art/2024/11/28/art_11221_1345672.html',
+      officialUrl: 'https://ylbz.gansu.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级450元、一级200元；在职统筹支付比例三级85%、二级89%、一级92%（退休各提3%）。居民住院起付线：三级900元、二级450元、一级200元，报销比例分别为65%、75%、85%。居民基层门诊免起付线，报销60%，年限额150元。'
     }
   ],

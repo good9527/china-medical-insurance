@@ -30,7 +30,7 @@ export const aksuData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.aks.gov.cn/zwgk/zcfg/202411/t20241126_891234.html',
+      officialUrl: 'https://ylbzj.xinjiang.gov.cn/',
       summaryQuote: '职工住院起付线：三级900元、二级400元、一级200元；在职支付比例三级85%、二级88%、一级92%（退休人员加3%-4%）。居民住院起付线三级800元/60%、二级300元/75%、一级100元/85%。基本统筹限额15万元。'
     }
   ],

@@ -31,7 +31,7 @@ export const lanzhouData: CityInsuranceData = {
       publishDate: '2024-11-18',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.lanzhou.gov.cn/art/2024/11/20/art_11221_1345672.html',
+      officialUrl: 'https://ylbz.gansu.gov.cn/',
       summaryQuote: '职工住院起付线：三级甲等1000元、三级600元、二级400元、一级200元；在职支付比例三甲85%、三级86%、二级90%、一级92%（退休人员各提高3%）。居民住院起付线：三甲1400元、三级600元、二级400元、一级200元、社区100元；报销比例分别为65%、70%、80%、85%、90%。居民普通门诊乡镇卫生院及社区70%，免起付线，年度封顶130元。'
     }
   ],

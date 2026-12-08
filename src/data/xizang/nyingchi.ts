@@ -19,7 +19,7 @@ export const nyingchiData: CityInsuranceData = {
       publishDate: '2021-12-25',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html',
+      officialUrl: 'https://ybj.xizang.gov.cn/',
       summaryQuote: '在职职工门诊年度累计起付标准为200元（退休140元）。统筹支付比例一级及以下80%（退休90%）、二级70%（退休80%）、三级60%（退休70%）。门诊统筹年度最高支付限额提高至5000元。'
     },
     {
@@ -30,7 +30,7 @@ export const nyingchiData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xizang.gov.cn/zwgk/zcfg/202411/t20241126_3490127.html',
+      officialUrl: 'https://ybj.xizang.gov.cn/',
       summaryQuote: '职工住院起付线：三级600元、二级300元、一级100元；在职支付比例三级90%、二级92%、一级95%（退休人员提高至94%、96%、98%）。居民住院起付线三级500元/70%、二级200元/80%、一级100元/90%。基本统筹限额15万元。'
     }
   ],

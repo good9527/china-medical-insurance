@@ -7,7 +7,7 @@ export const baotouData: CityInsuranceData = {
   provinceName: '内蒙古自治区',
   hotline: '0472-12393',
   officialPortalUrl: 'http://ybj.baotou.gov.cn/',
-  lastUpdated: '2026-03-01',
+  lastUpdated: '2026-12-08',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
@@ -30,7 +30,7 @@ export const baotouData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.baotou.gov.cn/art/2024/11/25/art_11221_1345672.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '职工住院起付线：三级1000元、二级500元、一级300元；在职统筹支付比例三级85%、二级88%、一级92%（退休各加3%）。居民住院起付线三级800元/60%、二级450元/75%、一级200元/85%。居民基层门诊免起付线，报销50%，年限额200元。'
     }
   ],
@@ -39,7 +39,8 @@ export const baotouData: CityInsuranceData = {
   employee: {
     outpatient: {
       sourceDocId: 'bt-employee-outpatient-2023',
-      annualDeductible: 500, // 门诊年度起付线
+      annualDeductible: 500, // 门诊年度起付线（在职三级500）
+      annualDeductibleRetiree: 300, // 退休人员门诊起付线优待（一级50/二级200/三级300）
       annualCap: 4000,       // 在职限额 4000 元
       annualCapRetiree: 5000,// 退休限额 5000 元
       tierBenefits: {

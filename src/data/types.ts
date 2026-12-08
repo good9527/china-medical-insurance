@@ -124,6 +124,20 @@ export interface InsuranceTypePackage {
   remoteMedical: RemoteMedicalRule;
 }
 
+// 数据可信度与权威核验分层
+export type DataVerificationTier =
+  | 'L1_OFFICIAL_VERIFIED'   // 已逐城核对官方红头原文，独立参数且无异常冲突
+  | 'L2_PROVINCIAL_UNIFIED'  // 省级/直辖市/兵团统一统筹，执行省级统一红头文件
+  | 'L3_TEMPLATE_PENDING';   // 暂参考省级基准框架，待逐城核验地市级红头原文
+
+export interface DataProvenance {
+  verificationTier: DataVerificationTier;
+  poolingLevel: 'provincial' | 'municipal';
+  tierLabel: string;          // 前端展示徽标文本
+  verifiedAt?: string;        // 最近联网核验日期
+  fallbackPortalUrl?: string; // 省级医保局权威保底门户
+}
+
 // 城市完整医保政策包
 export interface CityInsuranceData {
   cityCode: string;           // 行政代码，如 '610100'
@@ -133,6 +147,7 @@ export interface CityInsuranceData {
   hotline: string;            // 医保政务热线，如 '029-12393'
   officialPortalUrl: string;  // 市医保局官网主页
   lastUpdated?: string;       // 政策最近权威核验更新日期，如 '2026-03-01'
+  provenance?: DataProvenance; // 数据权威核验等级与统筹层级元数据
   sourceDocs: OfficialPolicyDoc[]; // 本地市收录的所有官方红头文件
   employee: InsuranceTypePackage;  // 城镇职工医保政策
   resident: InsuranceTypePackage;  // 城乡居民医保政策

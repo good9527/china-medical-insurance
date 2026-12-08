@@ -19,7 +19,7 @@ export const ngariData: CityInsuranceData = {
       publishDate: '2021-12-25',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xizang.gov.cn/zwgk/zcfg/202305/t20230510_3190823.html',
+      officialUrl: 'https://ybj.xizang.gov.cn/',
       summaryQuote: '在职职工门诊年度累计起付标准为200元（退休140元）。统筹支付比例一级及以下80%（退休90%）、二级70%（退休80%）、三级60%（退休70%）。门诊统筹年度最高支付限额提高至5000元。'
     },
     {

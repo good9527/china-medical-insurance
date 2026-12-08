@@ -19,7 +19,7 @@ export const danzhouCityData: CityInsuranceData = {
       publishDate: '2021-12-15',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.hainan.gov.cn/zwgk/zcfg/202112/t20211220_3108912.html',
+      officialUrl: 'https://ybj.hainan.gov.cn/',
       summaryQuote: '门诊年度起付标准一级及以下10元、二级50元、三级100元。统筹支付比例一级及以下70%、二级60%、三级50%。年度门诊统筹最高支付标准在职1500元，退休人员2000元。'
     },
     {
@@ -30,7 +30,7 @@ export const danzhouCityData: CityInsuranceData = {
       publishDate: '2024-11-25',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.hainan.gov.cn/zwgk/zcfg/202411/t20241130_3490124.html',
+      officialUrl: 'https://ybj.hainan.gov.cn/',
       summaryQuote: '职工住院起付线：三级600元、二级300元、一级150元；在职支付比例三级85%、二级88%、一级92%（退休人员提高至89%、92%、95%）。居民住院起付线三级600元/65%、二级300元/75%、一级100元/90%。全省统筹基本医保年度限额26万元。'
     }
   ],

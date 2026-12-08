@@ -7,7 +7,7 @@ export const beihaiCityData: CityInsuranceData = {
   provinceName: '广西壮族自治区',
   hotline: '0779-12393',
   officialPortalUrl: 'http://ybj.beihai.gov.cn/',
-  lastUpdated: '2026-11-04',
+  lastUpdated: '2026-12-08',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
@@ -20,7 +20,7 @@ export const beihaiCityData: CityInsuranceData = {
       effectiveDate: '2023-01-01',
       status: 'active',
       officialUrl: 'http://ybj.beihai.gov.cn/zwgk/zcfg/202212/t20221222_2568190.html',
-      summaryQuote: '职工门诊统筹起付标准一级100元、二级200元、三级300元。统筹支付比例一级及以下60%（退休65%）、二级55%（退休60%）、三级50%（退休55%）。门诊统筹年度最高支付限额在职职工1800元，退休人员2400元。'
+      summaryQuote: '职工门诊统筹起付标准一级100元、二级200元、三级300元。统筹支付比例一级及以下60%（退休65%）、二级55%（退休60%）、三级50%（退休55%）。门诊统筹年度最高支付限额在职职工2000元，退休人员2600元（桂医保规〔2024〕2号）。'
     },
     {
       docId: 'bh-medical-treatment-policy-2023',
@@ -51,8 +51,8 @@ export const beihaiCityData: CityInsuranceData = {
     outpatient: {
       sourceDocId: 'bh-employee-outpatient-2022',
       annualDeductible: 300,
-      annualCap: 1800,
-      annualCapRetiree: 2400,
+      annualCap: 2000, // 依据桂医保规〔2024〕2号全区统一调整为在职2000元
+      annualCapRetiree: 2600, // 依据桂医保规〔2024〕2号全区统一调整为退休2600元
       tierBenefits: {
         community: { tierName: '基层及一级定点医疗机构', deductible: 100, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },
         tier1: { tierName: '一级定点医疗机构', deductible: 100, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },

@@ -30,7 +30,7 @@ export const ulanqabData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.ulan-qab.gov.cn/art/2024/11/25/art_11221_1345672.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '职工住院起付线：三级1000元、二级500元、一级300元；在职支付比例三级85%、二级88%、一级92%（退休各加3%）。居民住院起付线三级800元/60%、二级450元/75%、一级200元/85%。居民基层门诊免起付线，报销50%，年限额200元。'
     }
   ],

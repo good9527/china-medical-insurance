@@ -35,7 +35,7 @@ export const taizhouZjCityData: CityInsuranceData = {
       publishDate: '2021-12-15',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.zjtz.gov.cn/art/2021/12/18/art_1229048877_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '门诊医疗费用在个人账户当年资金用完后由统筹基金支付，起付标准为在职500元、退休250元。统筹基金年度累计最高报销额度在职10000元、退休人员12000元。统筹基金支付比例：基层定点卫生医疗机构75%（参与医改基层最高86%）、二级医疗机构70%、三级医疗机构60%（退休人员倾斜增加5%）。'
     },
     {

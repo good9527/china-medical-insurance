@@ -35,7 +35,7 @@ export const changzhouCityData: CityInsuranceData = {
       publishDate: '2022-12-23',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.changzhou.gov.cn/html/ybj/2022/KLFMGLPP_1226/12345.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '在职职工门诊起付标准为600元，退休人员为400元。年度最高支付限额在职10000元，退休人员12000元。支付比例：基层一级及以下医疗机构在职80%（退休85%）、二级医疗机构在职70%（退休75%）、三级医疗机构在职60%（退休65%）。'
     },
     {

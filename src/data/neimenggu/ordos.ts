@@ -30,7 +30,7 @@ export const ordosData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.ordos.gov.cn/art/2024/11/25/art_11221_1345672.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '职工住院起付线：三级1000元、二级500元、一级300元；在职统筹支付比例三级87%、二级90%、一级93%（退休各加3%）。居民住院起付线三级800元/65%、二级450元/80%、一级200元/88%。居民基层门诊免起付线，报销60%，年限额250元。'
     }
   ],

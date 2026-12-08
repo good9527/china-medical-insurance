@@ -35,7 +35,7 @@ export const lianyungangCityData: CityInsuranceData = {
       publishDate: '2022-11-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.lyg.gov.cn/art/2022/11/20/art_50280_3970123.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级及基层200元（当年第二次住院起付线减半，第三次及以上免除）。统筹支付比例三级87%、二级91%、一级95%（退休提高3%-5%）。居民住院起付线三级800元、二级500元、一级200元，比例一级85%、二级75%、三级65%。大病保险起付线1.5万元。'
     },
     {

@@ -20,8 +20,11 @@
             <view class="page-title-stack">
               <view class="title-row">
                 <text class="page-main-title">{{ currentCity.cityName }} · 医保报销待遇</text>
-                <view class="city-indicator-chip">
-                  <text class="city-indicator-txt">现行有效标准</text>
+                <view
+                  class="city-indicator-chip"
+                  :class="currentCity.provenance ? 'tier-' + currentCity.provenance.verificationTier.toLowerCase() : ''"
+                >
+                  <text class="city-indicator-txt">{{ currentCity.provenance?.tierLabel || '现行有效标准' }}</text>
                 </view>
               </view>
             </view>
@@ -1070,6 +1073,30 @@ onShow(() => {
   height: 24px;
   border-radius: 9999px;
   box-sizing: border-box;
+}
+
+.city-indicator-chip.tier-l1_official_verified {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(16, 185, 129, 0.28);
+}
+.city-indicator-chip.tier-l1_official_verified .city-indicator-txt {
+  color: #047857;
+}
+
+.city-indicator-chip.tier-l2_provincial_unified {
+  background: rgba(37, 99, 235, 0.08);
+  border-color: rgba(37, 99, 235, 0.25);
+}
+.city-indicator-chip.tier-l2_provincial_unified .city-indicator-txt {
+  color: #1d4ed8;
+}
+
+.city-indicator-chip.tier-l3_template_pending {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+.city-indicator-chip.tier-l3_template_pending .city-indicator-txt {
+  color: #b45309;
 }
 
 .city-indicator-txt {

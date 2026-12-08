@@ -24,7 +24,7 @@ export const wenzhouCityData: CityInsuranceData = {
       publishDate: '2022-11-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.wenzhou.gov.cn/art/2022/11/20/art_1229246445_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '职工医保门诊统筹起付标准为在职600元、退休400元。统筹基金年度最高支付限额为10000元。起付线以上政策范围内报销比例：基层医疗机构80%（退休85%）、二级及其他医疗机构70%（退休75%）、三级医疗机构60%（退休65%）。'
     },
     {

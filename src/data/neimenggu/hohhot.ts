@@ -19,7 +19,7 @@ export const hohhotCityData: CityInsuranceData = {
       publishDate: '2022-12-05',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.huhhot.gov.cn/zwgk/zcfg/202212/t20221210_1390124.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '门诊年度起付标准统一为1000元。在职职工支付比例二级及以下80%、三级60%，退休人员各增加5个百分点（分别为85%、65%）。年度累计最高支付限额在职5000元，退休人员6000元。'
     },
     {
@@ -30,7 +30,7 @@ export const hohhotCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.huhhot.gov.cn/zwgk/zcfg/202411/t20241126_1590123.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '职工住院起付线：三级1000元、二级500元、一级300元；在职支付比例三级85%、二级88%、一级92%（退休人员分别为89%、92%、95%）。居民住院起付线三级800元/60%、二级400元/75%、一级100元/85%。基本统筹限额15万元。大病保险起付线1.4万元，分段报销60%-75%，封顶35万元。'
     }
   ],

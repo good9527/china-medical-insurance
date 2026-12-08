@@ -1,4 +1,5 @@
 import type { CityInsuranceData } from './types';
+import { attachProvenanceToCities } from './officialSourceRegistry';
 import { shaanxiCities } from './shaanxi';
 import { beijingCityData } from './beijing';
 import { tianjinCityData } from './tianjin';
@@ -75,6 +76,9 @@ for (const city of allCities) {
     city.employee.outpatient.annualDeductible = 0;
   }
 }
+
+// 统一注入全国 348 统筹区数据权威核验分级与省级保底门户元数据
+attachProvenanceToCities(allCities);
 
 // 根据统筹区编码检索医保数据
 export function getCityDataByCode(cityCode: string): CityInsuranceData | undefined {

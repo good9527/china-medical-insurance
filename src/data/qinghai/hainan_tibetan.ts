@@ -19,7 +19,7 @@ export const hainanTibetanData: CityInsuranceData = {
       publishDate: '2021-12-28',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.hainanzhou.gov.cn/zwgk/zcfg/202112/t20211230_3190823.html',
+      officialUrl: 'https://ybj.qinghai.gov.cn/',
       summaryQuote: '门诊统筹不设起付标准。统筹基金支付比例二级及以下60%（退休70%）、三级50%（退休60%）。门诊统筹每人每年最高支付限额统一为2000元。'
     },
     {

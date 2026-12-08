@@ -24,7 +24,7 @@ export const shaoxingCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.sx.gov.cn/art/2023/11/25/art_1229248234_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '在职职工门诊起付标准为400元，退休人员为200元。门诊统筹年度最高支付限额在职5000元、退休6000元。统筹支付比例：基层医疗卫生机构在职80%（退休85%）、二级医疗机构在职70%（退休75%）、三级医疗机构在职60%（退休65%）。'
     },
     {
@@ -46,7 +46,7 @@ export const shaoxingCityData: CityInsuranceData = {
       publishDate: '2024-12-31',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.sx.gov.cn/art/2024/12/31/art_1229248234_5923456.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '全市统一规范基本医疗保险与大病保险待遇，符合大病保险支付范围的费用，住院起付标准调整为18000元，支付比例为70%，最高支付限额40万元；医疗救助对象起付标准减半且报销比例提高至80%。'
     }
   ],

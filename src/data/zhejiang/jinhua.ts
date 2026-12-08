@@ -35,7 +35,7 @@ export const jinhuaCityData: CityInsuranceData = {
       publishDate: '2021-12-18',
       effectiveDate: '2022-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.jinhua.gov.cn/art/2021/12/20/art_1229170385_58931234.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '职工医保门诊统筹起付标准为在职600元、退休300元。统筹基金年度最高支付限额为8000元。市内基层定点医疗机构普通门诊合规费用在职由统筹基金按70%比例报销、退休人员按75%比例报销；二级医疗机构在职60%（退休65%）；三级医疗机构在职50%（退休55%）。'
     },
     {

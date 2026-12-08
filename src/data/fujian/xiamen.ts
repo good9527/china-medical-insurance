@@ -30,7 +30,7 @@ export const xiamenCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xm.gov.cn/zwgk/zcjd/202411/t20241125_2891234.htm',
+      officialUrl: 'https://ybj.fujian.gov.cn/',
       summaryQuote: '城乡居民在基层公立定点医疗机构门诊使用国家基本药物不设起付线，报销55%-60%。住院起付线：三级1000元、二级400元、一级100元；报销比例三级70%、二级80%、一级90%。统筹基金年度最高支付限额10万元。'
     }
   ],

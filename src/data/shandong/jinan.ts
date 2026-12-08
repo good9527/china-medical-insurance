@@ -24,7 +24,7 @@ export const jinanCityData: CityInsuranceData = {
       publishDate: '2022-12-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.jinan.gov.cn/art/2022/12/22/art_1234_189201.html',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '在一个医疗年度内，职工门诊起付线为社区及一级机构200元、二级机构400元、三级机构800元；起付标准合并计算。一级及社区医疗机构在职报销80%（退休85%）、二级医疗机构在职报销70%（退休75%）、三级医疗机构在职报销60%（退休65%）。门诊统筹现行年度最高支付限额在职职工6000元，退休人员7000元。'
     },
     {
@@ -35,7 +35,7 @@ export const jinanCityData: CityInsuranceData = {
       publishDate: '2024-11-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.jinan.gov.cn/art/2024/11/25/art_1234_198762.html',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：三级1000元、二级及一级400元、社区200元（第二次减半，第三次起免除）。在职职工报销比例三级88%（退休91%）、二级93%（退休96%）、一级93%（退休96%）。年度统筹最高支付限额60万元。居民住院起付线：三级1000元、二级及一级400元、社区200元；报销比例三级70%、二级75%、一级80%、社区85%，年度限额25万元。居民普通门诊签约基层机构免起付线，报销65%，限额500元。'
     }
   ],
