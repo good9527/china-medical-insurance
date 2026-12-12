@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="China Medical Insurance Platform Preview (Light)">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <linearGradient id="accent-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="400" rx="16" fill="url(#bg-light)" stroke="#e2e8f0" stroke-width="1.5" />
+  <rect x="0" y="0" width="960" height="4" rx="2" fill="url(#accent-grad-light)" />
+
+  <!-- Header -->
+  <text x="48" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="1.6" fill="#059669">CHINA MEDICAL INSURANCE PLATFORM · CIVIC OPEN DATA</text>
+  <rect x="802" y="34" width="110" height="28" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="1" />
+  <circle cx="820" cy="48" r="4" fill="#059669" />
+  <text x="832" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#065f46">LIVE H5</text>
+
+  <text x="48" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="28" font-weight="700" fill="#0f172a">全国医疗保险待遇估算与政策知识库平台</text>
+  <text x="48" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="14" fill="#475569">官方红头公文穿透溯源 · 门诊 / 住院 / 大病 / 异地就医直接结算精算 · 纯静态免安装运行</text>
+
+  <!-- KPI Cards -->
+  <rect x="48" y="154" width="276" height="104" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <text x="72" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#64748b">全国医保统筹区覆盖</text>
+  <text x="72" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#059669">348 / 348</text>
+  <text x="72" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#64748b">31 省区市及新疆生产建设兵团 100% 建模</text>
+
+  <rect x="342" y="154" width="276" height="104" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <text x="366" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#64748b">自动化测算断言校验</text>
+  <text x="366" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#2563eb">17,794</text>
+  <text x="366" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#64748b">覆盖职工/居民/大病/异地多梯次结算场景</text>
+
+  <rect x="636" y="154" width="276" height="104" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <text x="660" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#64748b">规范与防错巡检体系</text>
+  <text x="660" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="700" fill="#0f172a">7 重门禁</text>
+  <text x="660" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#64748b">公文校验 + 防错拦截 + 特例白名单 + 巡检</text>
+
+  <!-- Module Pills -->
+  <rect x="48" y="282" width="204" height="72" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <text x="66" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#0f172a">待遇精算引擎</text>
+  <text x="66" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#475569">calculator.ts 分段精算</text>
+
+  <rect x="268" y="282" width="204" height="72" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <text x="286" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#0f172a">公文穿透溯源</text>
+  <text x="286" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#475569">强绑定发文字号与官网出处</text>
+
+  <rect x="488" y="282" width="204" height="72" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <text x="506" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#0f172a">智能防错巡检</text>
+  <text x="506" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#475569">随机 35 城抽检 + 级联审计</text>
+
+  <rect x="708" y="282" width="204" height="72" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <text x="726" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#0f172a">12393 便民服务</text>
+  <text x="726" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11" fill="#475569">热线索引与双城政策对比</text>
+</svg>

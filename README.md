@@ -1,150 +1,166 @@
-# 全国医疗保险待遇估算与政策知识库平台 (China Medical Insurance Platform)
+<div align="center">
+
+# 全国医疗保险待遇估算与政策知识库平台
+
+**China Medical Insurance Platform · 覆盖全国 348 个医保统筹区 · 公开红头文件穿透溯源**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-%E5%9C%A8%E7%BA%BF%E8%AE%BF%E9%97%AE-059669?style=flat-square&labelColor=18181b)](https://good9527.github.io/china-medical-insurance/)
+[![CI](https://img.shields.io/github/actions/workflow/status/good9527/china-medical-insurance/ci.yml?style=flat-square&labelColor=18181b&color=059669&label=CI)](https://github.com/good9527/china-medical-insurance/actions/workflows/ci.yml)
+[![Pages](https://img.shields.io/github/actions/workflow/status/good9527/china-medical-insurance/deploy-pages.yml?style=flat-square&labelColor=18181b&color=3b82f6&label=Pages)](https://github.com/good9527/china-medical-insurance/actions/workflows/deploy-pages.yml)
+[![Coverage](https://img.shields.io/badge/Regions-348%20%2F%20348%20(100%25)-059669?style=flat-square&labelColor=18181b)](#features)
+[![Assertions](https://img.shields.io/badge/Assertions-17%2C794%20Checks-3b82f6?style=flat-square&labelColor=18181b)](#quality)
+[![Stack](https://img.shields.io/badge/Stack-Vue%203%20%C2%B7%20Uni--app%20%C2%B7%20TS-27272a?style=flat-square&labelColor=18181b)](#architecture)
+[![License](https://img.shields.io/badge/License-MIT-27272a?style=flat-square&labelColor=18181b)](LICENSE)
+
+[在线直达使用](https://good9527.github.io/china-medical-insurance/) · [核心特性](#features) · [架构总览](#architecture) · [本地运行](#quickstart) · [质量门禁](#quality) · [政策共建](#contribute) · [开源矩阵](#ecosystem)
+
+</div>
 
 <p align="center">
   <a href="https://good9527.github.io/china-medical-insurance/">
-    <img src="https://img.shields.io/badge/在线免安装体验-点击直达-007AFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="docs/preview-light.svg" />
+      <img alt="China Medical Insurance Platform Preview" src="docs/preview-dark.svg" width="100%" />
+    </picture>
   </a>
-  <img src="https://img.shields.io/badge/覆盖统筹区-348%20%2F%20348%20(100%25)-success?style=for-the-badge&logo=china" alt="Coverage">
-  <img src="https://img.shields.io/badge/自动化断言-7%2C184%20Passed-blue?style=for-the-badge&logo=jest" alt="Tests">
-  <img src="https://img.shields.io/badge/前端框架-Vue%203%20%2B%20Uni--app-brightgreen?style=for-the-badge&logo=vuedotjs" alt="Vue3">
-  <img src="https://img.shields.io/badge/语言-TypeScript-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript">
-  <img src="https://img.shields.io/badge/开源协议-MIT-orange?style=for-the-badge" alt="License">
 </p>
 
 ---
 
-> **免安装直达访问**：
-> 本平台已通过 GitHub Actions 自动化流水线实时编译托管，任何手机、电脑浏览器均可免安装即点即用：
-> **[https://good9527.github.io/china-medical-insurance/](https://good9527.github.io/china-medical-insurance/)**
-
----
+> **在线免安装体验**：平台通过 GitHub Pages 实时构建托管，手机端与桌面端浏览器均可直接打开使用：**[https://good9527.github.io/china-medical-insurance/](https://good9527.github.io/china-medical-insurance/)**
 
 ## 项目简介
 
-**全国医疗保险待遇估算与政策知识库平台**是一个面向全国参保人的民生级开源工具与公开政策数据库。本项目完整收录并结构化建模了中国内地 **31 个省、自治区、直辖市及新疆生产建设兵团下辖的全部 348 个医保统筹区**现行有效的基本医疗保险待遇政策。
+**全国医疗保险待遇估算与政策知识库平台**是面向全国参保人的民生开源工具与公开政策知识库，完整收录并结构化建模了中国内地 **31 个省、自治区、直辖市及新疆生产建设兵团下辖 348 个医保统筹区**的现行基本医疗保险待遇政策。
 
-平台不仅支持在手机端、网页端即时进行精确到分、严丝合缝的医保报销金额预估，更建立了一整套**官方红头文件穿透式溯源体系**与**多维智能巡检引擎**，杜绝政策滞后、倒挂与非标误填。
+平台支持在移动端与 Web 端即时进行门诊、住院、大病与异地就医报销金额预估，并配套**官方红头文件穿透溯源体系**与**自动化防错巡检引擎**，持续校验数据时效性与计算一致性。
 
-> **合规声明**：
-> 本平台所展示政策参数与估算结果均基于地方医疗保障局及政府公开发布的规范性红头文件计算，旨在提供便民参考与普惠知识普及。参保人实际报销金额请以就医定点医疗机构出具的《基本医疗保险门诊/住院收费收据及费用结算清单》和医保信息平台实时结算凭单为准。
+> [!NOTE]
+> **合规声明**：本平台展示的所有政策参数与估算结果均依据地方医疗保障局及人民政府公开发布的规范性文件计算，仅作便民参考与政策普及用途。实际报销结算金额请以就医定点医疗机构出具的收费票据及医保信息平台实时结算单为准。
 
 ---
 
+<a id="features"></a>
 ## 核心特色
 
-1. **全国 348 统筹区 100% 全量覆盖**：
-   - 涵盖全部 4 个直辖市、293 个地级市、30 个自治州、3 个盟、省直管县级行政区及新疆生产建设兵团下辖各师部。
-2. **多层次严谨估算引擎 (`src/engine/calculator.ts`)**：
-   - **职工基本医疗保险**：在职与退休人员多梯次区分、门诊共济累计起付与分段报销、门诊年度支付限额管控、退休起付倾斜减免。
-   - **城乡居民基本医疗保险**：普通门诊统筹、“两病”（高血压/糖尿病）专项用药报销、基层/一级/二级/三级定点医疗机构住院梯次支付。
-   - **大病保险 / 职工大额医疗费用补助**：合规自付段扣除、特例分段累进报销比例、多阶梯超高额兜底计算。
-   - **跨省/跨地市异地就医直接结算**：异地长期居住、异地转诊转院备案比例下浮、未备案急诊及常住临时就医扣减计算。
-3. **真实官方公文严格穿透溯源**：
-   - 数据拒绝网络营销号与二手非官方信息，所有参数均与当地医疗保障局（`ybj.*.gov.cn`）或人民政府（`*.gov.cn`）现行红头公文发文字号、发文单位、实施日期及官方来源强绑定。
-4. **工业级 7 重长效巡检与防错门禁 (`npm run check:all`)**：
-   - **自动化政策一致性审计**：全面防范字段缺失与空值；
-   - **智能防错规则库**：自动拦截报销比例倒挂、异常起付线混入；
-   - **法定特例白名单认证**：对北京二级 78%、成都高档三级 68%、德州 72% 等红头特例进行公文白名单强认证；
-   - **定期随机巡查与级联排查**：内置随机 35 统筹区抽检管道；一旦单点发现异常特征，自动触发全域级联扫描广播；
-   - **7,184 项全域场景自动化断言**：覆盖全国所有地级市真实案例的高密度自动化测试套件，持续守卫计算精准。
-5. **便民民生功能全矩阵**：
-   - **双城待遇横向对比**：一键对比两地起付线、门诊限额、住院报销比例差异；
-   - **预估凭证与海报导出**：支持一键生成精致的报销预估凭证卡片，方便转发分享给家中长辈；
-   - **全国 12393 专线智能索引**：内置全国 348 统筹区医保经办热线与经办大厅指引，一键拨打与检索。
+1. **全国 348 统筹区全量覆盖**：
+   - 完整涵盖 4 个直辖市、293 个地级市、30 个自治州、3 个盟、省直管县级行政区及新疆生产建设兵团各师部。
+2. **多层次待遇估算引擎 (`src/engine/calculator.ts`)**：
+   - **职工基本医疗保险**：区分在职与退休梯次、门诊共济累计起付与分段报销、门诊年度封顶线管控及退休倾斜减免。
+   - **城乡居民基本医疗保险**：普通门诊统筹、“两病”（高血压 / 糖尿病）专项用药保障、基层 / 一级 / 二级 / 三级定点医疗机构住院梯次支付。
+   - **大病保险 / 职工大额医疗费用补助**：合规自付段扣除、分段累进报销比例及超高额费用兜底计算。
+   - **跨省 / 跨地市异地就医直接结算**：覆盖异地长期居住、转诊转院备案以及未备案急诊 / 临时外出扣减计算。
+3. **官方红头文件穿透溯源**：
+   - 每条政策数据均绑定地方医保局（`ybj.*.gov.cn`）或人民政府（`*.gov.cn`）现行规范性文件的发文字号、发文单位、施行日期与官方来源链接，避免二手非官方口径误差。
+4. **7 重自动化防错与校验门禁 (`npm run check:all`)**：
+   - **政策规范审计**：拦截字段缺失、空值及逻辑冲突；
+   - **智能防错规则库**：自动识别报销比例倒挂、异常起付线等错误；
+   - **法定特例白名单**：针对各地真实红头特例（如北京二级 `78%`、成都高档三级 `68%`、德州 `72%` 等）建立可审计白名单；
+   - **定期随机抽检与级联排查**：支持随机抽取 35 城巡检，并在触发单点告警时联动全局审计；
+   - **全域场景自动化断言**：持续维护高精度测算断言套件（详见 `docs/.calc_test_summary.json`，累计 `17,794` 项断言校验）。
+5. **便民实用功能**：
+   - **双城政策横向对比**：直观比对两地起付线、门诊限额与各级医院住院报销比例；
+   - **预估凭证导出**：一键生成精算摘要凭证卡片，方便向家中长辈说明或保存备用；
+   - **全国 12393 服务专线索引**：内置 348 个统筹区医保经办咨询热线与经办指引。
 
 ---
 
-## 架构设计
+<a id="architecture"></a>
+## 架构总览
 
-```
+```text
 china-medical-insurance/
 ├── src/
-│   ├── data/                   # 全国 348 统筹区政策数据库
-│   │   ├── beijing/            # 北京市统筹数据
-│   │   ├── guangdong/          # 广东省 21 地市统筹数据
-│   │   ├── sichuan/            # 四川省 21 市州统筹数据
-│   │   ├── shaanxi/            # 陕西省 10 市及杨凌统筹数据
-│   │   └── ...                 # 涵盖全国各省、自治区、直辖市及兵团
-│   ├── engine/                 # 核心计算与质检引擎
-│   │   ├── calculator.ts       # 核心报销预估计算器（门诊、住院、大病、异地）
-│   │   ├── inspector/          # 智能体检引擎
-│   │   │   ├── rules.ts        # 智能巡检规则库（含法定特例白名单）
-│   │   │   └── inspector.ts    # 全量巡检、随机抽检与级联排查器
-│   │   └── __tests__/          # 7,184 项全域场景自动化断言套件
-│   ├── pages/                  # Uni-app 前端界面
-│   │   ├── index/              # 首页城市选择与待遇总览
-│   │   ├── calculator/         # 交互式医保报销预估计算器
-│   │   ├── policy/             # 官方政策详情与红头公文穿透溯源
-│   │   ├── compare/            # 双城医保政策横向深度对比
-│   │   └── service/            # 全国 12393 智能医保服务专线与经办导航
-│   └── scripts/                # 自动化运维与质检脚本
-│       ├── run-smart-inspection.ts  # 智能体检执行入口
-│       ├── monitor-policies.ts      # 医保官网连通与健康监控
-│       └── deep-policy-audit.ts     # 深度公文一致性审计
+│   ├── data/                        # 全国 348 统筹区政策数据库（按省、市结构化维护）
+│   ├── engine/                      # 核心估算与自动化质检引擎
+│   │   ├── calculator.ts            # 门诊 / 住院 / 大病 / 异地就医报销核心算子
+│   │   ├── inspector/               # 智能防错规则库 (rules.ts) 与巡检引擎 (inspector.ts)
+│   │   └── __tests__/               # 自动化测算断言测试集
+│   ├── pages/                       # Uni-app 前端页面（home / index / policy / ranking / remote / service / correction）
+│   └── scripts/                     # 数据校验、深度审计、官网监测与测算套件入口
+│       ├── validate-cities.ts       # 数据规范校验 (`audit:data`)
+│       ├── run-smart-inspection.ts  # 智能防错体检 (`audit:smart` / `audit:patrol`)
+│       ├── deep-nationwide-audit.ts # 深度公文一致性审计 (`audit:deep`)
+│       ├── monitor-policies.ts      # 医保官网连通性与健康监控 (`monitor:policies`)
+│       └── run-calculator-suite.ts  # 测算场景断言套 (`test:calc`)
+├── docs/                            # 审计基线报告与预览资源
 └── .github/
-    ├── workflows/              # GitHub Actions 自动化工作流 (CI/CD/Pages)
-    └── ISSUE_TEMPLATE/         # 社区政策纠偏与反馈表单
+    ├── workflows/                   # CI 验证 (ci.yml)、Pages 发布 (deploy-pages.yml) 与定时巡检
+    └── ISSUE_TEMPLATE/              # 政策纠偏反馈模板
 ```
 
 ---
 
-## 快速上手
+<a id="quickstart"></a>
+## 本地运行与构建
 
-### 1. 本地运行
-
-本项目推荐使用 Node.js 18+ 或 20+。
+推荐使用 **Node.js 18+** 或 **Node.js 20+ / 22+**：
 
 ```bash
-# 克隆仓库
+# 1. 克隆仓库
 git clone https://github.com/good9527/china-medical-insurance.git
 cd china-medical-insurance
 
-# 安装依赖
+# 2. 安装依赖
 npm install
 
-# 启动 H5 网页开发服务器（热重载）
+# 3. 启动 H5 本地开发服务器（热重载）
 npm run dev:h5
 ```
 
-本地服务启动后，浏览器访问控制台提示地址（如 `http://localhost:5173/`）即可实时预览。
+启动成功后，使用浏览器访问终端输出的地址（默认如 `http://localhost:5173/`）即可预览。
 
 ---
 
-## 自动化测试与质量保障门禁
+<a id="quality"></a>
+## 自动化校验与质量门禁
 
-本项目建立了极其苛刻的自动化校验门禁：
+本项目建立了覆盖类型检查、数据规范审计、官网状态监控与测算回归验证的自动化校验门禁：
 
 | 指令 | 说明 |
-| :--- | :--- |
-| `npm run check:all` | **【完整质量防线】** 依次执行：公文审计 + 智能体检 + 官网连通性 + **7,184 项测算断言** + 生产构建 |
-| `npm run test:calc` | **【场景测试】** 运行全域 7,184 项门诊、住院、异地自动化断言 |
-| `npm run audit:deep` | **【深度公文审计】** 穿透检查 348 个统筹区全部关键字段、政策文号与逻辑自洽性 |
-| `npm run audit:smart`| **【智能防错体检】** 扫描各统筹区是否存在比例倒挂、异常限额 |
-| `npm run audit:patrol`| **【随机巡查管道】** 随机抽取 35 个统筹区执行深度核验 |
-| `npm run build:h5` | **【生产静态编译】** 编译生成用于 GitHub Pages 或 Web 服务器的纯静态网页产物 |
+|---|---|
+| `npm run check:all` | **全链路校验**：依次执行类型检查、数据审计、智能体检、深度公文审计、官网监测、测算断言与 H5 生产构建 |
+| `npm run test:calc` | **测算断言回归**：运行门诊、住院、大病与异地场景计算断言套件（汇总于 `docs/.calc_test_summary.json`） |
+| `npm run audit:deep` | **深度公文审计**：穿透核查 348 个统筹区政策字段、公文字号与逻辑一致性 |
+| `npm run audit:smart` | **智能防错体检**：扫描各统筹区是否存在报销比例倒挂、限额异常等配置冲突 |
+| `npm run audit:patrol` | **随机巡查管道**：随机抽取 35 个统筹区执行高频抽查核验 |
+| `npm run build:h5` | **H5 生产构建**：生成纯静态前端产物，用于 GitHub Pages 或静态托管部署 |
 
 ---
 
 ## 部署上线
 
-### GitHub Pages 免费自动化部署
+本项目通过 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) 实现主分支提交后自动构建与发布。校验通过后静态产物自动部署至 GitHub Pages：
 
-本项目通过 `.github/workflows/deploy-pages.yml` 实现了提交即发布：
-- 只要主分支有代码更新，GitHub Actions 会自动触发静态构建与校验；
-- 校验通过后自动推送到 Pages 分支，全球 CDN 实时生效：
-  **[https://good9527.github.io/china-medical-insurance/](https://good9527.github.io/china-medical-insurance/)**
+- **线上访问地址**：[https://good9527.github.io/china-medical-insurance/](https://good9527.github.io/china-medical-insurance/)
 
 ---
 
+<a id="contribute"></a>
 ## 政策共建与纠偏反馈
 
-中国医疗保险政策由各统筹区因地制宜动态调整。如发现您所在城市的**起付线、报销比例、封顶限额**在最新公文中有所调整，非常欢迎您参与共建：
+各地医疗保险待遇政策随年度统筹文件动态微调。若发现所在统筹区的起付线、报销比例或封顶线与最新政府公开文件存在差异，欢迎协助更新：
 
-1. 提交 **[政策纠错 Issue](https://github.com/good9527/china-medical-insurance/issues/new?template=policy_update.yml)**：附带当地医保局红头文件文号或官方链接；
-2. 提交 **Pull Request**：修改对应 `src/data/<省份>/<城市>.ts` 中的参数，并同步更新测试断言。
+1. 提交 [**政策纠偏 Issue**](https://github.com/good9527/china-medical-insurance/issues/new?template=policy_update.yml)，附上地方医保局规范性文件文号或官方原文链接。
+2. 或直接发起 **Pull Request**：更新 `src/data/<省份>/<城市>.ts` 政策参数，并同步运行本地校验脚本验证断言通过。
 
 ---
 
-## 开源许可证
+<a id="ecosystem"></a>
+## 开源项目矩阵
 
-本项目基于 [MIT License](LICENSE) 开放源代码。
+| 项目 | 定位 | 核心特性 |
+|---|---|---|
+| [**Claude-Desktop-Chinese**](https://github.com/good9527/Claude-Desktop-Chinese) | Claude Desktop 全量汉化 | 22,337 词条 100% 覆盖、ICU AST 零维校验、MSIX 受保护目录穿透、PowerShell 5.1/7+ 零 BOM |
+| [**Antigravity-Chinese-Patch**](https://github.com/good9527/Antigravity-Chinese-Patch) | Google Antigravity 汉化补丁 | 四级自愈守护、内存流热注入、动态额度解析、111 项 CI 对抗测试 |
+| [**win-automation-mcp**](https://github.com/good9527/win-automation-mcp) | Windows 桌面自动化 MCP | 原生 Win32 / UIAutomation API、13 个离线 MCP 工具、毫秒级窗口与键鼠控制 |
+| [**ovobj-converter**](https://github.com/good9527/ovobj-converter) | 奥维 `.ovobj` 矢量解码器 | 纯 Python 二进制逆向解析与编码、支持 SHP/DXF/GeoJSON/KML 等多格式转换 |
+| [**china-medical-insurance**](https://github.com/good9527/china-medical-insurance) | 全国医保待遇估算平台 | **本项目**：覆盖 348 个统筹区公开政策、红头公文溯源 · [在线访问](https://good9527.github.io/china-medical-insurance/) |
+
+---
+
+## 开源许可证与联系
+
+- **开源协议**：[MIT License](LICENSE)
+- **技术反馈与联系邮箱**：[keepkid0824@gmail.com](mailto:keepkid0824@gmail.com)
