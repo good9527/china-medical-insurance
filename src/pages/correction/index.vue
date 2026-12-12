@@ -519,7 +519,20 @@ import { provinceList, getCitiesByProvinceCode, getCityData } from '../../data/p
 import type { CityInsuranceData } from '../../data/types';
 import { CORRECTION_UPDATES_LOG } from '../../data/correctionUpdates';
 
-const nationalStats = computed(() => getNationalProvenanceStats(allCities));
+const nationalStats = computed(() => {
+  try {
+    return getNationalProvenanceStats(allCities);
+  } catch {
+    return {
+      total: allCities.length || 348,
+      l1Count: 0,
+      l2Count: 0,
+      l3Count: 0,
+      verifiedRate: '0.0',
+      pendingCities: []
+    };
+  }
+});
 
 // 下拉菜单控制
 const openDropdown = ref<string | null>(null);
@@ -537,9 +550,9 @@ const selectedCityIndex = ref(0);
 const currentInsuranceType = ref<'employee' | 'resident'>('employee');
 
 const currentProvince = computed(() => provinceList[selectedProvinceIndex.value] || provinceList[0]);
-const cityOptions = computed(() => getCitiesByProvinceCode(currentProvince.value.code));
-const currentCityOption = computed(() => cityOptions.value[selectedCityIndex.value] || cityOptions.value[0]);
-const currentCityData = computed<CityInsuranceData>(() => getCityData(currentCityOption.value.cityCode));
+const cityOptions = computed(() => getCitiesByProvinceCode(currentProvince.value?.code || '610000'));
+const currentCityOption = computed(() => cityOptions.value[selectedCityIndex.value] || cityOptions.value[0] || { cityCode: '610100', cityName: '西安市', hasData: true });
+const currentCityData = computed<CityInsuranceData>(() => getCityData(currentCityOption.value?.cityCode));
 
 function selectProvince(idx: number) {
   selectedProvinceIndex.value = idx;
@@ -652,25 +665,26 @@ const liveBenchmarkText = computed(() => {
   const city = currentCityData.value;
   if (!city) return '载入中...';
   const pkg = currentInsuranceType.value === 'employee' ? city.employee : city.resident;
+  if (!pkg) return '现行有效';
   const cat = currentCategory.value;
 
   if (cat === 'inpatient') {
-    const r3 = Math.round((pkg.inpatient.tierBenefits?.tier3?.reimbursementRatio || 0.85) * 100);
-    const d3 = pkg.inpatient.tierBenefits?.tier3?.deductible ?? 1200;
-    const cap = pkg.inpatient.annualCap ? '¥' + Math.round(pkg.inpatient.annualCap / 10000) + '万' : '不设限额';
+    const r3 = Math.round((pkg.inpatient?.tierBenefits?.tier3?.reimbursementRatio ?? 0.85) * 100);
+    const d3 = pkg.inpatient?.tierBenefits?.tier3?.deductible ?? 1200;
+    const cap = pkg.inpatient?.annualCap ? '¥' + Math.round(pkg.inpatient.annualCap / 10000) + '万' : '不设限额';
     return `三级报销 ${r3}%，起付线 ¥${d3}，封顶 ${cap}`;
   } else if (cat === 'outpatient') {
-    const ded = pkg.outpatient.annualDeductible ?? 500;
-    const r3 = Math.round((pkg.outpatient.tierBenefits?.tier3?.reimbursementRatio || 0.50) * 100);
-    const cap = pkg.outpatient.annualCap ? '¥' + pkg.outpatient.annualCap : '不设限额';
+    const ded = pkg.outpatient?.annualDeductible ?? 500;
+    const r3 = Math.round((pkg.outpatient?.tierBenefits?.tier3?.reimbursementRatio ?? 0.50) * 100);
+    const cap = pkg.outpatient?.annualCap ? '¥' + pkg.outpatient.annualCap : '不设限额';
     return `门诊起付 ¥${ded}，三级报销 ${r3}%，年度限额 ${cap}`;
   } else if (cat === 'catastrophic') {
     const ded = pkg.catastrophic?.deductible ?? 10000;
     const r1 = pkg.catastrophic?.tiers?.[0]?.ratio ? Math.round(pkg.catastrophic.tiers[0].ratio * 100) : 60;
     return `起付线 ¥${ded}，首段比例 ${r1}%`;
   } else if (cat === 'remote') {
-    const rLong = Math.round((pkg.remoteMedical?.longTermFiledRatio || 1.0) * 100);
-    const rTrans = Math.round((pkg.remoteMedical?.transferFiledRatio || 0.9) * 100);
+    const rLong = Math.round((pkg.remoteMedical?.longTermFiledRatio ?? 1.0) * 100);
+    const rTrans = Math.round((pkg.remoteMedical?.transferFiledRatio ?? 0.9) * 100);
     return `长期备案 ${rLong}%，转诊备案 ${rTrans}%`;
   } else {
     const doc = city.sourceDocs?.[0];
@@ -682,19 +696,20 @@ const currentFieldValue = computed(() => {
   const city = currentCityData.value;
   if (!city) return '';
   const pkg = currentInsuranceType.value === 'employee' ? city.employee : city.resident;
+  if (!pkg) return '现行有效';
   const fid = currentFieldId.value;
 
-  if (fid === 'tier3_ratio') return Math.round((pkg.inpatient.tierBenefits?.tier3?.reimbursementRatio || 0.85) * 100) + '%';
-  if (fid === 'tier2_ratio') return Math.round((pkg.inpatient.tierBenefits?.tier2?.reimbursementRatio || 0.90) * 100) + '%';
-  if (fid === 'tier3_deductible') return '¥' + (pkg.inpatient.tierBenefits?.tier3?.deductible ?? 1200);
-  if (fid === 'annual_cap') return pkg.inpatient.annualCap ? '¥' + pkg.inpatient.annualCap : '不设限额';
-  if (fid === 'annual_deductible') return '¥' + (pkg.outpatient.annualDeductible ?? 500);
-  if (fid === 'community_ratio') return Math.round((pkg.outpatient.tierBenefits?.community?.reimbursementRatio || 0.80) * 100) + '%';
+  if (fid === 'tier3_ratio') return Math.round((pkg.inpatient?.tierBenefits?.tier3?.reimbursementRatio ?? 0.85) * 100) + '%';
+  if (fid === 'tier2_ratio') return Math.round((pkg.inpatient?.tierBenefits?.tier2?.reimbursementRatio ?? 0.90) * 100) + '%';
+  if (fid === 'tier3_deductible') return '¥' + (pkg.inpatient?.tierBenefits?.tier3?.deductible ?? 1200);
+  if (fid === 'annual_cap') return pkg.inpatient?.annualCap ? '¥' + pkg.inpatient.annualCap : '不设限额';
+  if (fid === 'annual_deductible') return '¥' + (pkg.outpatient?.annualDeductible ?? 500);
+  if (fid === 'community_ratio') return Math.round((pkg.outpatient?.tierBenefits?.community?.reimbursementRatio ?? 0.80) * 100) + '%';
   if (fid === 'deductible') return '¥' + (pkg.catastrophic?.deductible ?? 10000);
   if (fid === 'tier1_ratio') return '60%';
-  if (fid === 'longterm_ratio') return Math.round((pkg.remoteMedical?.longTermFiledRatio || 1.0) * 100) + '%';
-  if (fid === 'transfer_ratio') return Math.round((pkg.remoteMedical?.transferFiledRatio || 0.9) * 100) + '%';
-  if (fid === 'unfiled_ratio') return Math.round((pkg.remoteMedical?.unfiledNormalRatio || 0.8) * 100) + '%';
+  if (fid === 'longterm_ratio') return Math.round((pkg.remoteMedical?.longTermFiledRatio ?? 1.0) * 100) + '%';
+  if (fid === 'transfer_ratio') return Math.round((pkg.remoteMedical?.transferFiledRatio ?? 0.9) * 100) + '%';
+  if (fid === 'unfiled_ratio') return Math.round((pkg.remoteMedical?.unfiledNormalRatio ?? 0.8) * 100) + '%';
   return '现行有效';
 });
 

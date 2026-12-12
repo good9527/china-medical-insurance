@@ -328,7 +328,7 @@ import { ref, watch, onUnmounted } from 'vue';
 import AppLogo from './AppLogo.vue';
 import { SITE_CONFIG } from '../config/site';
 
-defineProps<{
+const props = defineProps<{
   currentTab: 'home' | 'index' | 'policy' | 'ranking' | 'remote' | 'service' | 'correction';
 }>();
 
@@ -374,11 +374,34 @@ const TAB_BAR_PAGES = [
   '/pages/service/index'
 ];
 
+const ROUTE_TAB_MAP: Record<string, string> = {
+  '/pages/home/index': 'home',
+  '/pages/index/index': 'index',
+  '/pages/policy/index': 'policy',
+  '/pages/ranking/index': 'ranking',
+  '/pages/service/index': 'service',
+  '/pages/correction/index': 'correction',
+  '/pages/remote/index': 'remote'
+};
+
 function navTo(url: string) {
+  if (ROUTE_TAB_MAP[url] && ROUTE_TAB_MAP[url] === props.currentTab) {
+    return;
+  }
   if (TAB_BAR_PAGES.includes(url)) {
-    uni.switchTab({ url });
+    uni.switchTab({
+      url,
+      fail: () => uni.reLaunch({ url })
+    });
   } else {
-    uni.navigateTo({ url });
+    uni.navigateTo({
+      url,
+      fail: () =>
+        uni.redirectTo({
+          url,
+          fail: () => uni.reLaunch({ url })
+        })
+    });
   }
 }
 
