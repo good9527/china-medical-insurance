@@ -41,7 +41,7 @@ export const handanData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.hd.gov.cn/zwgk/zcfg/202409/t20240929_173920.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '依据冀医保发〔2024〕7号文件部署，稳步提升城乡居民门诊统筹待遇，巩固住院待遇水平，落实连续参保激励加大病保险封顶线政策。'
     }
   ],

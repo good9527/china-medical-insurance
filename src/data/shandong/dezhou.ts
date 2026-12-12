@@ -18,7 +18,7 @@ export const dezhouCityData: CityInsuranceData = {
       publishDate: '2022-12-16',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.dezhou.gov.cn/zwgk/zcfg/202212/t20221220_198231.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工普通门诊统筹起付标准为200元；报销比例：基层医疗机构75%（退休80%），二级医疗机构65%（退休70%），三级医疗机构55%（退休60%）；年度最高支付限额在职职工2000元，退休人员2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const dezhouCityData: CityInsuranceData = {
       publishDate: '2023-10-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.dezhou.gov.cn/zwgk/zcfg/202310/t20231024_219084.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级450元、三级750元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级100元、二级350元、三级700元，支付比例一级85%、二级76%、三级66%。大病保险起付线14000元，支付比例60%-75%。'
     },
     {
@@ -40,7 +40,7 @@ export const dezhouCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.dezhou.gov.cn/zwgk/zcfg/202409/t20240928_184910.html',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '落实鲁医保发〔2024〕33号文件要求，巩固居民医保住院待遇水平，推进产前检查费纳入门诊保障，落实职工医保个账近亲属共济。'
     }
   ],

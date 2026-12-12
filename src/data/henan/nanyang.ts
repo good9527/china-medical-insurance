@@ -18,7 +18,7 @@ export const nanyangCityData: CityInsuranceData = {
       publishDate: '2022-06-25',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.nanyang.gov.cn/zwgk/zcfg/202206/t20220628_210984.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工普通门诊按次设起付标准：基层医疗机构免设起付线，二级定点医疗机构每次30元，三级定点医疗机构每次50元；报销比例基层65%（退休75%），二级60%（退休70%），三级55%（退休65%）；年度支付限额在职1800元，退休2300元。'
     },
     {
@@ -29,7 +29,7 @@ export const nanyangCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.nanyang.gov.cn/zwgk/zcfg/202311/t20231125_219084.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级500元、三级1000元，支付比例一级85%、二级75%、三级65%。大病保险起付线15000元，支付比例60%-80%。'
     },
     {
@@ -40,7 +40,7 @@ export const nanyangCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.nanyang.gov.cn/zcfg/202409/t20240928_219382.html',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '依据豫医保办〔2024〕64号精神，稳定提升城乡居民参保群众医保待遇，完善门诊保障与大病保险机制，全面推广家庭共济绑定与使用。'
     }
   ],

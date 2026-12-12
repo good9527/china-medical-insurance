@@ -19,7 +19,7 @@ export const hulunbuirData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.hlbr.gov.cn/art/2022/11/25/art_11221_1189912.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '门诊年度起付标准统一为1000元。统筹基金支付比例：一级医疗机构70%、二级医疗机构60%、三级医疗机构50%，退休人员各增加5个百分点（分别为75%、65%、55%）。年度累计最高支付限额在职4000元，退休人员5000元。'
     },
     {

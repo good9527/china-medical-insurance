@@ -41,7 +41,7 @@ export const cangzhouData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.cangzhou.gov.cn/zwgk/zcfg/202409/t20240929_174920.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '贯彻落实冀医保发〔2024〕7号文件，持续稳固门诊与住院待遇保障，落实大病保险倾斜救助，提升异地就医直接结算率。'
     }
   ],

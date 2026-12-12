@@ -19,7 +19,7 @@ export const baichengCityData: CityInsuranceData = {
       publishDate: '2022-12-16',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jlbc.gov.cn/zwgk/zcfg/202212/t20221221_1189234.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '职工门诊起付标准按自然年度累计计算：一级及以下100元、二级200元、三级300元。政策范围内报销比例：在职职工一级及以下60%、二级55%、三级50%（退休人员各项提高5个百分点，达65%/60%/55%）。普通门诊统筹年度最高支付限额在职及退休人员均为1000元。'
     },
     {
@@ -30,7 +30,7 @@ export const baichengCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jlbc.gov.cn/zwgk/zcfg/202311/t20231126_1289123.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '居民门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级500元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点。'
     },
     {
@@ -41,7 +41,7 @@ export const baichengCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.baicheng.gov.cn/zwgk/zcfg/202409/t20240928_174920.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '按照吉医保联〔2024〕22号要求，确保居民住院政策范围内基金支付比例稳定在70%左右，大病保险精准倾斜，深化个账家庭共济。'
     }
   ],

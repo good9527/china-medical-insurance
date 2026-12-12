@@ -46,7 +46,7 @@ export const zhangjiajieCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.zjj.gov.cn/zwgk/zcfg/202409/t20240928_174920.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '深入贯彻落实湘医保发〔2024〕41号通知，确保居民医保政策范围内基金支付水平稳定，加强大病医疗救助兜底保障功能。'
     }
   ],

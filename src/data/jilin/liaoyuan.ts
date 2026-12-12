@@ -41,7 +41,7 @@ export const liaoyuanCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.liaoyuan.gov.cn/zwgk/zcfg/202409/t20240928_173920.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '贯彻吉医保联〔2024〕22号精神，稳步提升门诊共济与重特大疾病精准保障水平，实施生育医疗费用门诊保障。'
     }
   ],

@@ -24,7 +24,7 @@ export const loudiCityData: CityInsuranceData = {
       publishDate: '2022-08-25',
       effectiveDate: '2022-10-01',
       status: 'active',
-      officialUrl: 'http://ybj.hnloudi.gov.cn/zwgk/zcfg/202208/t20220829_182931.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '娄政办发〔2022〕16号明确：普通门诊统筹年度最高支付限额在职职工1500元、退休人员2000元。一级医疗机构及基层卫生服务机构不设起付标准，统筹基金支付比例70%；二级定点医疗机构起付标准200元，支付比例60%；三级定点医疗机构起付标准300元，支付比例60%。年度累计起付标准不超过300元，退休人员支付比例上浮5%。'
     },
     {
@@ -46,7 +46,7 @@ export const loudiCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.loudi.gov.cn/zwgk/zcfg/202409/t20240928_163920.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '依据湘医保发〔2024〕41号，稳步提高城乡居民门诊统筹及大病保险待遇保障效能，全面落实参保长效激励与个账家庭共济政策。'
     }
   ],

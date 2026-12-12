@@ -19,7 +19,7 @@ export const dandongCityData: CityInsuranceData = {
       publishDate: '2022-12-19',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.dandong.gov.cn/zwgk/zcfg/202212/t20221223_1495812.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '职工门诊统筹年度起付标准调整为300元。起付标准以上统筹基金支付比例：一级及以下定点医疗机构65%、二级定点医疗机构60%、三级定点医疗机构50%；退休人员支付比例分别提高5个百分点（一级70%、二级65%、三级55%）。门诊统筹年度最高支付限额在职及退休职工均为3000元。'
     },
     {
@@ -30,7 +30,7 @@ export const dandongCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.dandong.gov.cn/zwgk/zcfg/202311/t20231126_1584912.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '居民普通门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级400元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点，职工统筹加大额补助限额50万元。'
     },
     {
@@ -41,7 +41,7 @@ export const dandongCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.dandong.gov.cn/zwgk/zcfg/202409/t20240929_183921.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '深入落实城乡居民医疗保障政策，巩固边境统筹区基本医保参保与住院待遇，提高住院分娩生育医疗费用保障水平。'
     }
   ],

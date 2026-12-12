@@ -18,7 +18,7 @@ export const foshanCityData: CityInsuranceData = {
       publishDate: '2022-10-18',
       effectiveDate: '2022-11-01',
       status: 'active',
-      officialUrl: 'http://fssi.foshan.gov.cn/zwgk/zcfg/202210/t20221020_210984.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定基层医疗机构普通门诊报销比例为80%（退休人员85%），二级机构报销65%（退休70%），三级机构报销55%（退休60%）。职工门诊年度统筹支付限额在职及退休约为2500元至3000元。'
     },
     {
@@ -29,7 +29,7 @@ export const foshanCityData: CityInsuranceData = {
       publishDate: '2023-12-10',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://fssi.foshan.gov.cn/zwgk/zcfg/202312/t20231215_241908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工医保住院起付线：一级及以下250元、二级500元、三级1000元；报销比例在职一级95%、二级91%、三级87%（退休人员分别为97%、93%、89%）。基本医保年度封顶60万元。居民住院起付线同级，报销比例一级90%、二级85%、三级75%。大病保险起付线1.5万元，报销比例60%-80%，年度限额40万元。'
     },
     {

@@ -30,7 +30,7 @@ export const panjinCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.panjin.gov.cn/zwgk/zcfg/202311/t20231126_1384912.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '居民普通门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级400元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点，职工统筹加大额补助限额50万元。'
     }
   ],

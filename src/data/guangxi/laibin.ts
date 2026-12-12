@@ -41,7 +41,7 @@ export const laibinCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.laibin.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '依据自治区医保局统一部署，稳妥做好居民医保待遇衔接，落实大病保险倾斜政策，推进异地就医结算信息化便利服务。'
     }
   ],

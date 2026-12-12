@@ -46,7 +46,7 @@ export const xiangtanCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.xiangtan.gov.cn/zwgk/zcfg/202409/t20240928_192840.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '贯彻落实湘医保发〔2024〕41号通知精神，稳定居民住院与普通门诊待遇，强化大病保险精准倾斜，深化职工医保个人账户近亲属共济。'
     }
   ],

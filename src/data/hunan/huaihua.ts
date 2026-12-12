@@ -24,7 +24,7 @@ export const huaihuaCityData: CityInsuranceData = {
       publishDate: '2022-09-02',
       effectiveDate: '2022-10-01',
       status: 'active',
-      officialUrl: 'http://ybj.huaihua.gov.cn/zwgk/zcfg/202209/t20220908_192831.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '怀政办发〔2022〕26号明确：在职职工门诊统筹年度最高支付限额1500元、退休人员2000元。一级医疗机构及基层卫生机构不设起付标准，统筹基金支付比例70%；二级定点医疗机构起付标准200元，支付比例60%；三级定点医疗机构起付标准300元，支付比例60%。年度累计起付标准不超过300元，退休人员支付比例上浮5%。'
     },
     {
@@ -46,7 +46,7 @@ export const huaihuaCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.huaihua.gov.cn/zwgk/zcfg/202409/t20240928_183910.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '全面贯彻湘医保发〔2024〕41号部署，保持居民医保住院政策范围内报销比例稳定，强化门诊慢特病待遇保障，推进个账近亲属共济。'
     }
   ],

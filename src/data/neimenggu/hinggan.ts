@@ -19,7 +19,7 @@ export const hingganData: CityInsuranceData = {
       publishDate: '2022-09-20',
       effectiveDate: '2022-10-01',
       status: 'active',
-      officialUrl: 'http://ybj.xam.gov.cn/art/2022/09/25/art_11221_1189912.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '门诊年度累计起付线为1000元。统筹基金支付比例：二级及以下医疗机构在职65%、退休70%，三级机构在职55%、退休60%。年度累计最高支付限额在职4000元，退休人员5000元。'
     },
     {

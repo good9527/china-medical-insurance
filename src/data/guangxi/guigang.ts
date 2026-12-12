@@ -41,7 +41,7 @@ export const guigangCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.guigang.gov.cn/zwgk/zcfg/202409/t20240929_174920.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '贯彻自治区统一部署，强化基本医疗保险、大病保险和医疗救助综合保障，推进异地就医直接结算便民服务。'
     }
   ],

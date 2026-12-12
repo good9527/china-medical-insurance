@@ -18,7 +18,7 @@ export const maomingCityData: CityInsuranceData = {
       publishDate: '2025-01-15',
       effectiveDate: '2025-02-01',
       status: 'active',
-      officialUrl: 'http://www.maoming.gov.cn/gdmmybj/zwgk/zcfg/202501/t20250115_239108.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定乡镇卫生院及村卫生站80%、一级70%、二级60%、三级50%（退休人员各项提高5个百分点）。2026年度职工门诊统筹最高支付限额为2088元/年。居民普通门诊统筹最高支付限额为263元/年，基层报销比例70%。'
     },
     {
@@ -29,7 +29,7 @@ export const maomingCityData: CityInsuranceData = {
       publishDate: '2023-12-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.maoming.gov.cn/gdmmybj/zwgk/zcfg/202312/t20231225_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：乡镇及一级200元、二级500元、三级700元；在职支付比例乡镇及一级90%、二级80%、三级80%（退休人员对应为92%、85%、85%）。居民住院起付线同级，支付比例一级85%、二级75%、三级65%。基本医保年度限额50万元，大病保险最高35万元。'
     }
   ],

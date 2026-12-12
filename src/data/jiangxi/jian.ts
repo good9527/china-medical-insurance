@@ -41,7 +41,7 @@ export const jianData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.jian.gov.cn/zwgk/zcfg/202409/t20240928_174920.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '依据赣医保发〔2024〕7号精神，健全城乡居民基本医疗保障机制，落实产前检查费用纳入门诊统筹保障政策，提升大病救助兜底效能。'
     }
   ],

@@ -41,7 +41,7 @@ export const wuzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.wuzhou.gov.cn/zwgk/zcfg/202409/t20240929_173920.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '依据自治区医保局统一部署，巩固居民基本医保参保与住院待遇，推进符合规定的生育产前检查纳入门诊保障，拓展个账共济。'
     }
   ],

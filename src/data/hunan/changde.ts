@@ -35,7 +35,7 @@ export const changdeCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.changde.gov.cn/zwgk/zcjd/202311/t20231128_1862910.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '住院起付标准：基层医疗机构200元、一级500元、二级800元、三级1100元、省部属2000元。职工医保统筹支付比例基层93%、一级92%、二级90%、三级85%、省部属80%（退休人员增加2%）。城乡居民医保住院起付标准基层200元、一级500元、二级800元、三级1200元、省部属2000元，统筹支付比例分别为85%、82%、80%、65%、60%。第二次及以上住院起付标准减半。职工统筹年度最高支付限额15万元。'
     },
     {
@@ -46,7 +46,7 @@ export const changdeCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.changde.gov.cn/zwgk/zcfg/202409/t20240928_184910.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '全面落实湘医保发〔2024〕41号文件要求，保持居民医保住院政策范围内报销比例稳定在70%左右，积极推进个人账户共济与线上结算服务。'
     }
   ],

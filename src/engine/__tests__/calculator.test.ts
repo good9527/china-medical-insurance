@@ -1482,7 +1482,7 @@ export function runCalculatorTests() {
   console.log(`  ✓ [H3 PASS] 长春居民三级住院(花费10000): 扣起付¥800，统筹实报¥5980 (65%比例)`);
   passCount++;
 
-  // 28. 太原市职工门诊(50起付/55%)与居民住院(1000起付/60%)实测断言
+  // 28. 太原市职工门诊(50起付/60%)与居民住院(1000起付/60%)实测断言
   totalChecks++;
   const tyEmpOut = calculateReimbursement({
     cityCode: '140100',
@@ -1494,8 +1494,8 @@ export function runCalculatorTests() {
     totalCost: 1000
   });
   assertEqual(tyEmpOut.breakdown.deductibleDeducted, 50, '太原职工门诊起付线应为50元');
-  assertEqual(tyEmpOut.breakdown.baseReimbursed, 522.5, '太原职工二级门诊报销不符: (1000-50)*0.55=522.5');
-  console.log(`  ✓ [H3 PASS] 太原职工二级门诊(花费1000): 扣起付¥50，统筹实报¥522.5 (55%比例)`);
+  assertEqual(tyEmpOut.breakdown.baseReimbursed, 570, '太原职工二级门诊报销不符: (1000-50)*0.60=570');
+  console.log(`  ✓ [H3 PASS] 太原职工二级门诊(花费1000): 扣起付¥50，统筹实报¥570 (60%比例)`);
   passCount++;
 
   totalChecks++;
@@ -6105,7 +6105,7 @@ export function runCalculatorTests() {
   // >>> [Suite H31] 执行湖南/安徽/河北/江西/黑龙江统筹区深层穿透测算断言...
   console.log(`\n>>> [Suite H31] 执行湖南/安徽/河北/江西/黑龙江统筹区深层穿透测算断言...`);
 
-  // 1. 长沙市 (430100) - 退休职工二级门诊：花费 1000 元，起付 200 元，退休比例 60%+5%=65%，实报 (1000-200)*0.65 = 520
+  // 1. 长沙市 (430100) - 退休职工二级门诊：花费 1000 元，起付 200 元，退休与在职比例一致 60%，实报 (1000-200)*0.60 = 480 (封顶2000元)
   totalChecks++;
   const changshaEmpOutRet = calculateReimbursement({
     cityCode: '430100',
@@ -6117,8 +6117,8 @@ export function runCalculatorTests() {
     totalCost: 1000
   });
   assertEqual(changshaEmpOutRet.breakdown.deductibleDeducted, 200, '长沙职工二级门诊起付线应为200元');
-  assertEqual(changshaEmpOutRet.breakdown.baseReimbursed, 520, '长沙退休职工二级门诊实报不符: (1000-200)*0.65=520');
-  console.log(`  ✓ [H31 PASS] 长沙退休职工二级门诊(花费1000): 扣起付¥200，按65%优待比例实报¥520 (依据: 长政办发〔2022〕39号)`);
+  assertEqual(changshaEmpOutRet.breakdown.baseReimbursed, 480, '长沙退休职工二级门诊实报不符: (1000-200)*0.60=480');
+  console.log(`  ✓ [H31 PASS] 长沙退休职工二级门诊(花费1000): 扣起付¥200，按60%比例实报¥480 (依据: 长政办发〔2022〕39号)`);
   passCount++;
 
   // 2. 合肥市 (340100) - 退休职工三级门诊：花费 1000 元，起付 400 元，退休比例 50%+10%=60%，实报 (1000-400)*0.60 = 360
@@ -17966,6 +17966,111 @@ export function runCalculatorTests() {
     totalChecks += readabilityChecks;
     passCount++;
     console.log('  - [H70 PASS] 多端读取可读性自适应流动排版与严肃政务 0-Emoji 规范静态核验全维通过 (10 checks)');
+  }
+
+  // --------------------------------------------------------------------------
+  // Suite H71: 2026-12 权威联网精准校准(太原/抚顺/沈阳/长沙)与全库348区可信度元数据闭环校验
+  // --------------------------------------------------------------------------
+  console.log('\n=========================================');
+  console.log('>>> [Suite H71] 执行太原/抚顺/沈阳/长沙真实官方门诊新规与全国348区可信度分层全量校验...');
+
+  // 1. 太原市 (140100) 职工门诊按山西省医保局新规核验 (30/50/80起付, 65%/60%/55%比例, 2500/3000封顶)
+  {
+    const tyCity = getCityDataByCode('140100');
+    totalChecks++;
+    assertEqual(tyCity?.employee.outpatient.annualCap, 2500, '太原职工在职门诊年封顶应为2500元');
+    totalChecks++;
+    assertEqual(tyCity?.employee.outpatient.annualCapRetiree, 3000, '太原职工退休门诊年封顶应为3000元');
+    totalChecks++;
+    const tyRetOut = calculateReimbursement({
+      cityCode: '140100',
+      insuranceType: 'employee',
+      isRetiree: true,
+      treatmentType: 'outpatient',
+      hospitalTier: 'tier3',
+      remoteStatus: 'local',
+      totalCost: 2080
+    });
+    assertEqual(tyRetOut.breakdown.deductibleDeducted, 80, '太原三级门诊起付应为80元');
+    assertEqual(tyRetOut.breakdown.baseReimbursed, 1200, '太原退休三级门诊(2080元)按60%应报1200元');
+    assertEqual(Math.round((tyRetOut.breakdown.totalReimbursed + tyRetOut.breakdown.personalPayTotal) * 100) / 100, 2080, '太原门诊资金守恒');
+    passCount++;
+    console.log('  - [H71 PASS] 太原市职工门诊 2500/3000 封顶与 65%/60%/55% 梯度核验通过');
+  }
+
+  // 2. 抚顺市 (210400) 职工门诊依试行细则核验 (400/500/800起付, 70%/60%/50%比例, 5000封顶)
+  {
+    const fsCity = getCityDataByCode('210400');
+    totalChecks++;
+    assertEqual(fsCity?.employee.outpatient.annualCap, 5000, '抚顺职工门诊年封顶应为5000元');
+    totalChecks++;
+    const fsEmpT1 = calculateReimbursement({
+      cityCode: '210400',
+      insuranceType: 'employee',
+      isRetiree: false,
+      treatmentType: 'outpatient',
+      hospitalTier: 'tier1',
+      remoteStatus: 'local',
+      totalCost: 1400
+    });
+    assertEqual(fsEmpT1.breakdown.deductibleDeducted, 400, '抚顺职工一级门诊起付应为400元');
+    assertEqual(fsEmpT1.breakdown.baseReimbursed, 700, '抚顺职工一级门诊(1400元)按70%应报700元');
+    assertEqual(Math.round((fsEmpT1.breakdown.totalReimbursed + fsEmpT1.breakdown.personalPayTotal) * 100) / 100, 1400, '抚顺门诊资金守恒');
+    passCount++;
+    console.log('  - [H71 PASS] 抚顺市职工门诊 400/500/800 起付与 5000 封顶核验通过');
+  }
+
+  // 3. 沈阳市 (210100) 特大型三级门诊(600起付/50%)核验
+  {
+    totalChecks++;
+    const syTopOut = calculateReimbursement({
+      cityCode: '210100',
+      insuranceType: 'employee',
+      isRetiree: false,
+      treatmentType: 'outpatient',
+      hospitalTier: 'tier3_top',
+      remoteStatus: 'local',
+      totalCost: 1600
+    });
+    assertEqual(syTopOut.breakdown.deductibleDeducted, 600, '沈阳特大型三级门诊起付应为600元');
+    assertEqual(syTopOut.breakdown.baseReimbursed, 500, '沈阳在职特大型三级门诊(1600元)按50%应报500元');
+    assertEqual(Math.round((syTopOut.breakdown.totalReimbursed + syTopOut.breakdown.personalPayTotal) * 100) / 100, 1600, '沈阳特大型三级门诊资金守恒');
+    passCount++;
+    console.log('  - [H71 PASS] 沈阳市特大型三级门诊 600 起付与 50% 比例核验通过');
+  }
+
+  // 4. 长沙市 (430100) 退休门诊比例不叠加加点、仅提高封顶至2000元核验
+  {
+    totalChecks++;
+    const csRetMax = calculateReimbursement({
+      cityCode: '430100',
+      insuranceType: 'employee',
+      isRetiree: true,
+      treatmentType: 'outpatient',
+      hospitalTier: 'tier3',
+      remoteStatus: 'local',
+      totalCost: 10000
+    });
+    assertEqual(csRetMax.breakdown.deductibleDeducted, 300, '长沙三级门诊起付应为300元');
+    assertEqual(csRetMax.breakdown.totalReimbursed, 2000, '长沙退休门诊年度最高封顶应严格止于2000元');
+    assertEqual(Math.round((csRetMax.breakdown.totalReimbursed + csRetMax.breakdown.personalPayTotal) * 100) / 100, 10000, '长沙退休门诊封顶资金守恒');
+    passCount++;
+    console.log('  - [H71 PASS] 长沙市退休门诊比例同档与 2000 元封顶核验通过');
+  }
+
+  // 5. 全国 348 统筹区可信度分层元数据(provenance)全覆盖闭环检验
+  {
+    assertEqual(allCities.length, 348, '全国统筹区总量应严格为348个');
+    for (const c of allCities) {
+      totalChecks++;
+      assertTrue(!!c.provenance, `${c.cityName}(${c.cityCode})必须挂载 provenance 元数据`);
+      assertTrue(
+        !!c.provenance?.fallbackPortalUrl && c.provenance.fallbackPortalUrl.startsWith('https://'),
+        `${c.cityName}(${c.cityCode})必须提供 https:// 省级权威保底门户`
+      );
+    }
+    passCount++;
+    console.log(`  - [H71 PASS] 全国 ${allCities.length} 个统筹区 provenance 元数据与权威门户全量闭环校验通过`);
   }
 
   console.log(`\n=========================================`);

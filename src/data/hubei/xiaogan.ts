@@ -46,7 +46,7 @@ export const xiaoganCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.xiaogan.gov.cn/zwgk/zcfg/202409/t20240929_183921.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '依据医保发〔2024〕19号，持续筑牢基本医保、大病保险和医疗救助三重保障网，强化门诊慢特病服务保障与异地就医直接结算。'
     }
   ],

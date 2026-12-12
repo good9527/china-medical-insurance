@@ -18,7 +18,7 @@ export const weihaiCityData: CityInsuranceData = {
       publishDate: '2022-12-16',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.weihai.gov.cn/zwgk/zcfg/202212/t20221220_198234.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工普通门诊统筹起付标准为200元；报销比例：基层医疗机构80%（退休85%），二级医疗机构70%（退休75%），三级医疗机构60%（退休65%）；年度最高支付限额在职职工3000元，退休人员3500元。'
     },
     {
@@ -29,7 +29,7 @@ export const weihaiCityData: CityInsuranceData = {
       publishDate: '2024-04-12',
       effectiveDate: '2024-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.weihai.gov.cn/zwgk/zcfg/202404/t20240416_231908.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级800元；在职支付比例一级93%、二级90%、三级87%（退休人员各项提高3%）。居民住院起付线一级100元、二级300元、三级700元，支付比例一级88%、二级78%、三级68%。大病保险起付线14000元，支付比例60%-75%。'
     }
   ],

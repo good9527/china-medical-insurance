@@ -1,32 +1,110 @@
-name: Weekly Policy Data Patrol
+name: 全国医保数据长期自我迭代与自愈闭环 (Autonomous Self-Healing & Policy Sync)
 
 on:
   schedule:
-    # 每周一上午 8:00 (UTC 0:00) 自动巡检
-    - cron: '0 0 * * 1'
-  workflow_dispatch: # 支持在 GitHub 页面手动点击触发
+    # 每周一 UTC 01:00 (北京时间周一 09:00) 自动全量自检、联网探测与安全自愈
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
 
 jobs:
-  patrol:
+  self-healing-sync:
+    name: 全域数据自愈审计、官方轮巡采集与漂移告警
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Code
+      - name: 检出仓库代码
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Setup Node.js
+      - name: 配置 Node.js 22 环境
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: 'npm'
 
-      - name: Install Dependencies
+      - name: 配置 Python 3.11 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装项目依赖
         run: npm ci
 
-      - name: Run Full Policy Test Suite (6900+ Assertions)
-        run: npm run test:calc
+      - name: 运行全网自愈审计与官方门户实时存活探测
+        run: npx tsx src/scripts/self-healing-audit.ts --live --heal
 
-      - name: Run Smart Policy Audit
-        run: npm run audit:smart
+      - name: 轮巡采集 5 个待核验地市官方医保新政 (允许单站点限流降级)
+        run: python scripts/policy_harvester/harvester.py --batch-pending --limit 5 || true
 
-      - name: Build H5 Production
-        run: npm run build:h5
+      - name: 执行全量质量门禁 (精算回归 / 对抗不变式 / 0-Emoji / H5构建)
+        run: |
+          npm run test:calc
+          npm run test:challenger
+          npx tsx src/scripts/check-emojis.ts
+          npm run build:h5
+
+      - name: 若产生安全自愈代码修复则自动创建 Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git diff --quiet src/data/; then
+            BRANCH="auto/self-heal-$(date +%Y%m%d)"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout -b "$BRANCH"
+            git add src/data/ docs/SELF_HEALING_REPORT.json docs/SELF_HEALING_HEALTH_REPORT.md docs/.calc_test_summary.json
+            git commit -m "chore(self-heal): automated URL sanitization and data consistency healing"
+            git push -u origin "$BRANCH" --force
+            gh pr create --title "chore(self-heal): 自动巡检数据自愈修复 ($(date +%Y-%m-%d))" --body-file docs/SELF_HEALING_HEALTH_REPORT.md --base main || true
+          else
+            echo "No data source healing mutations needed."
+          fi
+
+      - name: 自动创建或更新数据漂移与待校准清单 Issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('docs/SELF_HEALING_REPORT.json')) return;
+            const report = JSON.parse(fs.readFileSync('docs/SELF_HEALING_REPORT.json', 'utf8'));
+            const mdBody = fs.readFileSync('docs/SELF_HEALING_HEALTH_REPORT.md', 'utf8');
+            const title = '[Self-Healing Patrol] 全国医保政策每周自检与待校准清单';
+
+            const issues = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 50
+            });
+            const existing = issues.data.find(i => i.title === title);
+
+            if (report.needsAttention || (report.provenanceStats && report.provenanceStats.l3Count > 0)) {
+              if (existing) {
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  body: mdBody
+                });
+              } else {
+                await github.rest.issues.create({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  title,
+                  body: mdBody
+                });
+              }
+            } else if (existing) {
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                state: 'closed',
+                body: mdBody + '\n\nAll checks passed with 0 drift.'
+              });
+            }

@@ -30,7 +30,7 @@ export const dingzhouData: CityInsuranceData = {
       publishDate: '2023-05-20',
       effectiveDate: '2023-06-01',
       status: 'active',
-      officialUrl: 'http://www.dzs.gov.cn/art/2023/5/25/art_1420_18921.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '居民门诊不设起付线，报销50%，年度最高限额100元。居民住院起付线一级200元、二级500元、三级1200元，报销比例对应85%、75%、60%，限额15万元。职工住院起付线一级200元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点，限额20万元，大额救助50万元。'
     },
     {
@@ -41,7 +41,7 @@ export const dingzhouData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.dingzhou.gov.cn/zwgk/zcfg/202409/t20240929_163920.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '依据冀医保发〔2024〕7号，巩固省直管县居民基本医保参保与住院待遇，推进产前检查费纳入门诊保障，落实职工个账家庭共济。'
     }
   ],

@@ -18,7 +18,7 @@ export const guangyuanCityData: CityInsuranceData = {
       publishDate: '2022-12-21',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.cngy.gov.cn/zwgk/zcfg/202212/t20221226_218392.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工普通门诊统筹按自然年度设一次起付标准：在职职工200元、退休人员150元；支付比例二级及以下60%（退休70%），三级50%（退休60%）；年度支付限额在职2000元、退休2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const guangyuanCityData: CityInsuranceData = {
       publishDate: '2023-09-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.cngy.gov.cn/zwgk/zcfg/202309/t20230922_229104.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级450元、三级750元；在职支付比例一级92%、二级88%、三级84%（退休人员各项提高3%）。居民住院起付线一级100元、二级250元、三级600元，支付比例一级85%、二级77%、三级65%。大病保险起付线12500元，支付比例60%-75%。'
     },
     {

@@ -19,7 +19,7 @@ export const huaibeiData: CityInsuranceData = {
       publishDate: '2022-06-25',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.huaibei.gov.cn/zcfg/zcjd/7123901.html',
+      officialUrl: 'https://ybj.ah.gov.cn/',
       summaryQuote: '普通门诊统筹起付标准为一级及以下200元、二级及三级400元。起付线以上统筹基金支付比例：一级定点医疗机构60%、二级定点医疗机构55%、三级定点医疗机构50%；退休人员支付比例分别提高5个百分点。年度统筹基金最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
@@ -30,7 +30,7 @@ export const huaibeiData: CityInsuranceData = {
       publishDate: '2023-05-18',
       effectiveDate: '2023-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.huaibei.gov.cn/zcfg/gfxwj/7184920.html',
+      officialUrl: 'https://ybj.ah.gov.cn/',
       summaryQuote: '居民基层普通门诊免起付线，报销60%，限额150元。居民住院起付线一级200元、二级500元、三级800元，支付比例对应85%、80%、70%，限额30万元。职工住院起付线一级200元、二级400元、三级600元，在职报销94%、92%、90%，退休提高3个百分点，职工医保限额30万元，大病救助最高支付50万元。'
     },
     {

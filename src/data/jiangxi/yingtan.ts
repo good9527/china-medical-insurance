@@ -19,7 +19,7 @@ export const yingtanData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.yingtan.gov.cn/zwgk/zcfg/202212/t20221220_5812930.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '普通门诊统筹年度起付标准调整为300元。起付线以上统筹基金支付比例：一级及以下医疗机构65%（退休70%）、二级医疗机构60%（退休65%）、三级医疗机构55%（退休60%）。门诊统筹年度最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
@@ -30,7 +30,7 @@ export const yingtanData: CityInsuranceData = {
       publishDate: '2023-05-18',
       effectiveDate: '2023-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.yingtan.gov.cn/zwgk/zcfg/202305/t20230522_5891042.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '居民基层普通门诊免起付线，报销65%，限额150元。居民住院起付线一级100元、二级400元、三级600元，支付比例对应90%、80%、65%，限额15万元。职工住院起付线一级200元、二级500元、三级800元，在职报销95%、90%、85%，退休提高3个百分点，职工医保限额15万元，大病救助最高支付50万元。'
     },
     {
@@ -41,7 +41,7 @@ export const yingtanData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.yingtan.gov.cn/zwgk/zcfg/202409/t20240928_183921.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '依据赣医保发〔2024〕7号，稳妥做好居民医保待遇衔接，落实大病保险倾斜政策，推进异地就医结算信息化便利服务。'
     }
   ],

@@ -18,7 +18,7 @@ export const yantaiCityData: CityInsuranceData = {
       publishDate: '2022-12-19',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.yantai.gov.cn/zwgk/zcfg/202212/t20221223_210984.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工普通门诊统筹起付标准为200元；报销比例：基层医疗机构75%（退休80%），二级医疗机构65%（退休70%），三级医疗机构55%（退休60%）；年度最高支付限额在职职工2500元，退休人员3000元。'
     },
     {
@@ -29,7 +29,7 @@ export const yantaiCityData: CityInsuranceData = {
       publishDate: '2023-10-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.yantai.gov.cn/zwgk/zcfg/202310/t20231022_221908.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级93%、二级90%、三级86%（退休人员各项提高3%）。居民住院起付线：一级300元、二级500元、三级800元（第二次减半，第三次及以上每次100元）；二档及学生儿童比例一级90%、二级72%、三级60%（一档为一级90%、二级58%、三级45%）。居民基本限额16万元，大病保险起付线14000元，支付比例60%-75%，封顶40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const yantaiCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.yantai.gov.cn/zwgk/zcfg/202409/t20240928_192840.html',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '按照鲁医保发〔2024〕33号文件要求，确保居民医保住院政策范围内报销比例稳定在70%左右，加强大病精准倾斜，拓展职工个账家庭共济。'
     }
   ],

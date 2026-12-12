@@ -41,7 +41,7 @@ export const jilinCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.jlcity.gov.cn/zwgk/zcfg/202409/t20240928_1389120.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '落实吉医保联〔2024〕22号通知，巩固提升城乡居民医保门诊与住院待遇水平，落实大病保险精准倾斜，全面拓展个账家庭共济。'
     }
   ],

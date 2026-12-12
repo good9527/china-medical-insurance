@@ -18,7 +18,7 @@ export const yangjiangCityData: CityInsuranceData = {
       publishDate: '2024-12-20',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://www.yangjiang.gov.cn/yjybj/zwgk/zcfg/202412/t20241225_241908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊按月度限额管理，职工普通门诊限额165.5元/月（折算年限额约1986元）。实行一大一小选点，基层报销70%（退休75%），一级报销60%（退休65%），二级报销55%（退休60%），三级未纳统筹。居民普通门诊月度限额132.4元/月（年限额折算约1588元），基层报销60%。居民统筹年度限额15万元。'
     },
     {
@@ -29,7 +29,7 @@ export const yangjiangCityData: CityInsuranceData = {
       publishDate: '2024-09-20',
       effectiveDate: '2024-10-01',
       status: 'active',
-      officialUrl: 'http://www.yangjiang.gov.cn/yjybj/zwgk/zcfg/202409/t20240925_241908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下200元、二级500元、三级800元；报销比例在职一级95%、二级88%、三级82%（退休人员对应为97%、91%、85%）。居民住院起付线同级，支付比例一级88%、二级80%、三级70%。基本医保年限额50万元，大病最高35万元。'
     }
   ],

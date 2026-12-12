@@ -19,7 +19,7 @@ export const anshanCityData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.anshan.gov.cn/zwgk/zcfg/202212/t20221220_1489123.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '在职职工门诊起付标准300元。一级及以下定点医疗机构统筹支付比例65%、二级定点机构60%、三级定点机构50%；退休人员支付比例分别提高5个百分点（一级70%、二级65%、三级55%）。普通门诊统筹年度最高支付限额在职及退休职工均为4000元。'
     },
     {

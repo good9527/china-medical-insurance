@@ -30,7 +30,7 @@ export const sipingCityData: CityInsuranceData = {
       publishDate: '2023-11-25',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.siping.gov.cn/zwgk/zcfg/202311/t20231130_1189234.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '居民门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级500元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点。'
     },
     {
@@ -41,7 +41,7 @@ export const sipingCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.siping.gov.cn/zwgk/zcfg/202409/t20240928_182910.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '依据吉医保联〔2024〕22号，稳定基本医保住院待遇水平，政策范围内基金支付比例稳定在70%左右，优化异地直接结算。'
     }
   ],

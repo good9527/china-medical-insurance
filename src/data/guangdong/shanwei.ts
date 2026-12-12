@@ -18,7 +18,7 @@ export const shanweiCityData: CityInsuranceData = {
       publishDate: '2022-11-25',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.shanwei.gov.cn/swybj/zwgk/zcfg/202211/t20221128_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定一级及以下医疗机构报销比例为70%（退休人员75%），其他定点医疗机构报销60%（退休65%）。2025-2026年度普通门诊统筹年度支付限额在职及退休约为1787元至2100元。'
     },
     {
@@ -29,7 +29,7 @@ export const shanweiCityData: CityInsuranceData = {
       publishDate: '2023-12-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.shanwei.gov.cn/swybj/zwgk/zcfg/202312/t20231225_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工市内住院起付标准：一级及以下300元、二级600元、三级800元；报销比例在职一级95%、二级90%、三级85%（退休人员对应提高2%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年限额50万元，大病最高35万元。'
     },
     {
@@ -40,7 +40,7 @@ export const shanweiCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.shanwei.gov.cn/zwgk/zcfg/202409/t20240929_173921.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '深入落实粤医保发〔2024〕26号及粤医保规〔2024〕9号精神，巩固住院与普通门诊待遇，完善大病救助机制，推动参保长效激励。'
     }
   ],

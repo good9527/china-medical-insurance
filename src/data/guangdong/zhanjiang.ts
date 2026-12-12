@@ -18,7 +18,7 @@ export const zhanjiangCityData: CityInsuranceData = {
       publishDate: '2022-11-25',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.zhanjiang.gov.cn/gdzjylbzj/zwgk/zcfg/202211/t20221128_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。参保人在选定定点医疗机构就医，在职职工在一级及以下、二级、三级医疗机构支付比例分别为60%、55%、50%（退休人员对应为63%、58%、53%）。年度最高支付限额按上上年度城镇在岗职工年平均工资的2%确定（约2152元）。'
     },
     {
@@ -29,7 +29,7 @@ export const zhanjiangCityData: CityInsuranceData = {
       publishDate: '2024-06-25',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'http://www.zhanjiang.gov.cn/gdzjylbzj/zwgk/zcfg/202406/t20240628_241908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级90%、二级86%、三级82%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年限额50万元，大病最高35万元。'
     }
   ],

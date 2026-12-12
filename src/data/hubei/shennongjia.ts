@@ -46,7 +46,7 @@ export const shennongjiaCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.snj.gov.cn/zwgk/zcfg/202409/t20240929_163920.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '落实国家及省文件要求，保持林区居民医保住院政策范围内报销比例稳定，强化门诊慢特病待遇保障，推进异地直接结算。'
     }
   ],

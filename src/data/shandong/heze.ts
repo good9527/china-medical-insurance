@@ -18,7 +18,7 @@ export const hezeCityData: CityInsuranceData = {
       publishDate: '2022-12-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.heze.gov.cn/zwgk/zcfg/202212/t20221222_198231.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工普通门诊统筹起付标准为200元；报销比例：基层医疗机构75%（退休80%），二级医疗机构65%（退休70%），三级医疗机构55%（退休60%）；年度最高支付限额在职职工2000元，退休人员2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const hezeCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.heze.gov.cn/zwgk/zcfg/202311/t20231125_219084.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级450元、三级750元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级100元、二级350元、三级750元，支付比例一级85%、二级76%、三级66%。大病保险起付线14000元，支付比例60%-75%。'
     },
     {
@@ -40,7 +40,7 @@ export const hezeCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.heze.gov.cn/zwgk/zcfg/202409/t20240928_192810.html',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '按照鲁医保发〔2024〕33号统一部署，确保居民住院政策范围内基金支付比例稳定在70%左右，大病保险精准倾斜，防范因病致贫返贫。'
     }
   ],

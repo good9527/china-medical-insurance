@@ -46,7 +46,7 @@ export const suizhouCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.suizhou.gov.cn/zwgk/zcfg/202409/t20240929_174910.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '依据医保发〔2024〕19号文件，稳妥做好居民医保待遇衔接，落实大病保险倾斜政策，推进异地就医结算信息化便利服务。'
     }
   ],

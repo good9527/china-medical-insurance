@@ -29,7 +29,7 @@ export const yunchengCityData: CityInsuranceData = {
       publishDate: '2024-06-27',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.yuncheng.gov.cn/zwgk/zcfg/202406/t20240629_219084.shtml',
+      officialUrl: 'https://ybj.shanxi.gov.cn/',
       summaryQuote: '职工住院起付线：三类300元、二类500元、一类800元；在职支付比例三级83%、二级87%、一级91%（退休人员分别为92%、94%、96%），职工大额救助合并封顶55万元。居民住院起付线100元-1000元，支付比例60%-85%，统筹封顶7万元，大病封顶40万元。'
     }
   ],

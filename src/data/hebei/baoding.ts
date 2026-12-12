@@ -41,7 +41,7 @@ export const baodingData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.baoding.gov.cn/zwgk/zcfg/202409/t20240929_192810.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '深入落实冀医保发〔2024〕7号精神，巩固居民医保政策范围内报销比例，健全参保长效激励与大病倾斜救助，防范因病致贫返贫。'
     }
   ],

@@ -19,7 +19,7 @@ export const pingxiangData: CityInsuranceData = {
       publishDate: '2022-12-10',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.pingxiang.gov.cn/zwgk/zcfg/202212/t20221215_6190823.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '普通门诊统筹年度起付标准调整为300元。起付线以上统筹基金支付比例：一级及以下医疗机构65%（退休70%）、二级医疗机构60%（退休65%）、三级医疗机构55%（退休60%）。门诊统筹年度最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
@@ -41,7 +41,7 @@ export const pingxiangData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.pingxiang.gov.cn/zwgk/zcfg/202409/t20240928_182910.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '贯彻落实赣医保发〔2024〕7号文件精神，稳步提升门诊保障水平向基层医疗机构倾斜，持续完善两病门诊用药保障机制。'
     }
   ],

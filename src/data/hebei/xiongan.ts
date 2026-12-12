@@ -41,7 +41,7 @@ export const xionganData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://xiongan.gov.cn/zwgk/zcfg/202409/t20240929_183910.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '深入落实冀医保发〔2024〕7号政策措施，高质量推进雄安新区基本医保与大病保险待遇保障，落实京雄医保同城化与直接结算。'
     }
   ],

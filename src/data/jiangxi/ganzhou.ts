@@ -41,7 +41,7 @@ export const ganzhouData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.ganzhou.gov.cn/zwgk/zcfg/202409/t20240928_219382.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '全面贯彻赣医保发〔2024〕7号部署，保持居民医保住院政策范围内报销比例稳定在70%左右，强化门诊慢特病待遇保障，推进个账近亲属共济。'
     }
   ],

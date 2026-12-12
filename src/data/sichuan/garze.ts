@@ -18,7 +18,7 @@ export const garzeCityData: CityInsuranceData = {
       publishDate: '2022-12-21',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.gzz.gov.cn/zwgk/zcfg/202212/t20221225_219082.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工普通门诊统筹按自然年度设一次起付标准：在职职工200元、退休人员150元；支付比例二级及以下60%（退休70%），三级50%（退休60%）；年度支付限额在职2000元、退休2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const garzeCityData: CityInsuranceData = {
       publishDate: '2024-03-18',
       effectiveDate: '2024-05-01',
       status: 'active',
-      officialUrl: 'http://ybj.gzz.gov.cn/zwgk/zcfg/202403/t20240322_231908.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级700元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级100元、二级250元、三级550元，支付比例一级88%、二级80%、三级68%（高寒藏区倾斜支持）。大病保险起付线11000元，支付比例60%-75%。'
     }
   ],

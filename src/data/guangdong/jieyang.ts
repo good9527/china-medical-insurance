@@ -18,7 +18,7 @@ export const jieyangCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.jieyang.gov.cn/jyylbz/zwgk/zcfg/202211/t20221125_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定基层医疗机构报销比例为75%（退休人员80%），二级定点医疗机构报销60%（退休65%），三级医疗机构报销50%（退休55%）。年度门诊统筹最高支付限额在职及退休约为1400元至1800元。'
     },
     {
@@ -29,7 +29,7 @@ export const jieyangCityData: CityInsuranceData = {
       publishDate: '2023-12-28',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.jieyang.gov.cn/jyylbz/zwgk/zcfg/202312/t20231230_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工市内住院起付标准：一级及以下300元、二级500元、三级700元；报销比例市内定点统一按90%执行（退休人员92%）。居民住院起付线同级，支付比例一级85%、二级78%、三级70%。基本统筹年限额50万元，大病最高35万元。'
     },
     {
@@ -40,7 +40,7 @@ export const jieyangCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.jieyang.gov.cn/zwgk/zcfg/202409/t20240929_192841.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '贯彻落实粤医保发〔2024〕26号文件，巩固城乡居民基本医保参保与住院待遇，推进辅助生殖纳保和大病倾斜救助，防范因病致贫返贫。'
     }
   ],

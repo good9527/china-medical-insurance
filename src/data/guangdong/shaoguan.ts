@@ -18,7 +18,7 @@ export const shaoguanCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://ybj.sg.gov.cn/zwgk/zcfg/202211/t20221125_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定一级及以下医疗机构报销比例为80%（退休人员85%），二级医疗机构报销70%（退休75%），三级医疗机构报销50%（退休55%）。年度普通门诊统筹最高支付限额在职及退休为2300元。'
     },
     {
@@ -29,7 +29,7 @@ export const shaoguanCityData: CityInsuranceData = {
       publishDate: '2023-12-22',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.sg.gov.cn/zwgk/zcfg/202312/t20231226_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及未定级200元、二级500元、三级1000元；在职支付比例一级90%、二级85%、三级80%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年限额55万元，大病最高40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const shaoguanCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.shaoguan.gov.cn/zwgk/zcfg/202409/t20240929_163910.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '落实粤医保发〔2024〕26号通知要求，稳定基本医疗保险待遇水平，提升大病保险精准保障功能，健全门诊共济长效机制。'
     }
   ],

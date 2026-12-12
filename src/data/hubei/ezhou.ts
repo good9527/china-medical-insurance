@@ -46,7 +46,7 @@ export const ezhouCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.ezhou.gov.cn/zwgk/zcfg/202409/t20240929_173920.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '贯彻落实医保发〔2024〕19号文件精神，巩固居民住院政策范围内70%报销水平，加强大病保险梯次减负，推进异地直接结算。'
     }
   ],

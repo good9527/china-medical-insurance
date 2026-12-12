@@ -7,7 +7,7 @@ export const shenyangCityData: CityInsuranceData = {
   provinceName: '辽宁省',
   hotline: '024-12393',
   officialPortalUrl: 'http://ybj.shenyang.gov.cn/',
-  lastUpdated: '2026-11-04',
+  lastUpdated: '2026-12-12',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
@@ -19,8 +19,8 @@ export const shenyangCityData: CityInsuranceData = {
       publishDate: '2022-12-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.shenyang.gov.cn/zwgk/zcfg/202312/t20231228_4589123.html',
-      summaryQuote: '在职职工门诊起付线一级及二级200元、三级400元、特大型三级600元。报销比例：一级及以下70%、二级65%、三级55%（退休人员各加5%）。门诊统筹年度最高支付限额1.2万元。'
+      officialUrl: 'https://ybj.ln.gov.cn/',
+      summaryQuote: '在职职工门诊起付线一级及二级200元、普通三级400元、特大型三级（医大一院/盛京医院等）600元。报销比例：一级及以下70%、二级65%、普通三级55%、特大型三级50%（退休人员各加5%）。门诊统筹年度最高支付限额1.2万元。'
     },
     {
       docId: 'sy-medical-insurance-inpatient-2025',
@@ -30,7 +30,7 @@ export const shenyangCityData: CityInsuranceData = {
       publishDate: '2024-11-15',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.shenyang.gov.cn/zwgk/zcfg/202411/t20241120_4791024.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '职工住院起付线：特大型三级1200元、三级600元、二级300元、一级200元；在职报销比例一级94%、二级93%、三级88%、特大型三级85%（退休人员提高至97%、96%、92%、89%）。居民住院起付线特大型三级1200元/60%、三级800元/65%、二级400元/75%、一级200元/85%。基本医保年度统筹限额15万元。'
     }
   ],
@@ -47,9 +47,9 @@ export const shenyangCityData: CityInsuranceData = {
         tier1: { tierName: '一级定点医疗机构', deductible: 200, reimbursementRatio: 0.70, retireeRatioBonus: 0.05 },
         tier2: { tierName: '二级定点医疗机构', deductible: 200, reimbursementRatio: 0.65, retireeRatioBonus: 0.05 },
         tier3: { tierName: '三级定点医疗机构', deductible: 400, reimbursementRatio: 0.55, retireeRatioBonus: 0.05 },
-        tier3_top: { tierName: '特大型三级医疗机构', deductible: 600, reimbursementRatio: 0.55, retireeRatioBonus: 0.05 }
+        tier3_top: { tierName: '特大型三级医疗机构', deductible: 600, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 }
       },
-      note: '门诊起付线一级/二级200元、三级400元、特大型三级600元。报销比例在职55%-70%，退休人员加5%（60%-75%），年度限额12000元。'
+      note: '门诊起付线一级/二级200元、普通三级400元、特大型三级600元。报销比例在职一级70%/二级65%/普通三级55%/特大型三级50%，退休人员加5%（55%-75%），年度限额12000元。'
     },
     inpatient: {
       sourceDocId: 'sy-medical-insurance-inpatient-2025',

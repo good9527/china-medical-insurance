@@ -35,7 +35,7 @@ export const wenzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-15',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.wenzhou.gov.cn/art/2022/12/15/art_1229246445_58941235.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '居民门诊在基层医疗机构就医报销50%（慢性病60%），年度最高支付限额1500元。居民住院起付线：三级700元、二级400元、一级及基层300元；报销比例：三级70%、二级80%、基层90%。年度内设一次住院起付标准，多次住院按最高级别标准计算。基本医保年度限额20万元。大病保险起付线25700元，符合范围部分按70%报销。'
     }
   ],

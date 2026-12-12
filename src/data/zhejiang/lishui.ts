@@ -46,7 +46,7 @@ export const lishuiCityData: CityInsuranceData = {
       publishDate: '2022-12-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.lishui.gov.cn/art/2022/12/20/art_1229248234_58941235.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级及基层200元（当年第二次减半，第三次及以上免除）。统筹支付比例三级85%、二级89%、基层93%（退休人员增加4%）。统筹基金最高支付限额40万元。居民住院起付线三级800元、二级500元、一级200元，比例一级85%、二级75%、三级65%。大病保险起付线2万元。'
     }
   ],

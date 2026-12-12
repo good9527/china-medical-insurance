@@ -46,7 +46,7 @@ export const qianjiangCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.qianjiang.gov.cn/zwgk/zcfg/202409/t20240929_183910.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '贯彻落实国家关于城乡居民基本医疗保障工作部署，巩固基本医保参保与住院待遇，推进大病倾斜救助，防范因病致贫返贫。'
     }
   ],

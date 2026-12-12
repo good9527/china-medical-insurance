@@ -77,6 +77,7 @@ export const WEB_VERIFIED_CITY_CODES = new Set<string>([
   '370100', // 济南市
   '370200', // 青岛市
   '340100', // 合肥市
+  '340200', // 芜湖市 (已核验皖医保发〔2023〕5号 / 芜医保〔2022〕46号)
   '350100', // 福州市
   '350200', // 厦门市
   '450100', // 南宁市
@@ -87,10 +88,16 @@ export const WEB_VERIFIED_CITY_CODES = new Set<string>([
   '150600', // 鄂尔多斯市
   '650100', // 乌鲁木齐市
   '530100', // 昆明市
-  '210100', // 沈阳市
+  '510600', // 德阳市 (已核验德办发〔2022〕56号)
+  '510700', // 绵阳市 (已核验绵阳门诊共济细则)
+  '511500', // 宜宾市 (已核验宜宾门诊共济细则)
+  '210100', // 沈阳市 (已核验沈政办发〔2022〕21号)
   '210200', // 大连市
-  '140100', // 太原市
+  '210400', // 抚顺市 (已核验抚政办发〔2022〕18号及试行细则)
+  '140100', // 太原市 (已核验山西全省统一普通门诊新规)
+  '140400', // 长治市 (已核验长政办发〔2022〕68号)
   '360100', // 南昌市
+  '360700', // 赣州市 (已核验赣州职工门诊与住院标准)
   '520100', // 贵阳市
   '230100', // 哈尔滨市
   '220100', // 长春市
@@ -162,4 +169,49 @@ export function attachProvenanceToCities(cities: CityInsuranceData[]): void {
     };
     c.provenance = provenance;
   }
+}
+
+export interface NationalProvenanceStats {
+  total: number;
+  l1Count: number;
+  l2Count: number;
+  l3Count: number;
+  verifiedRate: string;
+  pendingCities: { cityCode: string; cityName: string; provinceName: string }[];
+}
+
+/**
+ * 实时计算全国 348 统筹区官方核验与可信度分层统计数据（单一真相源）
+ */
+export function getNationalProvenanceStats(cities: CityInsuranceData[]): NationalProvenanceStats {
+  let l1Count = 0;
+  let l2Count = 0;
+  let l3Count = 0;
+  const pendingCities: { cityCode: string; cityName: string; provinceName: string }[] = [];
+
+  for (const c of cities) {
+    const tier = c.provenance?.verificationTier;
+    if (tier === 'L1_OFFICIAL_VERIFIED') l1Count++;
+    else if (tier === 'L2_PROVINCIAL_UNIFIED') l2Count++;
+    else {
+      l3Count++;
+      pendingCities.push({
+        cityCode: c.cityCode,
+        cityName: c.cityName,
+        provinceName: c.provinceName
+      });
+    }
+  }
+
+  const total = cities.length;
+  const verifiedRate = total > 0 ? (((l1Count + l2Count) / total) * 100).toFixed(1) : '0.0';
+
+  return {
+    total,
+    l1Count,
+    l2Count,
+    l3Count,
+    verifiedRate,
+    pendingCities
+  };
 }

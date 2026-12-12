@@ -19,7 +19,7 @@ export const xilingolData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xlgl.gov.cn/art/2022/11/25/art_11221_1189912.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '门诊年度起付标准统一为1000元。统筹基金支付比例：二级及以下医疗机构80%、三级医疗机构65%，退休人员各增加5个百分点（分别为85%、70%）。年度累计最高支付限额在职5000元，退休人员6000元。'
     },
     {

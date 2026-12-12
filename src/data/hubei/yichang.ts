@@ -46,7 +46,7 @@ export const yichangCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.yichang.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '依据国家医保发〔2024〕19号，稳定城乡居民医保门诊与住院待遇水平，推进产前检查费纳入门诊保障，落实职工医保个账家庭共济近亲属绑定。'
     }
   ],

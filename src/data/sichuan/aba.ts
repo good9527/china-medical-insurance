@@ -29,7 +29,7 @@ export const abaCityData: CityInsuranceData = {
       publishDate: '2023-09-12',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.abazhou.gov.cn/zwgk/zcfg/202309/t20230918_229871.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级700元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级100元、二级250元、三级550元，支付比例一级88%、二级80%、三级68%（高原藏区倾斜支持）。大病保险起付线11000元，支付比例60%-75%。'
     },
     {

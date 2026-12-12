@@ -18,7 +18,7 @@ export const mianyangCityData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.my.gov.cn/zwgk/zcfg/202212/t20221220_210984.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工普通门诊按自然年度设一次起付线：在职200元、退休150元；报销比例二级及以下60%（退休70%），三级定点机构50%（退休60%）；年度支付限额在职2000元，退休2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const mianyangCityData: CityInsuranceData = {
       publishDate: '2024-06-25',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.my.gov.cn/zwgk/zcfg/202406/t20240628_241908.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级450元、三级750元；在职支付比例一级92%、二级88%、三级84%（退休人员各项提高3%）。居民住院起付线一级150元、二级350元、三级650元，支付比例一级85%、二级78%、三级65%。基本统筹年限额50万元，大病最高40万元。'
     }
   ],

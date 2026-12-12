@@ -35,7 +35,7 @@ export const suzhouCityData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.suzhou.gov.cn/szsylbzj/zcfg/202212/8ec54972e60c4aa387e37603c14dcb37.shtml',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '在职职工门诊起付标准为600元，退休人员为400元。统筹基金年度最高支付限额统一提高至13000元。支付比例：一级及基层医疗机构在职80%（退休90%）、二级医疗机构在职75%（退休85%）、三级医疗机构在职60%（退休70%）。'
     },
     {

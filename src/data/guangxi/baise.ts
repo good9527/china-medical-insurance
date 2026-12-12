@@ -41,7 +41,7 @@ export const baiseCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.baise.gov.cn/zwgk/zcfg/202409/t20240929_173921.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '依据自治区医保发〔2024〕31号等规定，健全革命老区基本医疗保障机制，落实产前检查费用纳入门诊保障，强化大病保险兜底。'
     }
   ],

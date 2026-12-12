@@ -46,7 +46,7 @@ export const yueyangCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.yueyang.gov.cn/zwgk/zcfg/202409/t20240928_192810.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '依据湘医保发〔2024〕41号，持续筑牢基本医保、大病保险和医疗救助三重保障网，强化门诊慢特病服务保障与异地就医直接结算。'
     }
   ],

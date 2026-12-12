@@ -30,7 +30,7 @@ export const fangchenggangCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.fcgs.gov.cn/zwgk/zcfg/202311/t20231126_1394812.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '居民普通门诊在基层定点机构免起付线，报销60%，年度封顶200元。城乡居民住院起付线一级100元、二级300元、三级600元，政策范围内报销比例对应90%、75%、60%，统筹年度限额15万元。职工住院起付线一级200元、二级400元、三级800元，在职报销92%、90%、85%，退休提高3个百分点，职工统筹加大额补助限额50万元。'
     },
     {
@@ -41,7 +41,7 @@ export const fangchenggangCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.fangchenggang.gov.cn/zwgk/zcfg/202409/t20240929_192810.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '深入落实自治区医保局文件精神，保持边境口岸城市居民住院政策范围内基金支付比例稳定在70%左右，完善大病精准救助。'
     }
   ],

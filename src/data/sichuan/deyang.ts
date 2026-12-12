@@ -18,7 +18,7 @@ export const deyangCityData: CityInsuranceData = {
       publishDate: '2022-12-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.deyang.gov.cn/zwgk/zcfg/202212/t20221225_210984.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工普通门诊按自然年度设一次起付标准：在职200元、退休150元；报销比例二级及以下60%（退休70%），三级定点医疗机构50%（退休60%）；年度支付限额在职2000元，退休2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const deyangCityData: CityInsuranceData = {
       publishDate: '2024-06-20',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.deyang.gov.cn/zwgk/zcfg/202406/t20240625_231908.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级800元；在职支付比例一级92%、二级88%、三级84%（退休人员各项提高3%）。居民住院起付线一级100元、二级200元、三级600元，支付比例一级85%、二级78%、三级65%。基本统筹年限额50万元，大病最高40万元。'
     }
   ],

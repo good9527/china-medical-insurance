@@ -29,7 +29,7 @@ export const dongyingCityData: CityInsuranceData = {
       publishDate: '2024-04-15',
       effectiveDate: '2024-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.dongying.gov.cn/zwgk/zcfg/202404/t20240420_231908.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级800元；在职支付比例一级95%、二级92%、三级88%（退休人员各项提高3%）。居民住院起付线一级100元、二级300元、三级700元，支付比例一级88%、二级78%、三级68%。大病保险起付线14000元，支付比例60%-75%。'
     }
   ],

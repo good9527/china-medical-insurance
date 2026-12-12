@@ -46,7 +46,7 @@ export const jingmenCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.jingmen.gov.cn/zwgk/zcfg/202409/t20240929_192840.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '落实国家及省统一部署，稳步提高城乡居民门诊统筹及大病保险待遇保障效能，大病保险精准倾斜，深化职工医保个账家庭共济。'
     }
   ],

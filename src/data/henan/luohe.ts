@@ -18,7 +18,7 @@ export const luoheCityData: CityInsuranceData = {
       publishDate: '2022-06-25',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.luohe.gov.cn/zwgk/zcfg/202206/t20220628_210984.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工普通门诊按次设起付标准：每次30元（基层医疗机构免起付）；报销比例基层65%（退休75%），二级60%（退休70%），三级55%（退休65%）；年度支付限额在职1800元，退休2300元。'
     },
     {
@@ -29,7 +29,7 @@ export const luoheCityData: CityInsuranceData = {
       publishDate: '2023-10-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.luohe.gov.cn/zwgk/zcfg/202310/t20231023_219084.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级500元、三级1000元，支付比例一级85%、二级75%、三级65%。大病保险起付线15000元，支付比例60%-80%。'
     },
     {
@@ -40,7 +40,7 @@ export const luoheCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.luohe.gov.cn/zcfg/202409/t20240928_163910.html',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '落实豫医保办〔2024〕64号文件，坚持医保待遇稳健提升，持续推进产前检查纳入门诊保障，落实职工医保个账近亲属共济待遇。'
     }
   ],

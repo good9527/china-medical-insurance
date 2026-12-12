@@ -29,7 +29,7 @@ export const huizhouCityData: CityInsuranceData = {
       publishDate: '2023-12-05',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://hzyb.huizhou.gov.cn/zwgk/zcfg/202312/t20231210_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工医保市内住院起付标准：一级200元、二级400元、三级800元；连续缴费满6个月后，市内定点医疗机构统筹报销比例统一为95%（退休人员96%）。居民住院起付线同级，报销比例一级90%、二级80%、三级70%。大病保险起付线1万元，分段报销60%-80%，年度封顶40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const huizhouCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.huizhou.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '依据粤医保发〔2024〕26号部署，巩固住院政策范围内70%报销水平，落实大病保险梯次倾斜，支持参保人使用职工个账共济缴纳居民保费。'
     }
   ],

@@ -18,7 +18,7 @@ export const qingdaoCityData: CityInsuranceData = {
       publishDate: '2022-12-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.qingdao.gov.cn/zwgk/zcfg/202212/t20221225_210984.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '参保职工在普通门诊统筹定点机构就医：基层（含一级）定点医疗机构不设起付标准（0元起付）；二级医疗机构起付标准500元；三级医疗机构起付标准800元。报销比例：基层80%（退休85%），二级70%（退休75%），三级60%（退休65%）；年度统筹最高支付限额在职职工6000元，退休人员7000元。'
     },
     {
@@ -29,7 +29,7 @@ export const qingdaoCityData: CityInsuranceData = {
       publishDate: '2024-05-18',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.qingdao.gov.cn/zwgk/zcfg/202405/t20240522_231908.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级92%、二级90%、三级88%（退休人员各项提高3%）。居民住院起付线一级200元、二级500元、三级800元，支付比例一级85%、二级75%、三级70%。大病保险起付线14000元，支付比例60%-75%。'
     }
   ],

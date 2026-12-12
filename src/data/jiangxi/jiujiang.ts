@@ -19,7 +19,7 @@ export const jiujiangData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jiujiang.gov.cn/zwgk/zcfg/202212/t20221220_5891042.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '普通门诊统筹年度起付标准调整为300元。起付线以上统筹基金支付比例：一级及以下医疗机构65%、二级医疗机构60%、三级医疗机构55%；退休人员支付比例分别提高5个百分点（一级70%、二级65%、三级60%）。门诊统筹年度最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
@@ -41,7 +41,7 @@ export const jiujiangData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.jiujiang.gov.cn/zwgk/zcfg/202409/t20240928_192840.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '按照赣医保发〔2024〕7号文件要求，确保居民医保住院政策范围内报销比例稳定在70%左右，加强大病精准倾斜，拓展职工个账家庭共济。'
     }
   ],

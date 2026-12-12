@@ -46,7 +46,7 @@ export const yiyangCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.yiyang.gov.cn/zwgk/zcfg/202409/t20240928_182930.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '落实湘医保发〔2024〕41号文件，坚持医保待遇稳健提升，持续推进产前检查纳入门诊保障，落实职工医保个账近亲属共济待遇。'
     }
   ],

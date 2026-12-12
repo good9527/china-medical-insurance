@@ -46,7 +46,7 @@ export const yongzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.yongzhou.gov.cn/zwgk/zcfg/202409/t20240928_173921.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '依据湘医保发〔2024〕41号精神，健全城乡居民基本医疗保障机制，落实产前检查费用纳入门诊统筹保障政策，提升大病救助兜底效能。'
     }
   ],

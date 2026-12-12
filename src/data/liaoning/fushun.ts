@@ -7,7 +7,7 @@ export const fushunCityData: CityInsuranceData = {
   provinceName: '辽宁省',
   hotline: '024-12393',
   officialPortalUrl: 'http://ybj.fushun.gov.cn/',
-  lastUpdated: '2026-11-04',
+  lastUpdated: '2026-12-12',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
@@ -19,8 +19,8 @@ export const fushunCityData: CityInsuranceData = {
       publishDate: '2022-12-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.fushun.gov.cn/zwgk/zcfg/202212/t20221223_1394812.html',
-      summaryQuote: '职工门诊统筹年度起付标准调整为300元。统筹基金支付比例：一级及以下定点医疗机构65%、二级定点医疗机构60%、三级定点医疗机构50%；退休人员支付比例提高5个百分点（一级70%、二级65%、三级55%）。普通门诊统筹年度最高支付限额在职及退休职工均为3000元。'
+      officialUrl: 'https://ybj.ln.gov.cn/',
+      summaryQuote: '职工普通门诊统筹年度起付标准：一级及以下定点医疗机构400元、二级500元、三级及专科以上800元。统筹基金支付比例：一级及以下在职70%（退休75%）、二级在职60%（退休65%）、三级在职50%（退休55%）。普通门诊统筹年度最高支付限额5000元。'
     },
     {
       docId: 'fs-medical-treatment-policy-2023',
@@ -30,7 +30,7 @@ export const fushunCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.fushun.gov.cn/zwgk/zcfg/202311/t20231126_1489123.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '居民普通门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级400元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点，职工统筹加大额补助限额50万元。'
     },
     {
@@ -41,7 +41,7 @@ export const fushunCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.fushun.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '贯彻落实全省医疗保障政策部署，稳步提升门诊保障水平向基层医疗机构倾斜，持续完善两病门诊用药保障机制。'
     }
   ],
@@ -50,17 +50,17 @@ export const fushunCityData: CityInsuranceData = {
   employee: {
     outpatient: {
       sourceDocId: 'fs-employee-outpatient-2022',
-      annualDeductible: 300,
-      annualCap: 3000,
-      annualCapRetiree: 3000,
+      annualDeductible: 400,
+      annualCap: 5000,
+      annualCapRetiree: 5000,
       tierBenefits: {
-        community: { tierName: '基层及一级定点医疗机构', deductible: 300, reimbursementRatio: 0.65, retireeRatioBonus: 0.05 },
-        tier1: { tierName: '一级定点医疗机构', deductible: 300, reimbursementRatio: 0.65, retireeRatioBonus: 0.05 },
-        tier2: { tierName: '二级定点医疗机构', deductible: 300, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },
-        tier3: { tierName: '三级定点医疗机构', deductible: 300, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 },
-        tier3_top: { tierName: '省属三级重点医疗机构', deductible: 300, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 }
+        community: { tierName: '基层及一级定点医疗机构', deductible: 400, reimbursementRatio: 0.70, retireeRatioBonus: 0.05 },
+        tier1: { tierName: '一级定点医疗机构', deductible: 400, reimbursementRatio: 0.70, retireeRatioBonus: 0.05 },
+        tier2: { tierName: '二级定点医疗机构', deductible: 500, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },
+        tier3: { tierName: '三级定点医疗机构', deductible: 800, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 },
+        tier3_top: { tierName: '省属三级重点医疗机构', deductible: 800, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 }
       },
-      note: '门诊年度起付线300元。在职报销50%~65%，退休人员各段提高5个百分点（55%~70%），年度封顶3000元。'
+      note: '门诊年度起付线一级400元、二级500元、三级及专科以上800元。在职报销50%~70%，退休人员各段提高5个百分点（55%~75%），年度封顶5000元（二级及以下限额2000元）。'
     },
     inpatient: {
       sourceDocId: 'fs-medical-treatment-policy-2023',

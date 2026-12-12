@@ -24,7 +24,7 @@ export const huanggangCityData: CityInsuranceData = {
       publishDate: '2022-12-16',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.hg.gov.cn/zwgk/zcfg/202212/t20221221_182931.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '黄政办发〔2022〕41号明确：普通门诊统筹年度起付标准在职职工600元、退休人员500元。普通门诊统筹年度最高支付限额在职职工1800元、退休人员2000元。统筹基金支付比例：一级医疗机构70%、二级医疗机构60%、三级医疗机构50%，退休人员在上述比例基础上统一上调10%（一级80%、二级70%、三级60%）。'
     },
     {

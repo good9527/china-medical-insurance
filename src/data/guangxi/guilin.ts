@@ -41,7 +41,7 @@ export const guilinCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.guilin.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '全面贯彻桂医保规〔2024〕2号精神，稳步提升门诊共济保障水平，健全大病保险倾斜救助，推进异地就医直接结算。'
     }
   ],

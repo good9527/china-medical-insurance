@@ -18,7 +18,7 @@ export const zhongshanCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.zs.gov.cn/ybj/zwgk/zcfg/202211/t20221125_219083.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。统账结合参保人在基层医疗机构报销82%（退休人员87%），二级医疗机构报销65%（退休70%），三级医疗机构报销50%（退休55%）。年度门诊统筹最高支付限额在职约为3190元，退休约为3500元。'
     },
     {
@@ -29,7 +29,7 @@ export const zhongshanCityData: CityInsuranceData = {
       publishDate: '2023-11-28',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.zs.gov.cn/ybj/zwgk/zcfg/202311/t20231130_239108.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下400元、二级600元、三级800元；统账结合参保人报销比例在职三级90%、二级92%、一级95%（退休人员分别为92%、94%、97%）。居民住院起付线同级，支付比例一级90%、二级85%、三级75%。大病保险起付线1.5万元，分段报销60%-80%，年度封顶40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const zhongshanCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.zs.gov.cn/zwgk/zcfg/202409/t20240929_192840.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '落实粤医保发〔2024〕26号文件，稳定居民住院与普通门诊待遇，执行广东省基本医保参保长效机制，优化异地联网直接结算便民流程。'
     }
   ],

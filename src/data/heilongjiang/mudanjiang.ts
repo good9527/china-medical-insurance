@@ -19,7 +19,7 @@ export const mudanjiangCityData: CityInsuranceData = {
       publishDate: '2022-12-16',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.mdj.gov.cn/zwgk/zcfg/202212/t20221221_1189234.html',
+      officialUrl: 'https://ybj.hlj.gov.cn/',
       summaryQuote: '在职职工普通门诊统筹年度累计起付标准为600元。一级及以下机构统筹支付70%、二级定点医疗机构60%、三级定点医疗机构50%；退休人员支付比例分别提高5个百分点（一级75%、二级65%、三级55%）。门诊统筹年度最高支付限额在职及退休职工均为2000元。'
     },
     {
@@ -30,7 +30,7 @@ export const mudanjiangCityData: CityInsuranceData = {
       publishDate: '2023-11-22',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.mdj.gov.cn/zwgk/zcfg/202311/t20231128_1294812.html',
+      officialUrl: 'https://ybj.hlj.gov.cn/',
       summaryQuote: '居民门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级450元、三级700元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级240元、二级480元、三级720元，在职报销95%、92%、88%，退休提高2个百分点。'
     },
     {
@@ -41,7 +41,7 @@ export const mudanjiangCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.mudanjiang.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://ybj.hlj.gov.cn/',
       summaryQuote: '落实黑医保发〔2024〕45号通知，巩固居民住院政策范围内70%报销水平，实施产前检查门诊保障，强化大病精准救助。'
     }
   ],

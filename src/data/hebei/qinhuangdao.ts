@@ -41,7 +41,7 @@ export const qinhuangdaoData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.qhd.gov.cn/zwgk/zcfg/202409/t20240929_182910.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '全面贯彻冀医保发〔2024〕7号，稳定居民医保住院与门诊统筹待遇，落实大病保险最高支付限额长效激励机制，深化职工医保个账家庭共济。'
     }
   ],

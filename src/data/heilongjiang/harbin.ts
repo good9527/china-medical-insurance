@@ -19,7 +19,7 @@ export const harbinCityData: CityInsuranceData = {
       publishDate: '2022-11-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.harbin.gov.cn/art/2022/11/20/art_11982_1294812.html',
+      officialUrl: 'https://ybj.hlj.gov.cn/',
       summaryQuote: '门诊统筹年度起付标准为400元。一级及以下机构在职报销70%（退休75%），二级机构在职报销60%（退休65%），三级机构在职报销50%（退休55%）。年度统筹基金最高支付限额在职职工提高至6000元、退休人员提高至7000元。'
     },
     {

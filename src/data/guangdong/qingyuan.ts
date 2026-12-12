@@ -18,7 +18,7 @@ export const qingyuanCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.gdqy.gov.cn/channel/qysylbzj/zwgk/zcfg/202211/t20221125_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。统筹区内选定一级及以下医疗机构支付比例为85%（退休人员90%），二级医疗机构支付比例为65%（退休70%），三级医疗机构支付比例为55%（退休60%）。年度普通门诊统筹限额在职约为2400元，退休约为2800元。'
     },
     {
@@ -29,7 +29,7 @@ export const qingyuanCityData: CityInsuranceData = {
       publishDate: '2023-12-25',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.gdqy.gov.cn/channel/qysylbzj/zwgk/zcfg/202312/t20231228_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：基层卫生机构300元、一级500元、二级800元、三级1200元；在职支付比例一级92%、二级88%、三级82%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年度限额55万元，大病最高40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const qingyuanCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.qingyuan.gov.cn/zwgk/zcfg/202409/t20240929_184910.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '全面贯彻粤医保发〔2024〕26号部署，保持居民医保住院政策范围内报销比例稳定，强化门诊慢特病待遇保障，推进个账近亲属共济。'
     }
   ],

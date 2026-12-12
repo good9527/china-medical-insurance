@@ -41,7 +41,7 @@ export const fuzhouData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.jxfz.gov.cn/zwgk/zcfg/202409/t20240928_163920.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '依据赣医保发〔2024〕7号，稳步提高城乡居民门诊统筹及大病保险待遇保障效能，全面落实参保长效激励与个账家庭共济政策。'
     }
   ],

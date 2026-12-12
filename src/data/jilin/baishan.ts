@@ -41,7 +41,7 @@ export const baishanCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.cbs.gov.cn/zwgk/zcfg/202409/t20240928_192810.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '依据吉医保联〔2024〕22号文件部署，稳妥做好居民医保待遇衔接，落实大病保险倾斜政策，推进异地就医直接结算。'
     }
   ],

@@ -46,7 +46,7 @@ export const tianmenCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.tianmen.gov.cn/zwgk/zcfg/202409/t20240929_192841.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '依据医保发〔2024〕19号，稳步提高城乡居民门诊统筹及大病保险待遇保障效能，全面落实参保长效激励与个账家庭共济政策。'
     }
   ],

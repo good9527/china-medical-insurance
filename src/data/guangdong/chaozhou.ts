@@ -18,7 +18,7 @@ export const chaozhouCityData: CityInsuranceData = {
       publishDate: '2022-11-25',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.chaozhou.gov.cn/czsylbzj/zwgk/zcfg/202211/t20221128_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定基层定点医疗机构报销比例为75%（退休人员80%），二级定点医疗机构报销60%（退休65%），三级定点医疗机构报销50%（退休55%）。年度统筹支付限额在职约为2000元，退休约为2400元。'
     },
     {
@@ -29,7 +29,7 @@ export const chaozhouCityData: CityInsuranceData = {
       publishDate: '2023-12-25',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.chaozhou.gov.cn/czsylbzj/zwgk/zcfg/202312/t20231228_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级82%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年限额50万元，大病最高35万元。'
     },
     {
@@ -40,7 +40,7 @@ export const chaozhouCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.chaozhou.gov.cn/zwgk/zcfg/202409/t20240929_183910.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '按照粤医保发〔2024〕26号文件要求，确保居民医保住院政策范围内报销比例稳定在70%左右，大病保险精准倾斜，深化个账家庭共济。'
     }
   ],

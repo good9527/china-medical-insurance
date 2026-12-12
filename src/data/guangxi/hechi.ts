@@ -41,7 +41,7 @@ export const hechiCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.hechi.gov.cn/zwgk/zcfg/202409/t20240929_163920.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '全面贯彻桂医保规〔2024〕2号部署，保持居民医保住院政策范围内报销比例稳定，强化门诊慢特病待遇保障，推进大病倾斜兜底。'
     }
   ],

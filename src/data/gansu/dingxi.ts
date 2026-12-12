@@ -19,7 +19,7 @@ export const dingxiData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.dingxi.gov.cn/art/2022/12/20/art_11221_1189912.html',
+      officialUrl: 'https://ylbz.gansu.gov.cn/',
       summaryQuote: '门诊年度起付标准为200元，统筹基金最高支付限额2500元。一级医疗机构在职报销65%、退休70%；二级医疗机构在职报销60%、退休65%；三级医疗机构在职报销55%、退休60%。'
     },
     {

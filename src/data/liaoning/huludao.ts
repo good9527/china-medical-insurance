@@ -41,7 +41,7 @@ export const huludaoCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.hld.gov.cn/zwgk/zcfg/202409/t20240929_192841.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '按照省医保统一部署，确保居民住院政策范围内基金支付比例稳定在70%左右，大病保险精准倾斜，健全参保长效激励。'
     }
   ],

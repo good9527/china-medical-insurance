@@ -46,7 +46,7 @@ export const quzhouCityData: CityInsuranceData = {
       publishDate: '2022-12-10',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.qz.gov.cn/art/2022/12/15/art_1229091632_58941235.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级及以下400元（年度内住院起付线累计不超过1400元）。统筹支付比例二级及以下87%、二级及以上84%（退休人员提高5%）。最高支付限额35万元。居民住院起付线三级800元、二级及以下400元，比例一级85%、二级75%、三级65%。居民基本医保限额15万元，大病保险起付线1.8万元。'
     }
   ],

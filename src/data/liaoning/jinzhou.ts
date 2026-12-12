@@ -19,7 +19,7 @@ export const jinzhouCityData: CityInsuranceData = {
       publishDate: '2022-12-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jz.gov.cn/zwgk/zcfg/202212/t20221222_1584912.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '职工门诊统筹年度起付标准调整为300元。统筹基金支付比例：一级及以下定点医疗机构65%、二级定点医疗机构60%、三级定点医疗机构50%；退休人员支付比例分别提高5个百分点（一级70%、二级65%、三级55%）。门诊统筹年度最高支付限额在职及退休职工均为3000元。'
     },
     {
@@ -41,7 +41,7 @@ export const jinzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.jinzhou.gov.cn/zwgk/zcfg/202409/t20240929_192810.html',
+      officialUrl: 'https://ybj.ln.gov.cn/',
       summaryQuote: '稳妥做好居民医保待遇衔接，落实大病保险倾斜政策，推进异地就医结算信息化便利服务。'
     }
   ],

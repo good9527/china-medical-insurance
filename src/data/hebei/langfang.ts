@@ -41,7 +41,7 @@ export const langfangData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.lf.gov.cn/zwgk/zcfg/202409/t20240929_182930.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '严格遵循冀医保发〔2024〕7号，稳定基本医疗保险待遇水平，提升大病保险精准保障功能，推进京津冀医保协同与免备案结算。'
     }
   ],

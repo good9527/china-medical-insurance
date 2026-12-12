@@ -29,7 +29,7 @@ export const dongguanCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://dgyb.dg.gov.cn/zwgk/zcfg/202311/t20231125_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '市内住院起付标准：一级500元、二级800元、三级1300元；统账结合职工报销比例在职三级85%、二级90%、一级95%（退休人员各级分别上浮3%至5%）。居民住院起付线同级，报销比例在职三级75%、二级80%、一级85%。大病保险起付线1.2万元，分段报销60%-85%，年度封顶40万元。'
     },
     {

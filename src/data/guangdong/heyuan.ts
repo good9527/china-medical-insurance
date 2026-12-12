@@ -18,7 +18,7 @@ export const heyuanCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.heyuan.gov.cn/hysylbzj/zwgk/zcfg/202211/t20221124_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定基层医疗机构报销比例为70%（退休人员75%），二级机构报销60%（退休65%），三级机构报销50%（退休55%）。年度普通门诊统筹限额在职约为2000元，退休约为2400元。'
     },
     {
@@ -29,7 +29,7 @@ export const heyuanCityData: CityInsuranceData = {
       publishDate: '2023-12-22',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.heyuan.gov.cn/hysylbzj/zwgk/zcfg/202312/t20231226_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下200元、二级500元、三级800元；在职支付比例一级90%、二级85%、三级80%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年度限额50万元，大病最高35万元。'
     },
     {
@@ -40,7 +40,7 @@ export const heyuanCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.heyuan.gov.cn/zwgk/zcfg/202409/t20240929_182930.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '依据粤医保发〔2024〕26号文件，稳妥做好居民医保待遇衔接，落实大病保险倾斜政策，推进异地就医结算信息化便利服务。'
     }
   ],

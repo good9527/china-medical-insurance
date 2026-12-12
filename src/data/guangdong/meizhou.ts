@@ -18,7 +18,7 @@ export const meizhouCityData: CityInsuranceData = {
       publishDate: '2022-11-22',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.meizhou.gov.cn/sylbzj/zwgk/zcfg/202211/t20221125_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。实行选点就医，基层报销75%（退休80%），二级60%（退休65%），三级50%（退休55%）。年度限额按在岗职工年平均工资2%执行（2026年限额为2002元，在职退休一致）。居民门诊限额月度50元、年度300元，基层报销60%。'
     },
     {
@@ -29,7 +29,7 @@ export const meizhouCityData: CityInsuranceData = {
       publishDate: '2023-12-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.meizhou.gov.cn/sylbzj/zwgk/zcfg/202312/t20231225_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级82%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年度限额50万元，大病最高35万元。'
     },
     {
@@ -40,7 +40,7 @@ export const meizhouCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.meizhou.gov.cn/zwgk/zcfg/202409/t20240929_174910.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '严格落实粤医保发〔2024〕26号文件，持续稳固门诊与住院待遇保障，落实大病保险倾斜救助，提升异地就医直接结算率。'
     }
   ],

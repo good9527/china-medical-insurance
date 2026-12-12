@@ -41,7 +41,7 @@ export const hezhouCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.hezhou.gov.cn/zwgk/zcfg/202409/t20240929_183910.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '严格遵循自治区统一规定，巩固基本医疗保险住院与门诊统筹待遇，大病保险梯次倾斜，推进个账家庭共济。'
     }
   ],

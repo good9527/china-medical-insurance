@@ -24,7 +24,7 @@ export const xiangxiCityData: CityInsuranceData = {
       publishDate: '2022-08-26',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://ybj.xxz.gov.cn/zwgk/zcfg/202208/t20220830_182931.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '湘西州政办发〔2022〕13号规定：普通门诊统筹年度最高支付限额在职职工1500元、退休人员2000元。一级医疗机构及基层卫生服务中心不设起付标准，统筹基金支付比例70%；二级定点医疗机构起付标准200元，支付比例60%；三级定点医疗机构起付标准300元，支付比例60%。年度累计起付标准不超过300元，退休人员支付比例上浮5%。'
     },
     {
@@ -46,7 +46,7 @@ export const xiangxiCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.xxz.gov.cn/zwgk/zcfg/202409/t20240928_182910.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '落实湘医保发〔2024〕41号文件要求，巩固民族自治州居民医保住院待遇水平，推进产前检查费纳入门诊保障，落实职工医保个账近亲属共济。'
     }
   ],

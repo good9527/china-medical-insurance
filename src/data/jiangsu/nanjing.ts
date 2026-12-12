@@ -46,7 +46,7 @@ export const nanjingCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.nanjing.gov.cn/njybj/202409/t20240929_182910.html',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '巩固城乡居民医保门诊与住院待遇水平，推进产前检查费纳入门诊保障，落实职工医保个账家庭共济，优化跨省异地就医直接结算。'
     }
   ],

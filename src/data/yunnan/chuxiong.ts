@@ -19,7 +19,7 @@ export const chuxiongCityData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.cxz.gov.cn/zwgk/zcfg/202212/t20221220_1189234.html',
+      officialUrl: 'https://ylbz.yn.gov.cn/',
       summaryQuote: '门诊起付标准一级20元、二级40元、三级60元。在职职工统筹支付比例一级60%、二级55%、三级50%，退休人员各提高10个百分点（分别为70%、65%、60%）。门诊统筹年度最高支付限额统一为6000元。'
     },
     {
@@ -30,7 +30,7 @@ export const chuxiongCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.cxz.gov.cn/zwgk/zcfg/202311/t20231126_1289123.html',
+      officialUrl: 'https://ylbz.yn.gov.cn/',
       summaryQuote: '居民门诊在定点基层机构免起付线，报销50%，年度限额400元。城乡居民住院起付线一级100元、二级400元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额6万元。职工住院起付线一级200元、二级500元、三级1200元，在职报销91%、88%、85%，退休提高4个百分点。'
     },
     {
@@ -41,7 +41,7 @@ export const chuxiongCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.chuxiong.gov.cn/zwgk/zcfg/202409/t20240929_182930.html',
+      officialUrl: 'https://ylbz.yn.gov.cn/',
       summaryQuote: '落实省医保文件要求，巩固民族自治州居民医保住院待遇水平，推进产前检查费纳入门诊保障，落实职工医保个账近亲属共济。'
     }
   ],

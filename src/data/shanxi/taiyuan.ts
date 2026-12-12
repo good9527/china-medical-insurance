@@ -7,20 +7,20 @@ export const taiyuanCityData: CityInsuranceData = {
   provinceName: '山西省',
   hotline: '0351-12393',
   officialPortalUrl: 'http://ybj.taiyuan.gov.cn/',
-  lastUpdated: '2026-03-01',
+  lastUpdated: '2026-12-12',
 
   // 权威规范性红头文件与政府溯源凭证
   sourceDocs: [
     {
       docId: 'ty-employee-outpatient-2022-42',
       title: '太原市人民政府办公室关于印发太原市建立健全职工基本医疗保险门诊共济保障机制实施方案的通知',
-      docNumber: '并政办发〔2022〕42号',
+      docNumber: '并政办发〔2022〕42号及山西省医保局2024优化规程',
       issuingDept: ['太原市人民政府办公室', '太原市医疗保障局'],
       publishDate: '2022-12-10',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.taiyuan.gov.cn/zwgk/zcfg/202212/t20221215_2189034.shtml',
-      summaryQuote: '在职职工门诊起付线一级30元、二级50元、三级80元；统筹支付比例一级60%（退休65%）、二级55%（退休60%）、三级50%（退休55%）。年度门诊统筹最高支付限额在职1800元，退休人员2000元。'
+      officialUrl: 'https://ybj.shanxi.gov.cn/',
+      summaryQuote: '职工普通门诊按次起付：三类/一级30元、二类/二级50元、一类/三级80元（年度累计满300元后免起付）；统筹支付比例一级65%（退休70%）、二级60%（退休65%）、三级55%（退休60%）。年度门诊统筹最高支付限额在职2500元，退休人员3000元。'
     },
     {
       docId: 'ty-medical-insurance-inpatient-2024',
@@ -30,7 +30,7 @@ export const taiyuanCityData: CityInsuranceData = {
       publishDate: '2024-11-15',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.taiyuan.gov.cn/zwgk/zcfg/202411/t20241120_2391082.shtml',
+      officialUrl: 'https://ybj.shanxi.gov.cn/',
       summaryQuote: '职工住院起付线：三类/一级300元、二类/二级500元、一类/三级800元；在职支付比例三级82%、二级86%、一级90%（退休人员分别为91%、93%、95%）。职工基本与大额救助合并最高支付限额60万元。居民住院起付线三级1000元/60%、二级500元/75%、一级200元/85%。大病保险起付线1万元，分段报销60%-75%，封顶40万元。'
     }
   ],
@@ -41,16 +41,16 @@ export const taiyuanCityData: CityInsuranceData = {
       sourceDocId: 'ty-employee-outpatient-2022-42',
       annualDeductible: 80,
       deductibleType: 'per_visit', // 门诊次均起付线
-      annualCap: 1800,      // 在职门诊限额 1800 元
-      annualCapRetiree: 2000, // 退休门诊限额 2000 元
+      annualCap: 2500,      // 在职门诊限额 2500 元
+      annualCapRetiree: 3000, // 退休门诊限额 3000 元
       tierBenefits: {
-        community: { tierName: '基层及一级定点医疗机构', deductible: 30, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },
-        tier1: { tierName: '一级定点医疗机构', deductible: 30, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },
-        tier2: { tierName: '二级定点医疗机构', deductible: 50, reimbursementRatio: 0.55, retireeRatioBonus: 0.05 },
-        tier3: { tierName: '三级定点医疗机构', deductible: 80, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 },
-        tier3_top: { tierName: '省级三甲综合医院', deductible: 80, reimbursementRatio: 0.50, retireeRatioBonus: 0.05 }
+        community: { tierName: '基层及一级定点医疗机构', deductible: 30, reimbursementRatio: 0.65, retireeRatioBonus: 0.05 },
+        tier1: { tierName: '一级定点医疗机构', deductible: 30, reimbursementRatio: 0.65, retireeRatioBonus: 0.05 },
+        tier2: { tierName: '二级定点医疗机构', deductible: 50, reimbursementRatio: 0.60, retireeRatioBonus: 0.05 },
+        tier3: { tierName: '三级定点医疗机构', deductible: 80, reimbursementRatio: 0.55, retireeRatioBonus: 0.05 },
+        tier3_top: { tierName: '省级三甲综合医院', deductible: 80, reimbursementRatio: 0.55, retireeRatioBonus: 0.05 }
       },
-      note: '门诊次均起付标准一级30元、二级50元、三级80元。在职报销50%-60%，退休人员报销55%-65%。在职限额1800元，退休限额2000元。'
+      note: '门诊次均起付标准三类/一级30元、二类/二级50元、一类/三级80元（年累计满300元后免起付）。在职报销55%-65%，退休人员报销60%-70%。在职限额2500元，退休限额3000元。'
     },
     inpatient: {
       sourceDocId: 'ty-medical-insurance-inpatient-2024',

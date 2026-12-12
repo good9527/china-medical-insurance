@@ -18,7 +18,7 @@ export const lvliangCityData: CityInsuranceData = {
       publishDate: '2022-12-24',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.lvliang.gov.cn/zwgk/zcfg/202212/t20221227_219082.shtml',
+      officialUrl: 'https://ybj.shanxi.gov.cn/',
       summaryQuote: '职工普通门诊按次起付标准：基层30元、二级50元、三级80元；支付比例基层65%（退休70%）、二级60%（退休65%）、三级55%（退休60%）；年度支付限额在职2500元，退休3000元。'
     },
     {

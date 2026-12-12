@@ -19,7 +19,7 @@ export const tonghuaCityData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.tonghua.gov.cn/zwgk/zcfg/202212/t20221220_1189234.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '在职职工门诊年度起付标准300元。一级及以下定点机构统筹支付65%、二级定点机构60%、三级定点机构50%；退休人员支付比例分别提高5个百分点（一级70%、二级65%、三级55%）。门诊统筹年度最高支付限额在职及退休职工均为2000元。'
     },
     {
@@ -30,7 +30,7 @@ export const tonghuaCityData: CityInsuranceData = {
       publishDate: '2023-11-22',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.tonghua.gov.cn/zwgk/zcfg/202311/t20231128_1294812.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '居民普通门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级500元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点。'
     },
     {
@@ -41,7 +41,7 @@ export const tonghuaCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.tonghua.gov.cn/zwgk/zcfg/202409/t20240928_183921.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '全面贯彻吉医保联〔2024〕22号，保持边境统筹区居民医保住院政策范围内报销比例稳定，强化门诊慢特病待遇保障。'
     }
   ],

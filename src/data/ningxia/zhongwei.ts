@@ -19,7 +19,7 @@ export const zhongweiData: CityInsuranceData = {
       publishDate: '2023-05-15',
       effectiveDate: '2023-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.nxzw.gov.cn/zwgk/zcfg/202305/t20230520_4109234.html',
+      officialUrl: 'https://ybj.nx.gov.cn/',
       summaryQuote: '门诊年度起付标准一级及以下免起付线、二级100元、三级300元。统筹支付比例三甲60%（退休65%）、三乙65%（退休70%）、二级70%（退休75%）、一级及以下75%（退休80%）。门诊统筹年度基金最高支付限额在职4000元，退休人员4500元。'
     },
     {

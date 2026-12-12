@@ -41,7 +41,7 @@ export const xingtaiData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.xingtai.gov.cn/zwgk/zcfg/202409/t20240929_183921.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '落实冀医保发〔2024〕7号要求，坚持医保待遇稳健提升，推进产前检查纳入门诊保障，落实职工医保个账近亲属共济与异地直接结算。'
     }
   ],

@@ -19,7 +19,7 @@ export const chuzhouData: CityInsuranceData = {
       publishDate: '2022-06-25',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.chuzhou.gov.cn/zcfg/zcjd/5129301.html',
+      officialUrl: 'https://ybj.ah.gov.cn/',
       summaryQuote: '普通门诊统筹起付标准：一级及未定级医疗机构200元，二级及三级医疗机构400元。起付线以上支付比例：在职职工一级60%、二级及三级50%；退休人员一级70%、二级及三级60%。年度最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
@@ -41,7 +41,7 @@ export const chuzhouData: CityInsuranceData = {
       publishDate: '2024-12-28',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.chuzhou.gov.cn/zcfg/gfxwj/2049182.html',
+      officialUrl: 'https://ybj.ah.gov.cn/',
       summaryQuote: '按照皖医保发〔2024〕9号统一部署，实施统一的城乡居民医保门诊与住院保障政策，基层门诊报销60%，限额150元，基本医保基金年度最高支付30万元，大病保险限额提至30万元。'
     }
   ],

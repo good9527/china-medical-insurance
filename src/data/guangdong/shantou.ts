@@ -18,7 +18,7 @@ export const shantouCityData: CityInsuranceData = {
       publishDate: '2022-11-28',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.shantou.gov.cn/ybj/zwgk/zcfg/202211/t20221130_210984.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。参保人选定定点医疗机构就医，基层选定医疗机构报销比例为75%（退休人员80%），二级机构报销60%（退休65%），三级机构报销50%（退休55%）。年度普通门诊统筹支付限额在职约为2400元，退休约为2800元。'
     },
     {
@@ -29,7 +29,7 @@ export const shantouCityData: CityInsuranceData = {
       publishDate: '2023-12-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.shantou.gov.cn/ybj/zwgk/zcfg/202312/t20231222_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付标准：一级及以下200元、二级400元、三级1000元；在职支付比例一级92%、二级88%、三级82%（退休人员分别为95%、91%、86%）。居民住院起付线同级，支付比例一级88%、二级80%、三级70%。基本统筹年度封顶60万元，大病最高40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const shantouCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.shantou.gov.cn/zwgk/zcfg/202409/t20240929_183921.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '深入贯彻粤医保发〔2024〕26号，强化基本医疗保险、大病保险和医疗救助综合保障，落实符合规定的辅助生殖技术纳保及异地就医直接结算。'
     }
   ],

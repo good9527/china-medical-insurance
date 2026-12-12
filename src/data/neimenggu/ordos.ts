@@ -19,7 +19,7 @@ export const ordosData: CityInsuranceData = {
       publishDate: '2022-12-01',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.ordos.gov.cn/art/2022/12/08/art_11221_1189912.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '门诊年度起付标准统一为1000元。统筹基金支付比例：一级医疗机构85%、二级医疗机构75%、三级医疗机构65%，退休人员各增加5个百分点（分别为90%、80%、70%）。年度累计最高支付限额在职5000元，退休人员6000元。'
     },
     {

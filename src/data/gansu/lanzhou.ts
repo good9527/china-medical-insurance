@@ -20,7 +20,7 @@ export const lanzhouData: CityInsuranceData = {
       publishDate: '2022-12-15',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.lanzhou.gov.cn/art/2022/12/20/art_11221_1189912.html',
+      officialUrl: 'https://ylbz.gansu.gov.cn/',
       summaryQuote: '门诊年度起付标准为200元，最高支付限额2500元。一级定点医疗机构在职报销65%、退休70%；二级定点医疗机构在职报销60%、退休65%；三级定点医疗机构在职报销55%、退休60%。'
     },
     {

@@ -29,7 +29,7 @@ export const leshanCityData: CityInsuranceData = {
       publishDate: '2024-05-15',
       effectiveDate: '2024-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.leshan.gov.cn/zwgk/zcfg/202405/t20240520_231908.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级800元；在职支付比例一级92%、二级88%、三级84%（退休人员各项提高3%）。居民住院起付线一级100元、二级250元、三级600元，支付比例一级85%、二级78%、三级65%。大病保险起付线13000元，支付比例60%-75%。'
     }
   ],

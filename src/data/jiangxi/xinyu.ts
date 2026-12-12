@@ -19,7 +19,7 @@ export const xinyuData: CityInsuranceData = {
       publishDate: '2022-07-08',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.xinyu.gov.cn/zwgk/zcfg/202207/t20220712_5129301.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '普通门诊统筹年度起付标准为300元（全省统筹优化联动）。起付线以上统筹基金支付比例：一级及以下65%（退休70%）、二级60%（退休65%）、三级55%（退休60%）。门诊统筹年度最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
@@ -30,7 +30,7 @@ export const xinyuData: CityInsuranceData = {
       publishDate: '2023-05-18',
       effectiveDate: '2023-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.xinyu.gov.cn/zwgk/zcfg/202305/t20230522_5184920.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '居民基层普通门诊免起付线，报销65%，限额150元。居民住院起付线一级100元、二级400元、三级600元，支付比例对应90%、80%、65%，限额15万元。职工住院起付线一级200元、二级500元、三级800元，在职报销95%、90%、85%，退休提高3个百分点，职工医保限额15万元，大病救助最高支付50万元。'
     },
     {
@@ -41,7 +41,7 @@ export const xinyuData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.xinyu.gov.cn/zwgk/zcfg/202409/t20240928_173920.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '深入落实赣医保发〔2024〕7号通知，巩固城乡居民医疗保险待遇，提高住院分娩生育医疗费用保障水平，优化异地直接结算。'
     }
   ],

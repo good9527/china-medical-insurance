@@ -18,7 +18,7 @@ export const weifangCityData: CityInsuranceData = {
       publishDate: '2022-12-18',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.weifang.gov.cn/zwgk/zcfg/202212/t20221222_198234.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工普通门诊统筹起付标准为200元；报销比例：基层医疗机构75%（退休80%），二级医疗机构65%（退休70%），三级医疗机构55%（退休60%）；年度最高支付限额在职职工2500元，退休人员3000元。'
     },
     {
@@ -29,7 +29,7 @@ export const weifangCityData: CityInsuranceData = {
       publishDate: '2023-10-16',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.weifang.gov.cn/zwgk/zcfg/202310/t20231020_219084.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级93%、二级90%、三级86%（退休人员各项提高3%）。居民住院起付线一级150元、二级400元、三级800元，支付比例一级85%、二级75%、三级65%。大病保险起付线14000元，支付比例60%-75%。'
     },
     {
@@ -40,7 +40,7 @@ export const weifangCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.weifang.gov.cn/zwgk/zcfg/202409/t20240928_173920.html',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '深入落实鲁医保发〔2024〕33号通知，巩固城乡居民医疗保险待遇，提高住院分娩生育医疗费用保障水平，优化异地直接结算。'
     }
   ],

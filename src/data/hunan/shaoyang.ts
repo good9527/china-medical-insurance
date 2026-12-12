@@ -46,7 +46,7 @@ export const shaoyangCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.shaoyang.gov.cn/zwgk/zcfg/202409/t20240928_183921.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '严格遵循湘医保发〔2024〕41号，坚持基本医疗保险兜底功能，稳步提高城乡居民门诊统筹及大病保险待遇保障效能，大病保险精准倾斜。'
     }
   ],

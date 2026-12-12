@@ -29,7 +29,7 @@ export const dazhouCityData: CityInsuranceData = {
       publishDate: '2024-04-12',
       effectiveDate: '2024-06-01',
       status: 'active',
-      officialUrl: 'http://ybj.dazhou.gov.cn/zwgk/zcfg/202404/t20240418_231908.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级450元、三级800元；在职支付比例一级92%、二级88%、三级84%（退休人员各项提高3%）。居民住院起付线一级100元、二级300元、三级650元，支付比例一级85%、二级77%、三级65%。大病保险起付线13000元，支付比例60%-75%。'
     }
   ],

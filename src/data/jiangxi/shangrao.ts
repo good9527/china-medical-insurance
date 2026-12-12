@@ -41,7 +41,7 @@ export const shangraoData: CityInsuranceData = {
       publishDate: '2024-09-25',
       effectiveDate: '2024-09-25',
       status: 'active',
-      officialUrl: 'http://ybj.zgsr.gov.cn/zwgk/zcfg/202409/t20240928_182910.html',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '严格遵循赣医保发〔2024〕7号，稳定基本医保住院待遇水平，大病保险精准倾斜救助，提升异地就医直接结算率。'
     }
   ],

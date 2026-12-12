@@ -46,7 +46,7 @@ export const xianningCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.xianning.gov.cn/zwgk/zcfg/202409/t20240929_184910.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '全面贯彻落实医保发〔2024〕19号，巩固居民医保住院与普通门诊待遇，完善大病救助机制，推动参保长效激励。'
     }
   ],

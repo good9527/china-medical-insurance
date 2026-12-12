@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-12-12T13:43:45.975Z",
+  "totalCities": 348,
+  "healedFiles": 0,
+  "healedDuplicateUrls": 0,
+  "remainingDuplicateClusters": 0,
+  "remainingDuplicateUrls": 0,
+  "duplicateSample": [],
+  "consistencyWarningsCount": 13,
+  "consistencyWarnings": [
+    {
+      "cityCode": "650200",
+      "cityName": "克拉玛依市",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "650400",
+      "cityName": "吐鲁番市",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "650500",
+      "cityName": "哈密市",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "652300",
+      "cityName": "昌吉回族自治州",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "652700",
+      "cityName": "博尔塔拉蒙古自治州",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "652800",
+      "cityName": "巴音郭楞蒙古自治州",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "652900",
+      "cityName": "阿克苏地区",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "653000",
+      "cityName": "克孜勒苏柯尔克孜自治州",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "653100",
+      "cityName": "喀什地区",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "653200",
+      "cityName": "和田地区",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "654000",
+      "cityName": "伊犁哈萨克自治州",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "654200",
+      "cityName": "塔城地区",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    },
+    {
+      "cityCode": "654300",
+      "cityName": "阿勒泰地区",
+      "provinceName": "新疆维吾尔自治区",
+      "rule": "PER_VISIT_TAG_MISSING",
+      "detail": "原文包含按次起付表述但 deductibleType 未设为 per_visit"
+    }
+  ],
+  "provenanceStats": {
+    "total": 348,
+    "l1Count": 169,
+    "l2Count": 29,
+    "l3Count": 150,
+    "verifiedRate": "56.9"
+  },
+  "liveProbe": null,
+  "needsAttention": true
+}

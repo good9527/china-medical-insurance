@@ -35,7 +35,7 @@ export const huzhouCityData: CityInsuranceData = {
       publishDate: '2023-11-25',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.huzhou.gov.cn/art/2023/11/28/art_1229207903_58941235.html',
+      officialUrl: 'https://ybj.zj.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级及基层200元（第二次减半，第三次及以上免除）。职工统筹支付比例三级85%、二级89%、基层93%（退休人员增加4%）。基本统筹限额40万元。居民住院起付线三级800元、二级500元、一级200元，比例一级85%、二级75%、三级65%。大病保险起付线2万元。'
     },
     {

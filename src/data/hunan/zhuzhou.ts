@@ -46,7 +46,7 @@ export const zhuzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.zhuzhou.gov.cn/c16723/20240928/i2049182.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '依据湘医保发〔2024〕41号及湘医保发〔2024〕35号部署，巩固城乡居民住院政策范围内70%报销水平，落实生育医疗费用门诊保障，优化跨省异地就医直接结算。'
     }
   ],

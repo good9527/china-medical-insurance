@@ -28,7 +28,58 @@
 
         <view class="audit-status-badge">
           <view class="status-pulse-dot"></view>
-          <text class="audit-status-txt">已收录 348 统筹区开放核对</text>
+          <text class="audit-status-txt">已收录 {{ nationalStats.total }} 统筹区开放核对</text>
+        </view>
+      </view>
+
+      <!-- 全国 348 统筹区实时核验与自愈健康看板 -->
+      <view class="provenance-health-strip">
+        <view class="phs-header">
+          <view class="phs-title-group">
+            <svg class="phs-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <text class="phs-title">全国 {{ nationalStats.total }} 统筹区数据核验与自愈态势</text>
+          </view>
+          <view class="phs-cron-tag">
+            <view class="phs-cron-dot"></view>
+            <text class="phs-cron-txt">每周自动巡检自愈已启用</text>
+          </view>
+        </view>
+
+        <view class="phs-metrics-grid">
+          <view class="phs-metric-card tone-emerald">
+            <text class="phs-metric-label">官方公文已核验 (L1)</text>
+            <view class="phs-metric-val-row">
+              <text class="phs-metric-num font-mono">{{ nationalStats.l1Count }}</text>
+              <text class="phs-metric-unit">个统筹区</text>
+            </view>
+          </view>
+
+          <view class="phs-metric-card tone-blue">
+            <text class="phs-metric-label">省级统筹统一标准 (L2)</text>
+            <view class="phs-metric-val-row">
+              <text class="phs-metric-num font-mono">{{ nationalStats.l2Count }}</text>
+              <text class="phs-metric-unit">个统筹区</text>
+            </view>
+          </view>
+
+          <view class="phs-metric-card tone-amber">
+            <text class="phs-metric-label">持续联网校准中 (L3)</text>
+            <view class="phs-metric-val-row">
+              <text class="phs-metric-num font-mono">{{ nationalStats.l3Count }}</text>
+              <text class="phs-metric-unit">个地市待核</text>
+            </view>
+          </view>
+
+          <view class="phs-metric-card tone-slate">
+            <text class="phs-metric-label">权威核验覆盖率</text>
+            <view class="phs-metric-val-row">
+              <text class="phs-metric-num font-mono">{{ nationalStats.verifiedRate }}%</text>
+              <text class="phs-metric-unit">实时可溯源</text>
+            </view>
+          </view>
         </view>
       </view>
 
@@ -106,6 +157,15 @@
                   <text class="type-btn-txt">居民医保</text>
                 </view>
               </view>
+            </view>
+
+            <!-- L3 待校准城市友好提示 -->
+            <view
+              class="l3-calibrate-tip"
+              v-if="currentCityData?.provenance?.verificationTier === 'L3_TEMPLATE_PENDING'"
+            >
+              <view class="l3-tip-dot"></view>
+              <text class="l3-tip-txt">该统筹区当前参考省级基准标准，欢迎补充当地最新红头文号或官网链接以优先入库校准</text>
             </view>
           </view>
 
@@ -453,9 +513,13 @@ import { onShow } from '@dcloudio/uni-app';
 import AppHeader from '../../components/AppHeader.vue';
 import AppFooter from '../../components/AppFooter.vue';
 import { SITE_CONFIG } from '../../config/site';
+import { allCities } from '../../data';
+import { getNationalProvenanceStats } from '../../data/officialSourceRegistry';
 import { provinceList, getCitiesByProvinceCode, getCityData } from '../../data/provinces';
 import type { CityInsuranceData } from '../../data/types';
 import { CORRECTION_UPDATES_LOG } from '../../data/correctionUpdates';
+
+const nationalStats = computed(() => getNationalProvenanceStats(allCities));
 
 // 下拉菜单控制
 const openDropdown = ref<string | null>(null);
@@ -1004,6 +1068,165 @@ onShow(() => {
   font-size: 12px;
   font-weight: 600;
   color: #166534;
+}
+
+/* 全国 348 统筹区实时核验与自愈健康看板 */
+.provenance-health-strip {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.03);
+  box-sizing: border-box;
+}
+
+.phs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.phs-title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.phs-icon {
+  width: 17px;
+  height: 17px;
+  stroke: #2563eb;
+  flex-shrink: 0;
+}
+
+.phs-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.phs-cron-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  flex-shrink: 0;
+}
+
+.phs-cron-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2563eb;
+}
+
+.phs-cron-txt {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #1d4ed8;
+  white-space: nowrap;
+}
+
+.phs-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.phs-metric-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.phs-metric-card.tone-emerald {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.phs-metric-card.tone-blue {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.phs-metric-card.tone-amber {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.phs-metric-card.tone-slate {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.phs-metric-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #475569;
+  line-height: 1.35;
+}
+
+.phs-metric-val-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.phs-metric-num {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.tone-emerald .phs-metric-num { color: #047857; }
+.tone-blue .phs-metric-num { color: #1d4ed8; }
+.tone-amber .phs-metric-num { color: #b45309; }
+
+.phs-metric-unit {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.l3-calibrate-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.l3-tip-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d97706;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.l3-tip-txt {
+  font-size: 12px;
+  color: #92400e;
+  line-height: 1.5;
 }
 
 /* 主布局：强制左右 1:1 绝对对等，minmax(0, 1fr) 彻底杜绝挤压变形 */
@@ -2299,6 +2522,24 @@ onShow(() => {
 
   .recent-scroll-body {
     max-height: 380px;
+  }
+
+  .provenance-health-strip {
+    padding: 12px 14px;
+    margin-bottom: 14px;
+  }
+
+  .phs-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .phs-metric-card {
+    padding: 10px 11px;
+  }
+
+  .phs-metric-num {
+    font-size: 18px;
   }
 }
 </style>

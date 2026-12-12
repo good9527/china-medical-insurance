@@ -41,7 +41,7 @@ export const zhangjiakouData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.zjk.gov.cn/zwgk/zcfg/202409/t20240929_184910.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '按照冀医保发〔2024〕7号统一部署，确保居民住院政策范围内基金支付比例稳定在70%左右，大病保险精准倾斜，深化个账家庭共济。'
     }
   ],

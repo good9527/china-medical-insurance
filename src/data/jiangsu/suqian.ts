@@ -24,7 +24,7 @@ export const suqianCityData: CityInsuranceData = {
       publishDate: '2022-12-25',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.suqian.gov.cn/ybj/zcfg/202212/8ec54972e60c4aa387e37603c14dcb99.shtml',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '在职职工门诊起付标准为650元，退休人员为500元。普通门诊统筹基金年度最高支付限额为6000元。统筹支付比例：一级及以下医疗机构在职70%（退休75%）、二级医疗机构在职65%（退休70%）、三级医疗机构在职60%（退休65%）。'
     },
     {
@@ -35,7 +35,7 @@ export const suqianCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'https://ybj.suqian.gov.cn/ybj/zcfg/202211/8ec54972e60c4aa387e37603c14dcb12.shtml',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '职工住院起付线：三级800元、二级500元、一级及基层200元（当年第二次住院起付线减半，第三次及以上免除）。统筹支付比例三级87%、二级91%、一级95%（退休提高3%-5%）。居民住院起付线三级800元、二级500元、一级200元，比例一级85%、二级75%、三级65%。大病保险起付线1.5万元。'
     },
     {
@@ -46,7 +46,7 @@ export const suqianCityData: CityInsuranceData = {
       publishDate: '2024-07-15',
       effectiveDate: '2024-08-01',
       status: 'active',
-      officialUrl: 'https://ybj.suqian.gov.cn/ybj/zcfg/202407/8ec54972e60c4aa387e37603c14dcb30.shtml',
+      officialUrl: 'https://ybj.jiangsu.gov.cn/',
       summaryQuote: '进一步深化医保总额预算与按病种分值付费，巩固参保人员基本医疗保障权益。普通门诊在职起付650元（退休500元），二级报销65%（退休70%）、三级60%（退休65%），大病保险起付线1.5万元。'
     }
   ],

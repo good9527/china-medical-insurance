@@ -18,7 +18,7 @@ export const yunfuCityData: CityInsuranceData = {
       publishDate: '2022-11-20',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.yunfu.gov.cn/ybj/zwgk/zcfg/202211/t20221125_219084.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定一级及以下医疗机构在职职工报销比例为60%（退休人员70%），二级医疗机构报销55%（退休65%），三级医疗机构报销50%（退休60%）。2025-2026年度普通门诊统筹最高支付限额在职及退休约为2111元至2500元。'
     },
     {
@@ -29,7 +29,7 @@ export const yunfuCityData: CityInsuranceData = {
       publishDate: '2023-12-25',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.yunfu.gov.cn/ybj/zwgk/zcfg/202312/t20231228_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级82%（退休人员各项提高3%）。居民住院起付线同级，支付比例一级85%、二级78%、三级68%。基本统筹年限额50万元，大病最高35万元。'
     },
     {
@@ -40,7 +40,7 @@ export const yunfuCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.yunfu.gov.cn/zwgk/zcfg/202409/t20240929_163920.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '依据粤医保发〔2024〕26号，稳步提高城乡居民门诊统筹及大病保险待遇保障效能，全面落实参保长效激励与个账家庭共济政策。'
     }
   ],

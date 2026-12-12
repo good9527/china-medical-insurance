@@ -41,7 +41,7 @@ export const chengdeData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2025-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.chengde.gov.cn/art/2024/9/29/art_1120_192841.html',
+      officialUrl: 'https://ylbzj.hebei.gov.cn/',
       summaryQuote: '依据冀医保发〔2024〕7号健全基本医保参保长效机制，巩固住院政策范围内70%报销水平，实施产前检查门诊保障，执行大病保险长效激励政策。'
     }
   ],

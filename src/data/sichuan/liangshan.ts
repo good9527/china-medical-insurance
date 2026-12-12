@@ -29,7 +29,7 @@ export const liangshanCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.lsz.gov.cn/zwgk/zcfg/202311/t20231125_229871.shtml',
+      officialUrl: 'https://ylbzj.sc.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级400元、三级700元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级100元、二级250元、三级550元，支付比例一级88%、二级80%、三级68%（少数民族自治州倾斜优待）。大病保险起付线11500元，支付比例60%-75%。'
     },
     {

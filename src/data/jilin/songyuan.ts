@@ -19,7 +19,7 @@ export const songyuanCityData: CityInsuranceData = {
       publishDate: '2022-12-19',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jlsy.gov.cn/zwgk/zcfg/202212/t20221224_1189234.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '在职职工门诊起付标准300元。一级及以下定点机构统筹支付65%、二级机构60%、三级机构50%；退休人员支付比例分别提高5个百分点（一级70%、二级65%、三级55%）。门诊统筹年度最高支付限额在职及退休职工均为2000元。'
     },
     {
@@ -30,7 +30,7 @@ export const songyuanCityData: CityInsuranceData = {
       publishDate: '2023-11-23',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jlsy.gov.cn/zwgk/zcfg/202311/t20231129_1289123.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '居民门诊在基层定点机构免起付线，报销50%，年度限额200元。城乡居民住院起付线一级200元、二级500元、三级800元，政策范围内报销比例对应85%、75%、60%，统筹年度限额10万元。职工住院起付线一级300元、二级500元、三级800元，在职报销92%、88%、85%，退休提高3个百分点。'
     },
     {
@@ -41,7 +41,7 @@ export const songyuanCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.jlsy.gov.cn/zwgk/zcfg/202409/t20240928_184910.html',
+      officialUrl: 'https://ybj.jl.gov.cn/',
       summaryQuote: '深入落实吉林省城乡居民医疗保障新规，落实产前检查费用纳入门诊保障，强化大病保险兜底保障效能。'
     }
   ],

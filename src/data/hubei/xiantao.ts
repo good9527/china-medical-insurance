@@ -46,7 +46,7 @@ export const xiantaoCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.xiantao.gov.cn/zwgk/zcfg/202409/t20240929_173921.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '按照国家医保发〔2024〕19号文件要求，确保居民医保住院政策范围内报销比例稳定在70%左右，大病保险精准倾斜，深化个账家庭共济。'
     }
   ],

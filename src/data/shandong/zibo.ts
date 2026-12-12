@@ -18,7 +18,7 @@ export const ziboCityData: CityInsuranceData = {
       publishDate: '2022-12-16',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.zibo.gov.cn/zwgk/zcfg/202212/t20221220_192831.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工普通门诊统筹起付标准为200元；报销比例：一级及以下医疗机构75%（退休80%），二级医疗机构65%（退休70%），三级医疗机构55%（退休60%）；年度最高支付限额在职职工2500元，退休人员3000元。'
     },
     {
@@ -40,7 +40,7 @@ export const ziboCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.zibo.gov.cn/zwgk/zcfg/202409/t20240928_192841.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '依据鲁医保发〔2024〕33号部署，巩固住院政策范围内70%报销水平，实施产前检查门诊保障，优化大病保险筹资与梯次倾斜救助。'
     }
   ],

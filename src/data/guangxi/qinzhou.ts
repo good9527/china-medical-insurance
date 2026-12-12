@@ -41,7 +41,7 @@ export const qinzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.qinzhou.gov.cn/zwgk/zcfg/202409/t20240929_184910.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '依据桂医保规〔2024〕2号，稳定基本医疗保险待遇水平，提升大病保险精准保障功能，健全门诊共济长效机制。'
     }
   ],

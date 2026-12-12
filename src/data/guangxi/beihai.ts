@@ -41,7 +41,7 @@ export const beihaiCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.beihai.gov.cn/zwgk/zcfg/202409/t20240929_183921.html',
+      officialUrl: 'https://ybj.gxzf.gov.cn/',
       summaryQuote: '落实桂医保规〔2024〕2号及相关政策，提升基层普通门诊保障效能，扩大职工医保个账共济范围，强化大病保险兜底减负。'
     }
   ],

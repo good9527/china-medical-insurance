@@ -18,7 +18,7 @@ export const jiyuanCityData: CityInsuranceData = {
       publishDate: '2022-06-25',
       effectiveDate: '2022-07-01',
       status: 'active',
-      officialUrl: 'http://ybj.jiyuan.gov.cn/zwgk/zcfg/202206/t20220628_210984.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工普通门诊按次设起付标准：每次30元（基层医疗机构免起付）；报销比例基层65%（退休75%），二级60%（退休70%），三级55%（退休65%）；年度支付限额在职1800元，退休2300元。'
     },
     {
@@ -29,7 +29,7 @@ export const jiyuanCityData: CityInsuranceData = {
       publishDate: '2023-10-18',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.jiyuan.gov.cn/zwgk/zcfg/202310/t20231023_219084.shtml',
+      officialUrl: 'https://ylbz.henan.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级450元、三级750元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级450元、三级900元，支付比例一级85%、二级75%、三级65%。大病保险起付线15000元，支付比例60%-80%。'
     },
     {

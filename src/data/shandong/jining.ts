@@ -29,7 +29,7 @@ export const jiningCityData: CityInsuranceData = {
       publishDate: '2024-03-20',
       effectiveDate: '2024-05-01',
       status: 'active',
-      officialUrl: 'http://ybj.jining.gov.cn/zwgk/zcfg/202403/t20240325_229108.shtml',
+      officialUrl: 'https://ybj.shandong.gov.cn/',
       summaryQuote: '职工住院起付线：一级200元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级85%（退休人员各项提高3%）。居民住院起付线一级150元、二级400元、三级750元，支付比例一级85%、二级75%、三级65%。大病保险起付线14000元，支付比例60%-75%。'
     }
   ],

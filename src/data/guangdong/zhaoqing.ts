@@ -18,7 +18,7 @@ export const zhaoqingCityData: CityInsuranceData = {
       publishDate: '2022-11-22',
       effectiveDate: '2022-12-01',
       status: 'active',
-      officialUrl: 'http://www.zhaoqing.gov.cn/zqybj/zwgk/zcfg/202211/t20221125_210984.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工普通门诊不设起付线。选定基层医疗机构普通门诊报销比例为75%（退休人员80%），二级医疗机构报销60%（退休65%），三级医疗机构报销50%（退休55%）。职工门诊年度统筹支付限额在职约为2400元，退休约为2800元。'
     },
     {
@@ -29,7 +29,7 @@ export const zhaoqingCityData: CityInsuranceData = {
       publishDate: '2023-12-15',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://www.zhaoqing.gov.cn/zqybj/zwgk/zcfg/202312/t20231220_231908.shtml',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '职工住院起付线：一级及以下300元、二级500元、三级800元；在职支付比例一级92%、二级88%、三级84%（退休人员分别为95%、91%、87%）。居民住院起付线同级，支付比例一级88%、二级80%、三级70%。基本医保年度限额60万元，大病保险最高40万元。'
     },
     {
@@ -40,7 +40,7 @@ export const zhaoqingCityData: CityInsuranceData = {
       publishDate: '2024-09-28',
       effectiveDate: '2024-09-28',
       status: 'active',
-      officialUrl: 'http://ybj.zhaoqing.gov.cn/zwgk/zcfg/202409/t20240929_173920.html',
+      officialUrl: 'https://hsa.gd.gov.cn/',
       summaryQuote: '按照粤医保发〔2024〕26号统一部署，巩固城乡居民医保门诊与住院保障水平，推进大病保险兜底减负，全面推广个账家庭共济绑定。'
     }
   ],

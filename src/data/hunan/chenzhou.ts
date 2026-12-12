@@ -24,7 +24,7 @@ export const chenzhouCityData: CityInsuranceData = {
       publishDate: '2022-08-28',
       effectiveDate: '2022-11-01',
       status: 'active',
-      officialUrl: 'http://ybj.czs.gov.cn/zwgk/zcfg/202208/t20220831_182930.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '郴政办发〔2022〕20号明确：普通门诊统筹年度最高支付限额在职职工1500元、退休人员2000元。一级医疗机构及基层卫生服务中心不设起付标准，统筹基金支付比例70%；二级定点医疗机构起付标准200元，支付比例60%；三级定点医疗机构起付标准300元，支付比例60%。年度累计起付标准不超过300元，退休人员支付比例上浮5%。'
     },
     {
@@ -35,7 +35,7 @@ export const chenzhouCityData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.czs.gov.cn/zwgk/zcjd/202311/t20231128_1862910.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '统筹区内住院起付标准：基层机构200元、一级500元、二级800元、三级1100元、省部属2000元。职工医保统筹支付比例基层93%、一级92%、二级90%、三级85%、省部属80%（退休人员增加2%）。城乡居民医保住院起付标准基层200元、一级500元、二级800元、三级1200元、省部属2000元，统筹支付比例分别为85%、82%、80%、65%、60%。同级别第二次及以上住院起付标准减半。职工统筹年度最高支付限额15万元。'
     },
     {
@@ -46,7 +46,7 @@ export const chenzhouCityData: CityInsuranceData = {
       publishDate: '2024-09-26',
       effectiveDate: '2024-09-26',
       status: 'active',
-      officialUrl: 'http://ybj.chenzhou.gov.cn/zwgk/zcfg/202409/t20240928_192841.html',
+      officialUrl: 'https://ybj.hunan.gov.cn/',
       summaryQuote: '按照湘医保发〔2024〕41号文件部署，巩固城乡居民医疗保险待遇，稳步提升门诊共济与重特大疾病精准保障水平，优化异地直接结算。'
     }
   ],

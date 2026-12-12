@@ -19,7 +19,7 @@ export const bayannurData: CityInsuranceData = {
       publishDate: '2023-11-20',
       effectiveDate: '2024-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.bynr.gov.cn/art/2023/11/25/art_11221_1189912.html',
+      officialUrl: 'https://ylbzj.nmg.gov.cn/',
       summaryQuote: '职工门诊年度起付线按自然年度累计计算：一级200元、二级300元、三级500元（退休人员相应为50元、200元、300元）。统筹基金支付比例：一级及以下80%、二级80%、三级60%（退休人员各增加5%）。年度累计最高支付限额在职5000元，退休人员6000元。'
     },
     {

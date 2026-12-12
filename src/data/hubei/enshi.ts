@@ -57,7 +57,7 @@ export const enshiCityData: CityInsuranceData = {
       publishDate: '2024-09-27',
       effectiveDate: '2024-09-27',
       status: 'active',
-      officialUrl: 'http://ybj.enshi.gov.cn/zwgk/zcfg/202409/t20240929_182930.html',
+      officialUrl: 'https://ybj.hubei.gov.cn/',
       summaryQuote: '深入落实医保发〔2024〕19号精神，巩固提升少数民族自治州医保待遇保障水平，落实生育医疗门诊报销和大病救助兜底。'
     }
   ],

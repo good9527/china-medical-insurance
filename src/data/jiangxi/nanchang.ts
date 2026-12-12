@@ -19,7 +19,7 @@ export const nanchangCityData: CityInsuranceData = {
       publishDate: '2022-12-08',
       effectiveDate: '2023-01-01',
       status: 'active',
-      officialUrl: 'http://ybj.nc.gov.cn/ncybj/zcfg/202306/6190823.shtml',
+      officialUrl: 'https://ybj.jiangxi.gov.cn/',
       summaryQuote: '在职职工门诊年度起付标准调整为300元。报销比例一级及以下65%（退休70%）、二级60%（退休65%）、三级55%（退休60%）。门诊统筹年度最高支付限额在职职工2000元，退休人员3000元。'
     },
     {
